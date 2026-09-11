@@ -33,7 +33,7 @@ Water cannot renew through a machine or solid ground. If the pump occupies the f
 
 ## Power and connection checks
 
-- **No electrical power:** attach a running generator or a charged [battery](Electricity-and-batteries) to the rear power socket. Blue Signal does not supply energy.
+- **No electrical power:** attach a running generator or a charged [battery](Electricity-and-batteries.md) to the rear power socket. Blue Signal does not supply energy.
 - **Disabled by signal:** turn the connected signal ON, or remove that optional control connection.
 - **Output full:** connect an accepting tank or take out a 10 L bucket.
 - **Waiting for source water:** check the cell directly below, not merely adjacent water.

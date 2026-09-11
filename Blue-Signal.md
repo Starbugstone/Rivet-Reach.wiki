@@ -18,4 +18,4 @@ Open an Item Pipe or Fluid Pipe and choose FIT SIGNAL or FIT POWER. In Survival 
 
 The shape of each channel follows its own actual connections. A fitted fluid route might carry water, a blue control instruction and electricity together, but these remain independent networks. Plain Item Pipe and Fluid Pipe do not carry signal or electricity.
 
-For a tank valve, connect the fluid route to its front nozzle and the signal route to the keyed fitting. Confirm the valve status and input/output mode in its interface. See [tank construction](Tanks) and [power generation](Electricity-and-batteries).
+For a tank valve, connect the fluid route to its front nozzle and the signal route to the keyed fitting. Confirm the valve status and input/output mode in its interface. See [tank construction](Tanks.md) and [power generation](Electricity-and-batteries.md).
