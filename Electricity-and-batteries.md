@@ -8,7 +8,7 @@ Electricity is what turns a collection of machines into a working workshop. Star
 
 This is an actual in-game Rivet Reach workshop. The Boiler Engine drives the Alternator mechanically, and the Alternator feeds the electrical network through Power Cable.
 
-![Boiler Engine and Alternator in-game](https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/.docs/verification/machinery-05-steam-and-steel-2026-09-10.png)
+![Boiler Engine and Alternator in-game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/machinery-05-steam-and-steel-2026-09-10.png)
 
 ## Start here: make your first power network
 
@@ -35,7 +35,7 @@ The Boiler Engine and Alternator must face the **same direction**. Place the Alt
 
 If the shaft connection is wrong, rotating the machines changes all their ports together.
 
-![Boiler, Alternator and Crusher in-game](https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/.docs/verification/industry-workshop-close.png)
+![Boiler, Alternator and Crusher in-game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/industry-workshop-close.png)
 
 ### 3. Add fuel and water
 
@@ -87,7 +87,7 @@ Underpowered processing machines do not instantly fail or lose their inputs: the
 
 A single Battery Block is the easiest way to add energy storage before building a larger bank.
 
-<img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="96">
+<a href="Item-battery-block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="96" alt="Battery Block"></a>
 
 A Battery Block:
 
@@ -126,14 +126,14 @@ When 100 kJ is no longer enough, Battery Blocks can be combined with a **Battery
 
 This actual in-game bank is supplying a Workshop Lamp after generation has stopped:
 
-![Battery bank powering a lamp after generation stops](https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/.docs/verification/workshop-battery-bank-powered-lamp-2026-09-10.png)
+![Battery bank powering a lamp after generation stops](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/workshop-battery-bank-powered-lamp-2026-09-10.png)
 
 ### Blocks to bring
 
 | In-game block | What it does |
 |---|---|
-| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="72"><br>**Battery Block** | Stores **100 kJ** and contributes up to **400 W** of bank transfer capacity |
-| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png" width="72"><br>**Battery Bank Controller** | Forms and controls the bank; the controller itself stores **no energy** |
+| <a href="Item-battery-block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="72" alt="Battery Block"></a><br>**Battery Block** | Stores **100 kJ** and contributes up to **400 W** of bank transfer capacity |
+| <a href="Item-battery-controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png" width="72" alt="Battery Bank Controller"></a><br>**Battery Bank Controller** | Forms and controls the bank; the controller itself stores **no energy** |
 
 A valid battery bank is very different from a multiblock tank:
 
@@ -187,7 +187,7 @@ The controller contributes control and the external socket, but **zero storage c
 
 The controller shows the combined stored energy and the current charge/output rate:
 
-![Battery bank controller interface](https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/.docs/verification/workshop-battery-bank-control-2026-09-10.png)
+![Battery bank controller interface](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/workshop-battery-bank-control-2026-09-10.png)
 
 ## How battery banks behave
 
@@ -207,7 +207,7 @@ Both battery assemblies are made at the **Machinist's Bench**.
 
 ### Battery Block ×1
 
-<img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="96">
+<a href="Item-battery-block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="96" alt="Battery Block"></a>
 
 Craft with:
 
@@ -218,7 +218,7 @@ Craft with:
 
 ### Battery Bank Controller ×1
 
-<img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png" width="96">
+<a href="Item-battery-controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png" width="96" alt="Battery Bank Controller"></a>
 
 Craft with:
 
@@ -280,7 +280,7 @@ The Battery Bank Controller can be removed without draining because the controll
 
 ## Related guides
 
-- [Pipes and pumps](Pipes-and-pumps) — bring water to Boiler Engines and other machines.
+- [Pipes and pumps](Pumps-and-water) — bring water to Boiler Engines and other machines.
 - [Tanks](Tanks) — build larger water storage for an industrial workshop.
 - [Blue Signal](Blue-Signal) — control machines without confusing signal wiring with electrical power.
-- [Crafting](Crafting) — find recipes and use the Machinist's Bench.
+- [Crafting](Crafting-Recipes) — find recipes and use the Machinist's Bench.

@@ -1,6 +1,7 @@
 **Rivet Reach field guide**
 
 - [Home](Home)
+- [Items](Items)
 - [Crafting recipes](Crafting-Recipes)
 - [Build a tank](Tanks)
 - [Pumps and water](Pumps-and-water)
