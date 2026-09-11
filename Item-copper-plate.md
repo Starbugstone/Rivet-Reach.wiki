@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="96" height="96" alt="Copper Plate"></a>
+<a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="96" height="96" alt="Copper Plate"></a>
 
 A shaped copper component for fluid equipment, tanks and other assemblies.
 
@@ -24,15 +24,15 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -55,11 +55,11 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="56" height="56" alt="Copper Plate"><br>Copper Plate</a> ×3
+**Output:** <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="56" height="56" alt="Copper Plate"><br>Copper Plate</a> ×3
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 3 |
+| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 3 |
 
 ## Used to make
 
@@ -67,12 +67,12 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-signal-conduit#recipe-1" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="32" height="32" alt="Signal Conduit"></a> ×2 [Signal Conduit](Item-signal-conduit) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-conduit#recipe-1) |
-| <a href="Item-boiler-engine#recipe-1" title="Boiler Engine"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/140.png" width="32" height="32" alt="Boiler Engine"></a> ×1 [Boiler Engine](Item-boiler-engine) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-boiler-engine#recipe-1) |
-| <a href="Item-pump#recipe-1" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png" width="32" height="32" alt="Pump"></a> ×1 [Pump](Item-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-pump#recipe-1) |
-| <a href="Item-water-tank#recipe-1" title="Water Tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png" width="32" height="32" alt="Water Tank"></a> ×1 [Water Tank](Item-water-tank) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-water-tank#recipe-1) |
-| <a href="Item-fluid-pipe#recipe-1" title="Fluid Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png" width="32" height="32" alt="Fluid Pipe"></a> ×4 [Fluid Pipe](Item-fluid-pipe) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-fluid-pipe#recipe-1) |
-| <a href="Item-inventory-sensor#recipe-1" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png" width="32" height="32" alt="Inventory Sensor"></a> ×1 [Inventory Sensor](Item-inventory-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-inventory-sensor#recipe-1) |
-| <a href="Item-tank-frame#recipe-1" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png" width="32" height="32" alt="Reinforced Tank Frame"></a> ×4 [Reinforced Tank Frame](Item-tank-frame) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-frame#recipe-1) |
-| <a href="Item-tank-hatch#recipe-1" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png" width="32" height="32" alt="Tank Access Hatch"></a> ×1 [Tank Access Hatch](Item-tank-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-hatch#recipe-1) |
-| <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |
+| <a href="Item-signal-conduit#recipe-1" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="32" height="32" alt="Signal Conduit"></a> ×2 [Signal Conduit](Item-signal-conduit) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-conduit#recipe-1) |
+| <a href="Item-boiler-engine#recipe-1" title="Boiler Engine"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/140.png?v=6b4ead7ac523" width="32" height="32" alt="Boiler Engine"></a> ×1 [Boiler Engine](Item-boiler-engine) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-boiler-engine#recipe-1) |
+| <a href="Item-pump#recipe-1" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="32" height="32" alt="Pump"></a> ×1 [Pump](Item-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-pump#recipe-1) |
+| <a href="Item-water-tank#recipe-1" title="Water Tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png?v=202bf791de3d" width="32" height="32" alt="Water Tank"></a> ×1 [Water Tank](Item-water-tank) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-water-tank#recipe-1) |
+| <a href="Item-fluid-pipe#recipe-1" title="Fluid Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png?v=8920d7665613" width="32" height="32" alt="Fluid Pipe"></a> ×4 [Fluid Pipe](Item-fluid-pipe) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-fluid-pipe#recipe-1) |
+| <a href="Item-inventory-sensor#recipe-1" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png?v=6ec92bee0bae" width="32" height="32" alt="Inventory Sensor"></a> ×1 [Inventory Sensor](Item-inventory-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-inventory-sensor#recipe-1) |
+| <a href="Item-tank-frame#recipe-1" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png?v=e269cc39938d" width="32" height="32" alt="Reinforced Tank Frame"></a> ×4 [Reinforced Tank Frame](Item-tank-frame) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-frame#recipe-1) |
+| <a href="Item-tank-hatch#recipe-1" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png?v=c4b9523ce431" width="32" height="32" alt="Tank Access Hatch"></a> ×1 [Tank Access Hatch](Item-tank-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-hatch#recipe-1) |
+| <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png?v=3375bb8b5171" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |

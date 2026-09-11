@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-inventory-sensor" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png" width="96" height="96" alt="Inventory Sensor"></a>
+<a href="Item-inventory-sensor" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png?v=6ec92bee0bae" width="96" height="96" alt="Inventory Sensor"></a>
 
 Chest behind · ON at 32 items.
 
@@ -29,15 +29,15 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="48" height="48" alt="Copper Plate"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="48" height="48" alt="Glass"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="48" height="48" alt="Signal Wire"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="48" height="48" alt="Glass"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="48" height="48" alt="Signal Wire"></a> ×2</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -60,10 +60,10 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 </tr>
 </table>
 
-**Output:** <a href="Item-inventory-sensor" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png" width="56" height="56" alt="Inventory Sensor"><br>Inventory Sensor</a> ×1
+**Output:** <a href="Item-inventory-sensor" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png?v=6ec92bee0bae" width="56" height="56" alt="Inventory Sensor"><br>Inventory Sensor</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 1 |
-| <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="32" height="32" alt="Glass"></a> [Glass](Item-glass) | 1 |
-| <a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="32" height="32" alt="Signal Wire"></a> [Signal Wire](Item-signal-wire) | 2 |
+| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 1 |
+| <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> [Glass](Item-glass) | 1 |
+| <a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="32" height="32" alt="Signal Wire"></a> [Signal Wire](Item-signal-wire) | 2 |

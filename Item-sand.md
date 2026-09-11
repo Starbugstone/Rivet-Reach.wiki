@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-sand" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png" width="96" height="96" alt="Sand"></a>
+<a href="Item-sand" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="96" height="96" alt="Sand"></a>
 
 A pale building material that can be smelted into [Glass](Item-glass).
 
@@ -31,4 +31,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-glass#recipe-1" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Furnace](Item-furnace) | [View recipe](Item-glass#recipe-1) |
+| <a href="Item-glass#recipe-1" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Furnace](Item-furnace) | [View recipe](Item-glass#recipe-1) |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-stone-hoe" title="Stone hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/49.png" width="96" height="96" alt="Stone hoe"></a>
+<a href="Item-stone-hoe" title="Stone hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/49.png?v=3efd4350730d" width="96" height="96" alt="Stone hoe"></a>
 
 Tills grass or dirt into farmland and cuts leaves faster. Tools currently have no durability loss.
 
@@ -27,31 +27,31 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
+**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid. Horizontal mirroring is also accepted.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png" width="48" height="48" alt="Cobblestone"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png" width="48" height="48" alt="Cobblestone"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png?v=7f67d33d9064" width="48" height="48" alt="Cobblestone"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png?v=7f67d33d9064" width="48" height="48" alt="Cobblestone"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="48" height="48" alt="Stick"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="48" height="48" alt="Stick"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 </table>
 
-**Output:** <a href="Item-stone-hoe" title="Stone hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/49.png" width="56" height="56" alt="Stone hoe"><br>Stone hoe</a> ×1
+**Output:** <a href="Item-stone-hoe" title="Stone hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/49.png?v=3efd4350730d" width="56" height="56" alt="Stone hoe"><br>Stone hoe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png" width="32" height="32" alt="Cobblestone"></a> [Cobblestone](Item-cobblestone) | 2 |
-| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |
+| <a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png?v=7f67d33d9064" width="32" height="32" alt="Cobblestone"></a> [Cobblestone](Item-cobblestone) | 2 |
+| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |

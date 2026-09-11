@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="96" height="96" alt="Planks"></a>
+<a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="96" height="96" alt="Planks"></a>
 
 Processed wood for early tools, sticks, stations and building. One log makes four planks.
 
@@ -32,7 +32,7 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png" width="48" height="48" alt="Log"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="48" height="48" alt="Log"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -41,11 +41,11 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="56" height="56" alt="Planks"><br>Planks</a> ×4
+**Output:** <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="56" height="56" alt="Planks"><br>Planks</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
+| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
 
 ## Used to make
 
@@ -53,15 +53,15 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-stick#recipe-1" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="32" height="32" alt="Stick"></a> ×4 [Stick](Item-stick) | Personal 2×2 | [View recipe](Item-stick#recipe-1) |
-| <a href="Item-workbench#recipe-1" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png" width="32" height="32" alt="Workbench"></a> ×1 [Workbench](Item-workbench) | Personal 2×2 | [View recipe](Item-workbench#recipe-1) |
-| <a href="Item-chest#recipe-1" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png" width="32" height="32" alt="Chest"></a> ×1 [Chest](Item-chest) | [Workbench](Item-workbench) | [View recipe](Item-chest#recipe-1) |
-| <a href="Item-wood-axe#recipe-1" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png" width="32" height="32" alt="Wood axe"></a> ×1 [Wood axe](Item-wood-axe) | [Workbench](Item-workbench) | [View recipe](Item-wood-axe#recipe-1) |
-| <a href="Item-wood-pickaxe#recipe-1" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png" width="32" height="32" alt="Wood pickaxe"></a> ×1 [Wood pickaxe](Item-wood-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-wood-pickaxe#recipe-1) |
-| <a href="Item-wood-sword#recipe-1" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png" width="32" height="32" alt="Wood sword"></a> ×1 [Wood sword](Item-wood-sword) | [Workbench](Item-workbench) | [View recipe](Item-wood-sword#recipe-1) |
-| <a href="Item-wood-shovel#recipe-1" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png" width="32" height="32" alt="Wood shovel"></a> ×1 [Wood shovel](Item-wood-shovel) | [Workbench](Item-workbench) | [View recipe](Item-wood-shovel#recipe-1) |
-| <a href="Item-wood-hoe#recipe-1" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png" width="32" height="32" alt="Wood hoe"></a> ×1 [Wood hoe](Item-wood-hoe) | [Workbench](Item-workbench) | [View recipe](Item-wood-hoe#recipe-1) |
-| <a href="Item-power-cable#recipe-1" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png" width="32" height="32" alt="Power Cable"></a> ×4 [Power Cable](Item-power-cable) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-cable#recipe-1) |
+| <a href="Item-stick#recipe-1" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> ×4 [Stick](Item-stick) | Personal 2×2 | [View recipe](Item-stick#recipe-1) |
+| <a href="Item-workbench#recipe-1" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="32" height="32" alt="Workbench"></a> ×1 [Workbench](Item-workbench) | Personal 2×2 | [View recipe](Item-workbench#recipe-1) |
+| <a href="Item-chest#recipe-1" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=42ec6d9b7fc8" width="32" height="32" alt="Chest"></a> ×1 [Chest](Item-chest) | [Workbench](Item-workbench) | [View recipe](Item-chest#recipe-1) |
+| <a href="Item-wood-axe#recipe-1" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png?v=1565fd7dc9e0" width="32" height="32" alt="Wood axe"></a> ×1 [Wood axe](Item-wood-axe) | [Workbench](Item-workbench) | [View recipe](Item-wood-axe#recipe-1) |
+| <a href="Item-wood-pickaxe#recipe-1" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png?v=8bf39fc959e7" width="32" height="32" alt="Wood pickaxe"></a> ×1 [Wood pickaxe](Item-wood-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-wood-pickaxe#recipe-1) |
+| <a href="Item-wood-sword#recipe-1" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png?v=4d77cb76603a" width="32" height="32" alt="Wood sword"></a> ×1 [Wood sword](Item-wood-sword) | [Workbench](Item-workbench) | [View recipe](Item-wood-sword#recipe-1) |
+| <a href="Item-wood-shovel#recipe-1" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=d1bb85adb605" width="32" height="32" alt="Wood shovel"></a> ×1 [Wood shovel](Item-wood-shovel) | [Workbench](Item-workbench) | [View recipe](Item-wood-shovel#recipe-1) |
+| <a href="Item-wood-hoe#recipe-1" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="32" height="32" alt="Wood hoe"></a> ×1 [Wood hoe](Item-wood-hoe) | [Workbench](Item-workbench) | [View recipe](Item-wood-hoe#recipe-1) |
+| <a href="Item-power-cable#recipe-1" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="32" height="32" alt="Power Cable"></a> ×4 [Power Cable](Item-power-cable) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-cable#recipe-1) |
 
 ## Furnace fuel
 

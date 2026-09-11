@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-potato" title="Potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/30.png" width="96" height="96" alt="Potato"></a>
+<a href="Item-potato" title="Potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/30.png?v=07353e5ccf13" width="96" height="96" alt="Potato"></a>
 
 A food item and planting material. Eat it raw for 1 food point, or bake it for 5.
 
@@ -35,4 +35,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |
+| <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=7e2a60af326b" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-tank-glass" title="Reinforced Tank Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png" width="96" height="96" alt="Reinforced Tank Glass"></a>
+<a href="Item-tank-glass" title="Reinforced Tank Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png?v=d70a651d5c4a" width="96" height="96" alt="Reinforced Tank Glass"></a>
 
 Side windows connect when the hollow tank forms.
 
@@ -29,14 +29,14 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="48" height="48" alt="Rivets"></a> ×4</td>
-<td align="center" width="72" height="64"><a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="48" height="48" alt="Glass"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="48" height="48" alt="Rivets"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="48" height="48" alt="Glass"></a> ×4</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,9 +60,9 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 </tr>
 </table>
 
-**Output:** <a href="Item-tank-glass" title="Reinforced Tank Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png" width="56" height="56" alt="Reinforced Tank Glass"><br>Reinforced Tank Glass</a> ×4
+**Output:** <a href="Item-tank-glass" title="Reinforced Tank Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png?v=d70a651d5c4a" width="56" height="56" alt="Reinforced Tank Glass"><br>Reinforced Tank Glass</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="32" height="32" alt="Rivets"></a> [Rivets](Item-rivets) | 4 |
-| <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="32" height="32" alt="Glass"></a> [Glass](Item-glass) | 4 |
+| <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="32" height="32" alt="Rivets"></a> [Rivets](Item-rivets) | 4 |
+| <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> [Glass](Item-glass) | 4 |

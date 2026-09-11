@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-red-clay" title="Red clay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/93.png" width="96" height="96" alt="Red clay"></a>
+<a href="Item-red-clay" title="Red clay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/93.png?v=181c602e6940" width="96" height="96" alt="Red clay"></a>
 
 A red building block from badlands terrain.
 

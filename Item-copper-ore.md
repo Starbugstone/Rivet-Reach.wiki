@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-copper-ore" title="Copper ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/10.png" width="96" height="96" alt="Copper ore"></a>
+<a href="Item-copper-ore" title="Copper ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/10.png?v=d34cc1f5bc1d" width="96" height="96" alt="Copper ore"></a>
 
 A finite underground deposit found at **Y −48 to 64**, with the strongest generation preference near **Y 16**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
 
@@ -22,7 +22,7 @@ A finite underground deposit found at **Y −48 to 64**, with the strongest gene
 
 Find this deposit in stone. Mine it with a **stone pickaxe or better**.
 
-Mining yields <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png" width="40" height="40" alt="Raw copper"><br>Raw copper</a> ×1.
+Mining yields <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=fa8e0531d5ef" width="40" height="40" alt="Raw copper"><br>Raw copper</a> ×1.
 
 ## Crafting and processing
 

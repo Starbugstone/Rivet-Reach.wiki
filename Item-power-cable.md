@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png" width="96" height="96" alt="Power Cable"></a>
+<a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="96" height="96" alt="Power Cable"></a>
 
 Electrical energy · separate from blue control.
 
@@ -29,14 +29,14 @@ See [Electricity and batteries](Electricity-and-batteries) for generator placeme
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="48" height="48" alt="Copper Wire"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="48" height="48" alt="Copper Wire"></a> ×4</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,9 +60,9 @@ See [Electricity and batteries](Electricity-and-batteries) for generator placeme
 </tr>
 </table>
 
-**Output:** <a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png" width="56" height="56" alt="Power Cable"><br>Power Cable</a> ×4
+**Output:** <a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="56" height="56" alt="Power Cable"><br>Power Cable</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 1 |
-| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 4 |
+| <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 1 |
+| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 4 |

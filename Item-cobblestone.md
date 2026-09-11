@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png" width="96" height="96" alt="Cobblestone"></a>
+<a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png?v=7f67d33d9064" width="96" height="96" alt="Cobblestone"></a>
 
 Rough stone used for stone tools, furnaces and construction. Smelting it produces [Stone](Item-stone).
 
@@ -32,11 +32,11 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-furnace#recipe-1" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png" width="32" height="32" alt="Furnace"></a> ×1 [Furnace](Item-furnace) | [Workbench](Item-workbench) | [View recipe](Item-furnace#recipe-1) |
-| <a href="Item-stone-axe#recipe-1" title="Stone axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/45.png" width="32" height="32" alt="Stone axe"></a> ×1 [Stone axe](Item-stone-axe) | [Workbench](Item-workbench) | [View recipe](Item-stone-axe#recipe-1) |
-| <a href="Item-stone-pickaxe#recipe-1" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png" width="32" height="32" alt="Stone pickaxe"></a> ×1 [Stone pickaxe](Item-stone-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-stone-pickaxe#recipe-1) |
-| <a href="Item-stone-sword#recipe-1" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png" width="32" height="32" alt="Stone sword"></a> ×1 [Stone sword](Item-stone-sword) | [Workbench](Item-workbench) | [View recipe](Item-stone-sword#recipe-1) |
-| <a href="Item-stone-shovel#recipe-1" title="Stone shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/48.png" width="32" height="32" alt="Stone shovel"></a> ×1 [Stone shovel](Item-stone-shovel) | [Workbench](Item-workbench) | [View recipe](Item-stone-shovel#recipe-1) |
-| <a href="Item-stone-hoe#recipe-1" title="Stone hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/49.png" width="32" height="32" alt="Stone hoe"></a> ×1 [Stone hoe](Item-stone-hoe) | [Workbench](Item-workbench) | [View recipe](Item-stone-hoe#recipe-1) |
-| <a href="Item-lever#recipe-1" title="Lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png" width="32" height="32" alt="Lever"></a> ×1 [Lever](Item-lever) | [Workbench](Item-workbench) | [View recipe](Item-lever#recipe-1) |
-| <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |
+| <a href="Item-furnace#recipe-1" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="32" height="32" alt="Furnace"></a> ×1 [Furnace](Item-furnace) | [Workbench](Item-workbench) | [View recipe](Item-furnace#recipe-1) |
+| <a href="Item-stone-axe#recipe-1" title="Stone axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/45.png?v=a1f807409ae2" width="32" height="32" alt="Stone axe"></a> ×1 [Stone axe](Item-stone-axe) | [Workbench](Item-workbench) | [View recipe](Item-stone-axe#recipe-1) |
+| <a href="Item-stone-pickaxe#recipe-1" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png?v=f1d5ee297115" width="32" height="32" alt="Stone pickaxe"></a> ×1 [Stone pickaxe](Item-stone-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-stone-pickaxe#recipe-1) |
+| <a href="Item-stone-sword#recipe-1" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png?v=19a945c25c97" width="32" height="32" alt="Stone sword"></a> ×1 [Stone sword](Item-stone-sword) | [Workbench](Item-workbench) | [View recipe](Item-stone-sword#recipe-1) |
+| <a href="Item-stone-shovel#recipe-1" title="Stone shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/48.png?v=3a17c068056a" width="32" height="32" alt="Stone shovel"></a> ×1 [Stone shovel](Item-stone-shovel) | [Workbench](Item-workbench) | [View recipe](Item-stone-shovel#recipe-1) |
+| <a href="Item-stone-hoe#recipe-1" title="Stone hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/49.png?v=3efd4350730d" width="32" height="32" alt="Stone hoe"></a> ×1 [Stone hoe](Item-stone-hoe) | [Workbench](Item-workbench) | [View recipe](Item-stone-hoe#recipe-1) |
+| <a href="Item-lever#recipe-1" title="Lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="32" height="32" alt="Lever"></a> ×1 [Lever](Item-lever) | [Workbench](Item-workbench) | [View recipe](Item-lever#recipe-1) |
+| <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png" width="96" height="96" alt="Charcoal"></a>
+<a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="96" height="96" alt="Charcoal"></a>
 
 Wood converted into fuel. It works as an alternative to coal in torches, furnaces and boiler engines.
 
@@ -25,17 +25,17 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png" width="40" height="40" alt="Furnace"><br>Furnace</a>
+**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="40" height="40" alt="Furnace"><br>Furnace</a>
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png" width="56" height="56" alt="Charcoal"><br>Charcoal</a> ×1
+**Output:** <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="56" height="56" alt="Charcoal"><br>Charcoal</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
+| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
 
-**Fuel:** add furnace fuel separately; it is not a crafting ingredient. <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png" width="32" height="32" alt="Log"></a> [Log](Item-log) · <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) · <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) · <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) · <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png" width="32" height="32" alt="Charcoal"></a> [Charcoal](Item-charcoal) · <a href="Item-wood-axe" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png" width="32" height="32" alt="Wood axe"></a> [Wood axe](Item-wood-axe) · <a href="Item-wood-pickaxe" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png" width="32" height="32" alt="Wood pickaxe"></a> [Wood pickaxe](Item-wood-pickaxe) · <a href="Item-wood-sword" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png" width="32" height="32" alt="Wood sword"></a> [Wood sword](Item-wood-sword) · <a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png" width="32" height="32" alt="Wood shovel"></a> [Wood shovel](Item-wood-shovel) · <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png" width="32" height="32" alt="Wood hoe"></a> [Wood hoe](Item-wood-hoe) · <a href="Item-coal-block" title="Coal block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/65.png" width="32" height="32" alt="Coal block"></a> [Coal block](Item-coal-block).
+**Fuel:** add furnace fuel separately; it is not a crafting ingredient. <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) · <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) · <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) · <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) · <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> [Charcoal](Item-charcoal) · <a href="Item-wood-axe" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png?v=1565fd7dc9e0" width="32" height="32" alt="Wood axe"></a> [Wood axe](Item-wood-axe) · <a href="Item-wood-pickaxe" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png?v=8bf39fc959e7" width="32" height="32" alt="Wood pickaxe"></a> [Wood pickaxe](Item-wood-pickaxe) · <a href="Item-wood-sword" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png?v=4d77cb76603a" width="32" height="32" alt="Wood sword"></a> [Wood sword](Item-wood-sword) · <a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=d1bb85adb605" width="32" height="32" alt="Wood shovel"></a> [Wood shovel](Item-wood-shovel) · <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="32" height="32" alt="Wood hoe"></a> [Wood hoe](Item-wood-hoe) · <a href="Item-coal-block" title="Coal block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/65.png?v=6e835da57a1c" width="32" height="32" alt="Coal block"></a> [Coal block](Item-coal-block).
 
 Fuel burns down after ignition even if the input runs out. See the [Furnace](Item-furnace) page for fuel durations.
 
@@ -45,7 +45,7 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-torch#recipe-2" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-2) |
+| <a href="Item-torch#recipe-2" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-2) |
 
 ## Furnace fuel
 

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="96" height="96" alt="Copper Wire"></a>
+<a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="96" height="96" alt="Copper Wire"></a>
 
 Drawn copper used in electrical cables, signals and machine assemblies.
 
@@ -24,13 +24,13 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -55,11 +55,11 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="56" height="56" alt="Copper Wire"><br>Copper Wire</a> ×4
+**Output:** <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="56" height="56" alt="Copper Wire"><br>Copper Wire</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 1 |
+| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 1 |
 
 ## Used to make
 
@@ -67,14 +67,14 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-signal-wire#recipe-1" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="32" height="32" alt="Signal Wire"></a> ×4 [Signal Wire](Item-signal-wire) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-wire#recipe-1) |
-| <a href="Item-signal-indicator#recipe-1" title="Signal Indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png" width="32" height="32" alt="Signal Indicator"></a> ×1 [Signal Indicator](Item-signal-indicator) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-indicator#recipe-1) |
-| <a href="Item-power-cable#recipe-1" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png" width="32" height="32" alt="Power Cable"></a> ×4 [Power Cable](Item-power-cable) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-cable#recipe-1) |
-| <a href="Item-alternator#recipe-1" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png" width="32" height="32" alt="Alternator"></a> ×1 [Alternator](Item-alternator) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-alternator#recipe-1) |
-| <a href="Item-workshop-lamp#recipe-1" title="Workshop Lamp"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/139.png" width="32" height="32" alt="Workshop Lamp"></a> ×1 [Workshop Lamp](Item-workshop-lamp) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-lamp#recipe-1) |
-| <a href="Item-pump#recipe-1" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png" width="32" height="32" alt="Pump"></a> ×1 [Pump](Item-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-pump#recipe-1) |
-| <a href="Item-drill#recipe-1" title="Drill"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/144.png" width="32" height="32" alt="Drill"></a> ×1 [Drill](Item-drill) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-drill#recipe-1) |
-| <a href="Item-item-pipe#recipe-1" title="Item Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/146.png" width="32" height="32" alt="Item Pipe"></a> ×4 [Item Pipe](Item-item-pipe) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-item-pipe#recipe-1) |
-| <a href="Item-extractor#recipe-1" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png" width="32" height="32" alt="Extractor"></a> ×1 [Extractor](Item-extractor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-extractor#recipe-1) |
-| <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |
-| <a href="Item-battery-controller#recipe-1" title="Battery Bank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png" width="32" height="32" alt="Battery Bank Controller"></a> ×1 [Battery Bank Controller](Item-battery-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-controller#recipe-1) |
+| <a href="Item-signal-wire#recipe-1" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="32" height="32" alt="Signal Wire"></a> ×4 [Signal Wire](Item-signal-wire) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-wire#recipe-1) |
+| <a href="Item-signal-indicator#recipe-1" title="Signal Indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png?v=88f801534a8a" width="32" height="32" alt="Signal Indicator"></a> ×1 [Signal Indicator](Item-signal-indicator) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-indicator#recipe-1) |
+| <a href="Item-power-cable#recipe-1" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="32" height="32" alt="Power Cable"></a> ×4 [Power Cable](Item-power-cable) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-cable#recipe-1) |
+| <a href="Item-alternator#recipe-1" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png?v=e6258c5fe783" width="32" height="32" alt="Alternator"></a> ×1 [Alternator](Item-alternator) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-alternator#recipe-1) |
+| <a href="Item-workshop-lamp#recipe-1" title="Workshop Lamp"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/139.png?v=5cf4247ff1e3" width="32" height="32" alt="Workshop Lamp"></a> ×1 [Workshop Lamp](Item-workshop-lamp) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-lamp#recipe-1) |
+| <a href="Item-pump#recipe-1" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="32" height="32" alt="Pump"></a> ×1 [Pump](Item-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-pump#recipe-1) |
+| <a href="Item-drill#recipe-1" title="Drill"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/144.png?v=a754dcae1fac" width="32" height="32" alt="Drill"></a> ×1 [Drill](Item-drill) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-drill#recipe-1) |
+| <a href="Item-item-pipe#recipe-1" title="Item Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/146.png?v=f2330c9ca9ac" width="32" height="32" alt="Item Pipe"></a> ×4 [Item Pipe](Item-item-pipe) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-item-pipe#recipe-1) |
+| <a href="Item-extractor#recipe-1" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png?v=1b672fb0492f" width="32" height="32" alt="Extractor"></a> ×1 [Extractor](Item-extractor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-extractor#recipe-1) |
+| <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png?v=3375bb8b5171" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |
+| <a href="Item-battery-controller#recipe-1" title="Battery Bank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png?v=0c35327b162f" width="32" height="32" alt="Battery Bank Controller"></a> ×1 [Battery Bank Controller](Item-battery-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-controller#recipe-1) |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="96" height="96" alt="Rivets"></a>
+<a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="96" height="96" alt="Rivets"></a>
 
 Small iron fasteners used in industrial and multiblock assemblies.
 
@@ -24,13 +24,13 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -55,11 +55,11 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="56" height="56" alt="Rivets"><br>Rivets</a> ×8
+**Output:** <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="56" height="56" alt="Rivets"><br>Rivets</a> ×8
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 1 |
+| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 1 |
 
 ## Used to make
 
@@ -67,6 +67,6 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-machine-casing#recipe-1" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="32" height="32" alt="Machine Casing"></a> ×1 [Machine Casing](Item-machine-casing) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-machine-casing#recipe-1) |
-| <a href="Item-tank-frame#recipe-1" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png" width="32" height="32" alt="Reinforced Tank Frame"></a> ×4 [Reinforced Tank Frame](Item-tank-frame) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-frame#recipe-1) |
-| <a href="Item-tank-glass#recipe-1" title="Reinforced Tank Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png" width="32" height="32" alt="Reinforced Tank Glass"></a> ×4 [Reinforced Tank Glass](Item-tank-glass) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-glass#recipe-1) |
+| <a href="Item-machine-casing#recipe-1" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> ×1 [Machine Casing](Item-machine-casing) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-machine-casing#recipe-1) |
+| <a href="Item-tank-frame#recipe-1" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png?v=e269cc39938d" width="32" height="32" alt="Reinforced Tank Frame"></a> ×4 [Reinforced Tank Frame](Item-tank-frame) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-frame#recipe-1) |
+| <a href="Item-tank-glass#recipe-1" title="Reinforced Tank Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png?v=d70a651d5c4a" width="32" height="32" alt="Reinforced Tank Glass"></a> ×4 [Reinforced Tank Glass](Item-tank-glass) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-glass#recipe-1) |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-raw-iron" title="Raw iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/15.png" width="96" height="96" alt="Raw iron"></a>
+<a href="Item-raw-iron" title="Raw iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/15.png?v=690e42bb0ffb" width="96" height="96" alt="Raw iron"></a>
 
 Raw metal obtained from an ore deposit. Smelt it directly for one ingot, or use a [Crusher](Item-crusher) to make two crushed pieces and smelt those for two ingots. Raw ore items cannot be placed back as ore blocks.
 
@@ -30,5 +30,5 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-iron-ingot#recipe-2" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Furnace](Item-furnace) | [View recipe](Item-iron-ingot#recipe-2) |
-| <a href="Item-crushed-iron#recipe-1" title="Crushed Iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/151.png" width="32" height="32" alt="Crushed Iron"></a> ×2 [Crushed Iron](Item-crushed-iron) | [Crusher](Item-crusher) | [View recipe](Item-crushed-iron#recipe-1) |
+| <a href="Item-iron-ingot#recipe-2" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Furnace](Item-furnace) | [View recipe](Item-iron-ingot#recipe-2) |
+| <a href="Item-crushed-iron#recipe-1" title="Crushed Iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/151.png?v=f7091ecf6357" width="32" height="32" alt="Crushed Iron"></a> ×2 [Crushed Iron](Item-crushed-iron) | [Crusher](Item-crusher) | [View recipe](Item-crushed-iron#recipe-1) |

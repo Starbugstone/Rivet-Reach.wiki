@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-farmland" title="Farmland"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/32.png" width="96" height="96" alt="Farmland"></a>
+<a href="Item-farmland" title="Farmland"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/32.png?v=1a661d78c273" width="96" height="96" alt="Farmland"></a>
 
 Tilled soil used to grow potatoes.
 

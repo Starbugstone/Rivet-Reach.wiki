@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-copper-helmet" title="Copper helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/70.png" width="96" height="96" alt="Copper helmet"></a>
+<a href="Item-copper-helmet" title="Copper helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/70.png?v=a1151e31439f" width="96" height="96" alt="Copper helmet"></a>
 
 Equip in the head armor slot to add 2 protection points. Armor reduces incoming damage and currently has no durability loss.
 
@@ -25,20 +25,20 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
+**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="48" height="48" alt="Copper ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×1</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -47,8 +47,8 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-helmet" title="Copper helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/70.png" width="56" height="56" alt="Copper helmet"><br>Copper helmet</a> ×1
+**Output:** <a href="Item-copper-helmet" title="Copper helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/70.png?v=a1151e31439f" width="56" height="56" alt="Copper helmet"><br>Copper helmet</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 5 |
+| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 5 |

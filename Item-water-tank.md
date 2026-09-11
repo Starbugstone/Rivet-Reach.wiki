@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-water-tank" title="Water Tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png" width="96" height="96" alt="Water Tank"></a>
+<a href="Item-water-tank" title="Water Tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png?v=202bf791de3d" width="96" height="96" alt="Water Tank"></a>
 
 100 L · use bucket controls to fill / empty.
 
@@ -30,14 +30,14 @@ Stores **100 L** in one block. Use bucket controls or separate input/output flui
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="48" height="48" alt="Copper Plate"></a> ×4</td>
-<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="48" height="48" alt="Iron Plate"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="48" height="48" alt="Iron Plate"></a> ×2</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -61,9 +61,9 @@ Stores **100 L** in one block. Use bucket controls or separate input/output flui
 </tr>
 </table>
 
-**Output:** <a href="Item-water-tank" title="Water Tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png" width="56" height="56" alt="Water Tank"><br>Water Tank</a> ×1
+**Output:** <a href="Item-water-tank" title="Water Tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png?v=202bf791de3d" width="56" height="56" alt="Water Tank"><br>Water Tank</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 4 |
-| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 2 |
+| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 4 |
+| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 2 |

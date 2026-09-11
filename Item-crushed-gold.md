@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-crushed-gold" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png" width="96" height="96" alt="Crushed Gold"></a>
+<a href="Item-crushed-gold" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png?v=23dff4fa5b59" width="96" height="96" alt="Crushed Gold"></a>
 
 Crushed ore from powered processing. Smelt each piece into one matching ingot; crushing doubles the ingot yield of a raw ore item.
 
@@ -24,15 +24,15 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png" width="40" height="40" alt="Crusher"><br>Crusher</a>
+**Station:** <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="40" height="40" alt="Crusher"><br>Crusher</a>
 
 **Processing time:** 5 seconds per operation at **160 W**. Reduced power slows progress.
 
-**Output:** <a href="Item-crushed-gold" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png" width="56" height="56" alt="Crushed Gold"><br>Crushed Gold</a> ×2
+**Output:** <a href="Item-crushed-gold" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png?v=23dff4fa5b59" width="56" height="56" alt="Crushed Gold"><br>Crushed Gold</a> ×2
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png" width="32" height="32" alt="Raw gold"></a> [Raw gold](Item-raw-gold) | 1 |
+| <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=4866962ff10a" width="32" height="32" alt="Raw gold"></a> [Raw gold](Item-raw-gold) | 1 |
 
 ## Used to make
 
@@ -40,4 +40,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-gold-ingot#recipe-3" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-3) |
+| <a href="Item-gold-ingot#recipe-3" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-3) |

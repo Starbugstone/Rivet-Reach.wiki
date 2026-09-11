@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="96" height="96" alt="Signal Conduit"></a>
+<a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="96" height="96" alt="Signal Conduit"></a>
 
 Enclosed signal · routes in all six directions.
 
@@ -29,14 +29,14 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="48" height="48" alt="Copper Plate"></a> ×2</td>
-<td align="center" width="72" height="64"><a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="48" height="48" alt="Signal Wire"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="48" height="48" alt="Signal Wire"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,12 +60,12 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 </tr>
 </table>
 
-**Output:** <a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="56" height="56" alt="Signal Conduit"><br>Signal Conduit</a> ×2
+**Output:** <a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="56" height="56" alt="Signal Conduit"><br>Signal Conduit</a> ×2
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
-| <a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="32" height="32" alt="Signal Wire"></a> [Signal Wire](Item-signal-wire) | 1 |
+| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
+| <a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="32" height="32" alt="Signal Wire"></a> [Signal Wire](Item-signal-wire) | 1 |
 
 ## Used to make
 
@@ -73,5 +73,5 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-signal-relay#recipe-1" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png" width="32" height="32" alt="Signal Relay"></a> ×1 [Signal Relay](Item-signal-relay) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-relay#recipe-1) |
-| <a href="Item-tank-valve#recipe-1" title="Signal Valve Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/166.png" width="32" height="32" alt="Signal Valve Port"></a> ×1 [Signal Valve Port](Item-tank-valve) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-valve#recipe-1) |
+| <a href="Item-signal-relay#recipe-1" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png?v=d388ecb74238" width="32" height="32" alt="Signal Relay"></a> ×1 [Signal Relay](Item-signal-relay) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-relay#recipe-1) |
+| <a href="Item-tank-valve#recipe-1" title="Signal Valve Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/166.png?v=d8702610767c" width="32" height="32" alt="Signal Valve Port"></a> ×1 [Signal Valve Port](Item-tank-valve) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-valve#recipe-1) |

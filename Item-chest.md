@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png" width="96" height="96" alt="Chest"></a>
+<a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=42ec6d9b7fc8" width="96" height="96" alt="Chest"></a>
 
 A placed container with **27 inventory slots**.
 
@@ -29,30 +29,30 @@ Open with **E or right-click** to store items. An [Extractor](Item-extractor) ca
 
 ### Recipe 1
 
-**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
+**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
 </tr>
 </table>
 
-**Output:** <a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png" width="56" height="56" alt="Chest"><br>Chest</a> ×1
+**Output:** <a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=42ec6d9b7fc8" width="56" height="56" alt="Chest"><br>Chest</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 8 |
+| <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 8 |

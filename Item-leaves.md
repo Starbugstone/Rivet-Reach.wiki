@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-leaves" title="Leaves"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/5.png" width="96" height="96" alt="Leaves"></a>
+<a href="Item-leaves" title="Leaves"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/5.png?v=bf6bdef3326a" width="96" height="96" alt="Leaves"></a>
 
 Leaf blocks form tree canopies and can be used for foliage decoration.
 

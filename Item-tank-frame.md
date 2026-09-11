@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-tank-frame" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png" width="96" height="96" alt="Reinforced Tank Frame"></a>
+<a href="Item-tank-frame" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png?v=e269cc39938d" width="96" height="96" alt="Reinforced Tank Frame"></a>
 
 Use on every edge and corner · outer size 3–9 per axis.
 
@@ -29,15 +29,15 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="48" height="48" alt="Copper Plate"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="48" height="48" alt="Iron Plate"></a> ×3</td>
-<td align="center" width="72" height="64"><a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="48" height="48" alt="Rivets"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="48" height="48" alt="Iron Plate"></a> ×3</td>
+<td align="center" width="72" height="64"><a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="48" height="48" alt="Rivets"></a> ×4</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -60,10 +60,10 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 </tr>
 </table>
 
-**Output:** <a href="Item-tank-frame" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png" width="56" height="56" alt="Reinforced Tank Frame"><br>Reinforced Tank Frame</a> ×4
+**Output:** <a href="Item-tank-frame" title="Reinforced Tank Frame"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png?v=e269cc39938d" width="56" height="56" alt="Reinforced Tank Frame"><br>Reinforced Tank Frame</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 1 |
-| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 3 |
-| <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="32" height="32" alt="Rivets"></a> [Rivets](Item-rivets) | 4 |
+| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 1 |
+| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 3 |
+| <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="32" height="32" alt="Rivets"></a> [Rivets](Item-rivets) | 4 |

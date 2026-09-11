@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="96" height="96" alt="Signal Wire"></a>
+<a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="96" height="96" alt="Signal Wire"></a>
 
 Floor wire · horizontal connections only.
 
@@ -29,14 +29,14 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="48" height="48" alt="Azure Crystal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="48" height="48" alt="Copper Wire"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="48" height="48" alt="Azure Crystal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="48" height="48" alt="Copper Wire"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,12 +60,12 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 </tr>
 </table>
 
-**Output:** <a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="56" height="56" alt="Signal Wire"><br>Signal Wire</a> ×4
+**Output:** <a href="Item-signal-wire" title="Signal Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="56" height="56" alt="Signal Wire"><br>Signal Wire</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="32" height="32" alt="Azure Crystal"></a> [Azure Crystal](Item-azure-crystal) | 1 |
-| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 1 |
+| <a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> [Azure Crystal](Item-azure-crystal) | 1 |
+| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 1 |
 
 ## Used to make
 
@@ -73,7 +73,7 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-signal-conduit#recipe-1" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="32" height="32" alt="Signal Conduit"></a> ×2 [Signal Conduit](Item-signal-conduit) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-conduit#recipe-1) |
-| <a href="Item-workshop-hatch#recipe-1" title="Workshop Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/137.png" width="32" height="32" alt="Workshop Hatch"></a> ×1 [Workshop Hatch](Item-workshop-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-hatch#recipe-1) |
-| <a href="Item-inventory-sensor#recipe-1" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png" width="32" height="32" alt="Inventory Sensor"></a> ×1 [Inventory Sensor](Item-inventory-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-inventory-sensor#recipe-1) |
-| <a href="Item-tank-sensor#recipe-1" title="Tank Level Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/167.png" width="32" height="32" alt="Tank Level Sensor"></a> ×1 [Tank Level Sensor](Item-tank-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-sensor#recipe-1) |
+| <a href="Item-signal-conduit#recipe-1" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="32" height="32" alt="Signal Conduit"></a> ×2 [Signal Conduit](Item-signal-conduit) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-conduit#recipe-1) |
+| <a href="Item-workshop-hatch#recipe-1" title="Workshop Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/137.png?v=d8211994a61b" width="32" height="32" alt="Workshop Hatch"></a> ×1 [Workshop Hatch](Item-workshop-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-hatch#recipe-1) |
+| <a href="Item-inventory-sensor#recipe-1" title="Inventory Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/149.png?v=6ec92bee0bae" width="32" height="32" alt="Inventory Sensor"></a> ×1 [Inventory Sensor](Item-inventory-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-inventory-sensor#recipe-1) |
+| <a href="Item-tank-sensor#recipe-1" title="Tank Level Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/167.png?v=75bb7482ab3a" width="32" height="32" alt="Tank Level Sensor"></a> ×1 [Tank Level Sensor](Item-tank-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-sensor#recipe-1) |

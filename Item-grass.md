@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-grass" title="Grass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/1.png" width="96" height="96" alt="Grass"></a>
+<a href="Item-grass" title="Grass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/1.png?v=246ad7e0ec16" width="96" height="96" alt="Grass"></a>
 
 The grassy surface of temperate terrain. Breaking it gives [Dirt](Item-dirt).
 

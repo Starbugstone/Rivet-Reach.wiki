@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="96" height="96" alt="Iron Cog"></a>
+<a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="96" height="96" alt="Iron Cog"></a>
 
 An iron mechanical component used in machines and item extraction.
 
@@ -24,14 +24,14 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png" width="48" height="48" alt="Iron ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -55,11 +55,11 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="56" height="56" alt="Iron Cog"><br>Iron Cog</a> ×1
+**Output:** <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="56" height="56" alt="Iron Cog"><br>Iron Cog</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 2 |
+| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 2 |
 
 ## Used to make
 
@@ -67,11 +67,11 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-workshop-hatch#recipe-1" title="Workshop Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/137.png" width="32" height="32" alt="Workshop Hatch"></a> ×1 [Workshop Hatch](Item-workshop-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-hatch#recipe-1) |
-| <a href="Item-boiler-engine#recipe-1" title="Boiler Engine"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/140.png" width="32" height="32" alt="Boiler Engine"></a> ×1 [Boiler Engine](Item-boiler-engine) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-boiler-engine#recipe-1) |
-| <a href="Item-alternator#recipe-1" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png" width="32" height="32" alt="Alternator"></a> ×1 [Alternator](Item-alternator) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-alternator#recipe-1) |
-| <a href="Item-crusher#recipe-1" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png" width="32" height="32" alt="Crusher"></a> ×1 [Crusher](Item-crusher) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-crusher#recipe-1) |
-| <a href="Item-pump#recipe-1" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png" width="32" height="32" alt="Pump"></a> ×1 [Pump](Item-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-pump#recipe-1) |
-| <a href="Item-drill#recipe-1" title="Drill"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/144.png" width="32" height="32" alt="Drill"></a> ×1 [Drill](Item-drill) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-drill#recipe-1) |
-| <a href="Item-extractor#recipe-1" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png" width="32" height="32" alt="Extractor"></a> ×1 [Extractor](Item-extractor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-extractor#recipe-1) |
-| <a href="Item-tank-controller#recipe-1" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png" width="32" height="32" alt="Tank Controller"></a> ×1 [Tank Controller](Item-tank-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-controller#recipe-1) |
+| <a href="Item-workshop-hatch#recipe-1" title="Workshop Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/137.png?v=d8211994a61b" width="32" height="32" alt="Workshop Hatch"></a> ×1 [Workshop Hatch](Item-workshop-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-hatch#recipe-1) |
+| <a href="Item-boiler-engine#recipe-1" title="Boiler Engine"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/140.png?v=6b4ead7ac523" width="32" height="32" alt="Boiler Engine"></a> ×1 [Boiler Engine](Item-boiler-engine) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-boiler-engine#recipe-1) |
+| <a href="Item-alternator#recipe-1" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png?v=e6258c5fe783" width="32" height="32" alt="Alternator"></a> ×1 [Alternator](Item-alternator) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-alternator#recipe-1) |
+| <a href="Item-crusher#recipe-1" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="32" height="32" alt="Crusher"></a> ×1 [Crusher](Item-crusher) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-crusher#recipe-1) |
+| <a href="Item-pump#recipe-1" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="32" height="32" alt="Pump"></a> ×1 [Pump](Item-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-pump#recipe-1) |
+| <a href="Item-drill#recipe-1" title="Drill"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/144.png?v=a754dcae1fac" width="32" height="32" alt="Drill"></a> ×1 [Drill](Item-drill) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-drill#recipe-1) |
+| <a href="Item-extractor#recipe-1" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png?v=1b672fb0492f" width="32" height="32" alt="Extractor"></a> ×1 [Extractor](Item-extractor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-extractor#recipe-1) |
+| <a href="Item-tank-controller#recipe-1" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png?v=586feac8556b" width="32" height="32" alt="Tank Controller"></a> ×1 [Tank Controller](Item-tank-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-controller#recipe-1) |

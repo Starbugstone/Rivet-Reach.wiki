@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png" width="96" height="96" alt="Wood hoe"></a>
+<a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="96" height="96" alt="Wood hoe"></a>
 
 Tills grass or dirt into farmland and cuts leaves faster. Tools currently have no durability loss.
 
@@ -28,34 +28,34 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
+**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid. Horizontal mirroring is also accepted.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="48" height="48" alt="Stick"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="48" height="48" alt="Stick"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 </table>
 
-**Output:** <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png" width="56" height="56" alt="Wood hoe"><br>Wood hoe</a> ×1
+**Output:** <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="56" height="56" alt="Wood hoe"><br>Wood hoe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 2 |
-| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |
+| <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 2 |
+| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |
 
 ## Furnace fuel
 

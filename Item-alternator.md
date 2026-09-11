@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-alternator" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png" width="96" height="96" alt="Alternator"></a>
+<a href="Item-alternator" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png?v=e6258c5fe783" width="96" height="96" alt="Alternator"></a>
 
 Left shaft couples to Boiler · 400 W output.
 
@@ -29,15 +29,15 @@ See [Electricity and batteries](Electricity-and-batteries) for generator placeme
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="48" height="48" alt="Copper Wire"></a> ×8</td>
-<td align="center" width="72" height="64"><a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="48" height="48" alt="Iron Cog"></a> ×2</td>
-<td align="center" width="72" height="64"><a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="48" height="48" alt="Machine Casing"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="48" height="48" alt="Copper Wire"></a> ×8</td>
+<td align="center" width="72" height="64"><a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="48" height="48" alt="Iron Cog"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="48" height="48" alt="Machine Casing"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -60,10 +60,10 @@ See [Electricity and batteries](Electricity-and-batteries) for generator placeme
 </tr>
 </table>
 
-**Output:** <a href="Item-alternator" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png" width="56" height="56" alt="Alternator"><br>Alternator</a> ×1
+**Output:** <a href="Item-alternator" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png?v=e6258c5fe783" width="56" height="56" alt="Alternator"><br>Alternator</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 8 |
-| <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 2 |
-| <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 1 |
+| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 8 |
+| <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 2 |
+| <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 1 |

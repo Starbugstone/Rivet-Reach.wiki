@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-tank-controller" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png" width="96" height="96" alt="Tank Controller"></a>
+<a href="Item-tank-controller" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png?v=586feac8556b" width="96" height="96" alt="Tank Controller"></a>
 
 Exactly one · face outward · empty before dismantling.
 
@@ -29,15 +29,15 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="48" height="48" alt="Azure Crystal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="48" height="48" alt="Iron Cog"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="48" height="48" alt="Tank Wall"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="48" height="48" alt="Azure Crystal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="48" height="48" alt="Iron Cog"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png?v=18433b274205" width="48" height="48" alt="Tank Wall"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -60,10 +60,10 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 </tr>
 </table>
 
-**Output:** <a href="Item-tank-controller" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png" width="56" height="56" alt="Tank Controller"><br>Tank Controller</a> ×1
+**Output:** <a href="Item-tank-controller" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png?v=586feac8556b" width="56" height="56" alt="Tank Controller"><br>Tank Controller</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="32" height="32" alt="Azure Crystal"></a> [Azure Crystal](Item-azure-crystal) | 1 |
-| <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 1 |
-| <a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="32" height="32" alt="Tank Wall"></a> [Tank Wall](Item-tank-wall) | 1 |
+| <a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> [Azure Crystal](Item-azure-crystal) | 1 |
+| <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 1 |
+| <a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png?v=18433b274205" width="32" height="32" alt="Tank Wall"></a> [Tank Wall](Item-tank-wall) | 1 |

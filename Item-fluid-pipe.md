@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-fluid-pipe" title="Fluid Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png" width="96" height="96" alt="Fluid Pipe"></a>
+<a href="Item-fluid-pipe" title="Fluid Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png?v=8920d7665613" width="96" height="96" alt="Fluid Pipe"></a>
 
 Water only · sealed 100 mL transfers.
 
@@ -29,13 +29,13 @@ Join machine fluid outputs to accepting inputs. Open the pipe to add signal and 
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="48" height="48" alt="Copper Plate"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×2</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -60,11 +60,11 @@ Join machine fluid outputs to accepting inputs. Open the pipe to add signal and 
 </tr>
 </table>
 
-**Output:** <a href="Item-fluid-pipe" title="Fluid Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png" width="56" height="56" alt="Fluid Pipe"><br>Fluid Pipe</a> ×4
+**Output:** <a href="Item-fluid-pipe" title="Fluid Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png?v=8920d7665613" width="56" height="56" alt="Fluid Pipe"><br>Fluid Pipe</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
+| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
 
 ## Used to make
 
@@ -72,4 +72,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-tank-port#recipe-1" title="Tank Fluid Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png" width="32" height="32" alt="Tank Fluid Port"></a> ×1 [Tank Fluid Port](Item-tank-port) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-port#recipe-1) |
+| <a href="Item-tank-port#recipe-1" title="Tank Fluid Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png?v=8d106118803e" width="32" height="32" alt="Tank Fluid Port"></a> ×1 [Tank Fluid Port](Item-tank-port) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-port#recipe-1) |

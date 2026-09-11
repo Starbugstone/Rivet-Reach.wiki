@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-extractor" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png" width="96" height="96" alt="Extractor"></a>
+<a href="Item-extractor" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png?v=1b672fb0492f" width="96" height="96" alt="Extractor"></a>
 
 Chest on left → pipe on right · 4 items / sec.
 
@@ -29,14 +29,14 @@ Place a [Chest](Item-chest) on its left and an [Item Pipe](Item-item-pipe) on it
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="48" height="48" alt="Copper Wire"></a> ×2</td>
-<td align="center" width="72" height="64"><a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="48" height="48" alt="Iron Cog"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="48" height="48" alt="Copper Wire"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="48" height="48" alt="Iron Cog"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,9 +60,9 @@ Place a [Chest](Item-chest) on its left and an [Item Pipe](Item-item-pipe) on it
 </tr>
 </table>
 
-**Output:** <a href="Item-extractor" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png" width="56" height="56" alt="Extractor"><br>Extractor</a> ×1
+**Output:** <a href="Item-extractor" title="Extractor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/148.png?v=1b672fb0492f" width="56" height="56" alt="Extractor"><br>Extractor</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 2 |
-| <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 1 |
+| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 2 |
+| <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 1 |

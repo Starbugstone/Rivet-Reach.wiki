@@ -8,7 +8,7 @@ Blue Signal is Rivet Reach's **ON / OFF automation network**. Use it to switch m
 
 The machinery below is using Rivet Reach's real pipe/channel system. Fluid, power and Blue Signal can follow the same transport-pipe route, but each remains an independent network.
 
-![Actual in-game tank controls and fitted pipe channels](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/machinery-03-connected-controls-2026-09-10.png)
+![Actual in-game tank controls and fitted pipe channels](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/machinery-03-connected-controls-2026-09-10.png?v=7ba83004394d)
 
 ## Start here: make a simple signal circuit
 
@@ -16,11 +16,11 @@ The easiest first test is a **Lever → Signal Wire → Signal Indicator** circu
 
 <table>
 <tr>
-<td align="center"><a href="Item-lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png" width="80" alt="Lever"></a><br><b>Lever</b><br>ON / OFF</td>
+<td align="center"><a href="Item-lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="80" alt="Lever"></a><br><b>Lever</b><br>ON / OFF</td>
 <td align="center">→</td>
-<td align="center"><a href="Item-signal-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="80" alt="Signal Wire"></a><br><b>Signal Wire</b><br>carries the state</td>
+<td align="center"><a href="Item-signal-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="80" alt="Signal Wire"></a><br><b>Signal Wire</b><br>carries the state</td>
 <td align="center">→</td>
-<td align="center"><a href="Item-signal-indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png" width="80" alt="Signal Indicator"></a><br><b>Signal Indicator</b><br>shows the state</td>
+<td align="center"><a href="Item-signal-indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png?v=88f801534a8a" width="80" alt="Signal Indicator"></a><br><b>Signal Indicator</b><br>shows the state</td>
 </tr>
 </table>
 
@@ -38,12 +38,12 @@ If your route needs to turn vertically, use **Signal Conduit** instead of ordina
 
 | In-game part | What it does |
 |---|---|
-| <a href="Item-signal-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="72" alt="Signal Wire"></a><br>**Signal Wire** | Carries Blue Signal horizontally. Use it for simple flat runs. |
-| <a href="Item-signal-conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="72" alt="Signal Conduit"></a><br>**Signal Conduit** | Carries Blue Signal through all six directions, so it can route vertically as well as horizontally. It is also the item consumed when fitting a signal channel to a transport pipe in Survival. |
-| <a href="Item-signal-relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png" width="72" alt="Signal Relay"></a><br>**Signal Relay** | Directional signal part: **rear input → front output**. The output changes one simulation tick after the input. |
-| <a href="Item-lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png" width="72" alt="Lever"></a><br>**Lever** | Manual latched control. Use it once for ON and again for OFF. |
-| <a href="Item-button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png" width="72" alt="Button"></a><br>**Button** | Manual momentary control. Sends an **ON pulse for one second**, then returns to OFF automatically. |
-| <a href="Item-signal-indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png" width="72" alt="Signal Indicator"></a><br>**Signal Indicator** | Visual output that shows the current signal state. It does not require electricity. |
+| <a href="Item-signal-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="72" alt="Signal Wire"></a><br>**Signal Wire** | Carries Blue Signal horizontally. Use it for simple flat runs. |
+| <a href="Item-signal-conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="72" alt="Signal Conduit"></a><br>**Signal Conduit** | Carries Blue Signal through all six directions, so it can route vertically as well as horizontally. It is also the item consumed when fitting a signal channel to a transport pipe in Survival. |
+| <a href="Item-signal-relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png?v=d388ecb74238" width="72" alt="Signal Relay"></a><br>**Signal Relay** | Directional signal part: **rear input → front output**. The output changes one simulation tick after the input. |
+| <a href="Item-lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="72" alt="Lever"></a><br>**Lever** | Manual latched control. Use it once for ON and again for OFF. |
+| <a href="Item-button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png?v=fffb9203d4af" width="72" alt="Button"></a><br>**Button** | Manual momentary control. Sends an **ON pulse for one second**, then returns to OFF automatically. |
+| <a href="Item-signal-indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png?v=88f801534a8a" width="72" alt="Signal Indicator"></a><br>**Signal Indicator** | Visual output that shows the current signal state. It does not require electricity. |
 
 ## Control a machine
 
@@ -146,12 +146,12 @@ These are **shapeless recipes**: ingredient positions do not matter. The grid si
 
 | Part | Grid | Ingredients | Output |
 |---|---:|---|---:|
-| <a href="Item-signal-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png" width="64" alt="Signal Wire"></a><br>**Signal Wire** | **4×4** | Copper Wire ×1 + Azure Crystal ×1 | **×4** |
-| <a href="Item-signal-conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="64" alt="Signal Conduit"></a><br>**Signal Conduit** | **4×4** | Copper Plate ×2 + Signal Wire ×1 | **×2** |
-| <a href="Item-signal-relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png" width="64" alt="Signal Relay"></a><br>**Signal Relay** | **4×4** | Signal Conduit ×2 + Azure Crystal ×1 + Iron Plate ×1 | **×1** |
-| <a href="Item-lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png" width="64" alt="Lever"></a><br>**Lever** | **3×3** | Stick ×1 + Cobblestone ×1 + Azure Crystal ×1 | **×1** |
-| <a href="Item-button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png" width="64" alt="Button"></a><br>**Button** | **3×3** | Stone ×1 + Azure Crystal ×1 | **×1** |
-| <a href="Item-signal-indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png" width="64" alt="Signal Indicator"></a><br>**Signal Indicator** | **4×4** | Glass ×1 + Azure Crystal ×1 + Copper Wire ×1 | **×1** |
+| <a href="Item-signal-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/131.png?v=4104a27252f0" width="64" alt="Signal Wire"></a><br>**Signal Wire** | **4×4** | Copper Wire ×1 + Azure Crystal ×1 | **×4** |
+| <a href="Item-signal-conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="64" alt="Signal Conduit"></a><br>**Signal Conduit** | **4×4** | Copper Plate ×2 + Signal Wire ×1 | **×2** |
+| <a href="Item-signal-relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png?v=d388ecb74238" width="64" alt="Signal Relay"></a><br>**Signal Relay** | **4×4** | Signal Conduit ×2 + Azure Crystal ×1 + Iron Plate ×1 | **×1** |
+| <a href="Item-lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="64" alt="Lever"></a><br>**Lever** | **3×3** | Stick ×1 + Cobblestone ×1 + Azure Crystal ×1 | **×1** |
+| <a href="Item-button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png?v=fffb9203d4af" width="64" alt="Button"></a><br>**Button** | **3×3** | Stone ×1 + Azure Crystal ×1 | **×1** |
+| <a href="Item-signal-indicator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/136.png?v=88f801534a8a" width="64" alt="Signal Indicator"></a><br>**Signal Indicator** | **4×4** | Glass ×1 + Azure Crystal ×1 + Copper Wire ×1 | **×1** |
 
 The 4×4 recipes require the larger crafting grid used by the **Machinist's Bench**. Lever and Button can be made with a 3×3 grid.
 

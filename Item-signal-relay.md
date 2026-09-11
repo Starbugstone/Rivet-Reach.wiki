@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-signal-relay" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png" width="96" height="96" alt="Signal Relay"></a>
+<a href="Item-signal-relay" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png?v=d388ecb74238" width="96" height="96" alt="Signal Relay"></a>
 
 Rear input → front output · one tick delay.
 
@@ -29,15 +29,15 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="48" height="48" alt="Azure Crystal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="48" height="48" alt="Iron Plate"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="48" height="48" alt="Signal Conduit"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="48" height="48" alt="Azure Crystal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="48" height="48" alt="Iron Plate"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="48" height="48" alt="Signal Conduit"></a> ×2</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -60,10 +60,10 @@ See [Blue Signal](Blue-Signal) for connection directions and control examples. S
 </tr>
 </table>
 
-**Output:** <a href="Item-signal-relay" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png" width="56" height="56" alt="Signal Relay"><br>Signal Relay</a> ×1
+**Output:** <a href="Item-signal-relay" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png?v=d388ecb74238" width="56" height="56" alt="Signal Relay"><br>Signal Relay</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="32" height="32" alt="Azure Crystal"></a> [Azure Crystal](Item-azure-crystal) | 1 |
-| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 1 |
-| <a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png" width="32" height="32" alt="Signal Conduit"></a> [Signal Conduit](Item-signal-conduit) | 2 |
+| <a href="Item-azure-crystal" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> [Azure Crystal](Item-azure-crystal) | 1 |
+| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 1 |
+| <a href="Item-signal-conduit" title="Signal Conduit"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/132.png?v=5d9a8a0e5115" width="32" height="32" alt="Signal Conduit"></a> [Signal Conduit](Item-signal-conduit) | 2 |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-workshop-lamp" title="Workshop Lamp"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/139.png" width="96" height="96" alt="Workshop Lamp"></a>
+<a href="Item-workshop-lamp" title="Workshop Lamp"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/139.png?v=5cf4247ff1e3" width="96" height="96" alt="Workshop Lamp"></a>
 
 Power at rear · optional signal at front.
 
@@ -30,15 +30,15 @@ See [Electricity and batteries](Electricity-and-batteries) for generator placeme
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="48" height="48" alt="Copper Wire"></a> ×2</td>
-<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="48" height="48" alt="Iron Plate"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="48" height="48" alt="Glass"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="48" height="48" alt="Copper Wire"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="48" height="48" alt="Iron Plate"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="48" height="48" alt="Glass"></a> ×2</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -61,10 +61,10 @@ See [Electricity and batteries](Electricity-and-batteries) for generator placeme
 </tr>
 </table>
 
-**Output:** <a href="Item-workshop-lamp" title="Workshop Lamp"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/139.png" width="56" height="56" alt="Workshop Lamp"><br>Workshop Lamp</a> ×1
+**Output:** <a href="Item-workshop-lamp" title="Workshop Lamp"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/139.png?v=5cf4247ff1e3" width="56" height="56" alt="Workshop Lamp"><br>Workshop Lamp</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 2 |
-| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 1 |
-| <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="32" height="32" alt="Glass"></a> [Glass](Item-glass) | 2 |
+| <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 2 |
+| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 1 |
+| <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> [Glass](Item-glass) | 2 |

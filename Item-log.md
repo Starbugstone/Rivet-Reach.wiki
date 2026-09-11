@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png" width="96" height="96" alt="Log"></a>
+<a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="96" height="96" alt="Log"></a>
 
 Wood from tree trunks. It starts the plank, tool and charcoal crafting chains.
 
@@ -32,8 +32,8 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-planks#recipe-1" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png" width="32" height="32" alt="Planks"></a> ×4 [Planks](Item-planks) | Personal 2×2 | [View recipe](Item-planks#recipe-1) |
-| <a href="Item-charcoal#recipe-1" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png" width="32" height="32" alt="Charcoal"></a> ×1 [Charcoal](Item-charcoal) | [Furnace](Item-furnace) | [View recipe](Item-charcoal#recipe-1) |
+| <a href="Item-planks#recipe-1" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> ×4 [Planks](Item-planks) | Personal 2×2 | [View recipe](Item-planks#recipe-1) |
+| <a href="Item-charcoal#recipe-1" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> ×1 [Charcoal](Item-charcoal) | [Furnace](Item-furnace) | [View recipe](Item-charcoal#recipe-1) |
 
 ## Furnace fuel
 

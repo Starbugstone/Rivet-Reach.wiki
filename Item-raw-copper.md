@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png" width="96" height="96" alt="Raw copper"></a>
+<a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=fa8e0531d5ef" width="96" height="96" alt="Raw copper"></a>
 
 Raw metal obtained from an ore deposit. Smelt it directly for one ingot, or use a [Crusher](Item-crusher) to make two crushed pieces and smelt those for two ingots. Raw ore items cannot be placed back as ore blocks.
 
@@ -30,5 +30,5 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-copper-ingot#recipe-2" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-2) |
-| <a href="Item-crushed-copper#recipe-1" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png" width="32" height="32" alt="Crushed Copper"></a> ×2 [Crushed Copper](Item-crushed-copper) | [Crusher](Item-crusher) | [View recipe](Item-crushed-copper#recipe-1) |
+| <a href="Item-copper-ingot#recipe-2" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-2) |
+| <a href="Item-crushed-copper#recipe-1" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="32" height="32" alt="Crushed Copper"></a> ×2 [Crushed Copper](Item-crushed-copper) | [Crusher](Item-crusher) | [View recipe](Item-crushed-copper#recipe-1) |

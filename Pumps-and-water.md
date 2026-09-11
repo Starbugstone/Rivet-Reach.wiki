@@ -10,7 +10,7 @@ The most common mistake is placing the Pump **inside** the water layer. The Pump
 
 This is an actual in-game 2×2 renewable pool. Once two opposite corners have been filled and the water settles, all four cells are source water.
 
-![Actual in-game renewable water pool](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/fluid-renewable-pool.png)
+![Actual in-game renewable water pool](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/fluid-renewable-pool.png?v=8f9ed41816e1)
 
 ## Start here: build this simple pump setup
 
@@ -18,10 +18,10 @@ This is an actual in-game 2×2 renewable pool. Once two opposite corners have be
 
 | In-game block | Count | What it does |
 |---|---:|---|
-| <a href="Item-pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png" width="72" alt="Pump"></a><br>**Pump** | **1** | Removes the source block directly below it and buffers 10 L |
-| <a href="Item-power-cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png" width="72" alt="Power Cable"></a><br>**Power Cable** | As needed | Supplies the Pump's rear electrical socket |
-| <a href="Item-fluid-pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png" width="72" alt="Fluid Pipe"></a><br>**Fluid Pipe** | As needed | Carries water from the Pump's right-hand outlet |
-| <a href="Item-water-tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png" width="72" alt="Water Tank"></a><br>**Water Tank** | **1** optional | Easy destination for your first test; a multiblock tank or another water-consuming machine also works |
+| <a href="Item-pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="72" alt="Pump"></a><br>**Pump** | **1** | Removes the source block directly below it and buffers 10 L |
+| <a href="Item-power-cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="72" alt="Power Cable"></a><br>**Power Cable** | As needed | Supplies the Pump's rear electrical socket |
+| <a href="Item-fluid-pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png?v=8920d7665613" width="72" alt="Fluid Pipe"></a><br>**Fluid Pipe** | As needed | Carries water from the Pump's right-hand outlet |
+| <a href="Item-water-tank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/145.png?v=202bf791de3d" width="72" alt="Water Tank"></a><br>**Water Tank** | **1** optional | Easy destination for your first test; a multiblock tank or another water-consuming machine also works |
 
 Also bring **two Water Buckets**, or one bucket plus a nearby source where you can refill it.
 
@@ -103,7 +103,7 @@ The Pump stops when its 10 L buffer cannot accept another source extraction, so 
 
 The in-game Pump interface shows its source-water check, electrical allocation, signal state and internal water buffer.
 
-![Actual in-game Pump interface](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/industry-pump-ui.png)
+![Actual in-game Pump interface](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/industry-pump-ui.png?v=1f1a955646b2)
 
 A healthy setup has all three basics:
 
@@ -153,15 +153,15 @@ The Pump is crafted at the **4×4 Machinist's Bench**. Its recipe is shapeless, 
 
 <table>
 <tr>
-<td align="center"><a href="Item-machine-casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="64" alt="Machine Casing"></a><br><b>Machine Casing ×1</b></td>
+<td align="center"><a href="Item-machine-casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="64" alt="Machine Casing"></a><br><b>Machine Casing ×1</b></td>
 <td>+</td>
-<td align="center"><a href="Item-cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="64" alt="Iron Cog"></a><br><b>Iron Cog ×1</b></td>
+<td align="center"><a href="Item-cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="64" alt="Iron Cog"></a><br><b>Iron Cog ×1</b></td>
 <td>+</td>
-<td align="center"><a href="Item-copper-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png" width="64" alt="Copper Wire"></a><br><b>Copper Wire ×4</b></td>
+<td align="center"><a href="Item-copper-wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="64" alt="Copper Wire"></a><br><b>Copper Wire ×4</b></td>
 <td>+</td>
-<td align="center"><a href="Item-copper-plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="64" alt="Copper Plate"></a><br><b>Copper Plate ×2</b></td>
+<td align="center"><a href="Item-copper-plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="64" alt="Copper Plate"></a><br><b>Copper Plate ×2</b></td>
 <td>→</td>
-<td align="center"><a href="Item-pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png" width="72" alt="Pump"></a><br><b>Pump ×1</b></td>
+<td align="center"><a href="Item-pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="72" alt="Pump"></a><br><b>Pump ×1</b></td>
 </tr>
 </table>
 

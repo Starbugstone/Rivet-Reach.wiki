@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-tank-hatch" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png" width="96" height="96" alt="Tank Access Hatch"></a>
+<a href="Item-tank-hatch" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png?v=c4b9523ce431" width="96" height="96" alt="Tank Access Hatch"></a>
 
 10 L bucket transfers · one shared tank inventory.
 
@@ -29,14 +29,14 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="48" height="48" alt="Copper Plate"></a> ×2</td>
-<td align="center" width="72" height="64"><a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="48" height="48" alt="Tank Wall"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png?v=18433b274205" width="48" height="48" alt="Tank Wall"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,9 +60,9 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 </tr>
 </table>
 
-**Output:** <a href="Item-tank-hatch" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png" width="56" height="56" alt="Tank Access Hatch"><br>Tank Access Hatch</a> ×1
+**Output:** <a href="Item-tank-hatch" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png?v=c4b9523ce431" width="56" height="56" alt="Tank Access Hatch"><br>Tank Access Hatch</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
-| <a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="32" height="32" alt="Tank Wall"></a> [Tank Wall](Item-tank-wall) | 1 |
+| <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
+| <a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png?v=18433b274205" width="32" height="32" alt="Tank Wall"></a> [Tank Wall](Item-tank-wall) | 1 |

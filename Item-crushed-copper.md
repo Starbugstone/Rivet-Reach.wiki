@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-crushed-copper" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png" width="96" height="96" alt="Crushed Copper"></a>
+<a href="Item-crushed-copper" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="96" height="96" alt="Crushed Copper"></a>
 
 Crushed ore from powered processing. Smelt each piece into one matching ingot; crushing doubles the ingot yield of a raw ore item.
 
@@ -24,15 +24,15 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png" width="40" height="40" alt="Crusher"><br>Crusher</a>
+**Station:** <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="40" height="40" alt="Crusher"><br>Crusher</a>
 
 **Processing time:** 5 seconds per operation at **160 W**. Reduced power slows progress.
 
-**Output:** <a href="Item-crushed-copper" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png" width="56" height="56" alt="Crushed Copper"><br>Crushed Copper</a> ×2
+**Output:** <a href="Item-crushed-copper" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="56" height="56" alt="Crushed Copper"><br>Crushed Copper</a> ×2
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png" width="32" height="32" alt="Raw copper"></a> [Raw copper](Item-raw-copper) | 1 |
+| <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=fa8e0531d5ef" width="32" height="32" alt="Raw copper"></a> [Raw copper](Item-raw-copper) | 1 |
 
 ## Used to make
 
@@ -40,4 +40,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-copper-ingot#recipe-3" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-3) |
+| <a href="Item-copper-ingot#recipe-3" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-3) |

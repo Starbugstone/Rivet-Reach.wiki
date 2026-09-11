@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-bedrock" title="Bedrock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/14.png" width="96" height="96" alt="Bedrock"></a>
+<a href="Item-bedrock" title="Bedrock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/14.png?v=7847c51f1bfa" width="96" height="96" alt="Bedrock"></a>
 
 The protected base of the world at **Y −256**. It stops hand mining, tools and drills.
 

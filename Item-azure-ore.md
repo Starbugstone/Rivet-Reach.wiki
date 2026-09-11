@@ -6,13 +6,13 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-azure-ore" title="Azure Ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/120.png" width="96" height="96" alt="Azure Ore"></a>
+<a href="Item-azure-ore" title="Azure Ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/120.png?v=81efa21a3e18" width="96" height="96" alt="Azure Ore"></a>
 
 Dark fractured stone threaded with bright blue crystal seams. A finite underground deposit found at **Y −96 to 8**, with the strongest generation preference near **Y −40**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining. Smelt the mined ore into an [Azure Crystal](Item-azure-crystal).
 
-![Azure ore seams in a natural underground deposit](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/azure-natural-deposit.png)
+![Azure ore seams in a natural underground deposit](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/azure-natural-deposit.png?v=061670dc7b7d)
 
-![The Azure ore model held in game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/azure-held.png)
+![The Azure ore model held in game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/azure-held.png?v=5881d1657dde)
 
 ## At a glance
 
@@ -26,7 +26,7 @@ Dark fractured stone threaded with bright blue crystal seams. A finite undergrou
 
 Find this deposit in stone. Mine it with a **copper pickaxe or better**.
 
-Mining yields <a href="Item-azure-ore" title="Azure Ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/120.png" width="40" height="40" alt="Azure Ore"><br>Azure Ore</a> ×1.
+Mining yields <a href="Item-azure-ore" title="Azure Ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/120.png?v=81efa21a3e18" width="40" height="40" alt="Azure Ore"><br>Azure Ore</a> ×1.
 
 ## Crafting and processing
 
@@ -38,4 +38,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-azure-crystal#recipe-1" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Furnace](Item-furnace) | [View recipe](Item-azure-crystal#recipe-1) |
+| <a href="Item-azure-crystal#recipe-1" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Furnace](Item-furnace) | [View recipe](Item-azure-crystal#recipe-1) |

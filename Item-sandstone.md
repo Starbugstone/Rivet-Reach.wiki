@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-sandstone" title="Sandstone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/91.png" width="96" height="96" alt="Sandstone"></a>
+<a href="Item-sandstone" title="Sandstone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/91.png?v=2360a9b7f350" width="96" height="96" alt="Sandstone"></a>
 
 A solid desert building block.
 

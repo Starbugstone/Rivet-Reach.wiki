@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="96" height="96" alt="Tank Wall"></a>
+<a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png?v=18433b274205" width="96" height="96" alt="Tank Wall"></a>
 
 Solid panel · required floor and roof.
 
@@ -29,14 +29,14 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 
 ### Recipe 1
 
-**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
+**Station:** <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="40" height="40" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> · 4×4
 
 **Shapeless:** slot positions do not matter. Keep each pictured ingredient stack and its quantity; the layout below is only an example.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="48" height="48" alt="Iron Plate"></a> ×4</td>
-<td align="center" width="72" height="64"><a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="48" height="48" alt="Machine Casing"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="48" height="48" alt="Iron Plate"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="48" height="48" alt="Machine Casing"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -60,12 +60,12 @@ Use this part in a sealed hollow tank. The [tank construction guide](Tanks) give
 </tr>
 </table>
 
-**Output:** <a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="56" height="56" alt="Tank Wall"><br>Tank Wall</a> ×4
+**Output:** <a href="Item-tank-wall" title="Tank Wall"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png?v=18433b274205" width="56" height="56" alt="Tank Wall"><br>Tank Wall</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 4 |
-| <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 1 |
+| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 4 |
+| <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 1 |
 
 ## Used to make
 
@@ -73,7 +73,7 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-tank-controller#recipe-1" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png" width="32" height="32" alt="Tank Controller"></a> ×1 [Tank Controller](Item-tank-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-controller#recipe-1) |
-| <a href="Item-tank-port#recipe-1" title="Tank Fluid Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png" width="32" height="32" alt="Tank Fluid Port"></a> ×1 [Tank Fluid Port](Item-tank-port) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-port#recipe-1) |
-| <a href="Item-tank-hatch#recipe-1" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png" width="32" height="32" alt="Tank Access Hatch"></a> ×1 [Tank Access Hatch](Item-tank-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-hatch#recipe-1) |
-| <a href="Item-tank-sensor#recipe-1" title="Tank Level Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/167.png" width="32" height="32" alt="Tank Level Sensor"></a> ×1 [Tank Level Sensor](Item-tank-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-sensor#recipe-1) |
+| <a href="Item-tank-controller#recipe-1" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png?v=586feac8556b" width="32" height="32" alt="Tank Controller"></a> ×1 [Tank Controller](Item-tank-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-controller#recipe-1) |
+| <a href="Item-tank-port#recipe-1" title="Tank Fluid Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png?v=8d106118803e" width="32" height="32" alt="Tank Fluid Port"></a> ×1 [Tank Fluid Port](Item-tank-port) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-port#recipe-1) |
+| <a href="Item-tank-hatch#recipe-1" title="Tank Access Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png?v=c4b9523ce431" width="32" height="32" alt="Tank Access Hatch"></a> ×1 [Tank Access Hatch](Item-tank-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-hatch#recipe-1) |
+| <a href="Item-tank-sensor#recipe-1" title="Tank Level Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/167.png?v=75bb7482ab3a" width="32" height="32" alt="Tank Level Sensor"></a> ×1 [Tank Level Sensor](Item-tank-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-sensor#recipe-1) |

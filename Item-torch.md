@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-torch" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png" width="96" height="96" alt="Torch"></a>
+<a href="Item-torch" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="96" height="96" alt="Torch"></a>
 
 A recoverable light source that attaches to a solid block’s top or side. Coal and charcoal recipes each produce four torches.
 
@@ -35,21 +35,21 @@ Place it on a supported top or side face to light the area. Removing its support
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="48" height="48" alt="Stick"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 </table>
 
-**Output:** <a href="Item-torch" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png" width="56" height="56" alt="Torch"><br>Torch</a> ×4
+**Output:** <a href="Item-torch" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="56" height="56" alt="Torch"><br>Torch</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 1 |
-| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 1 |
+| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 1 |
+| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 1 |
 
 ### Recipe 2
 
@@ -59,18 +59,18 @@ Place it on a supported top or side face to light the area. Removing its support
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png" width="48" height="48" alt="Charcoal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="48" height="48" alt="Charcoal"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="48" height="48" alt="Stick"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 </table>
 
-**Output:** <a href="Item-torch" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png" width="56" height="56" alt="Torch"><br>Torch</a> ×4
+**Output:** <a href="Item-torch" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="56" height="56" alt="Torch"><br>Torch</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png" width="32" height="32" alt="Charcoal"></a> [Charcoal](Item-charcoal) | 1 |
-| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 1 |
+| <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> [Charcoal](Item-charcoal) | 1 |
+| <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 1 |

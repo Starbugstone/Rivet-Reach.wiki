@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-snow" title="Snow"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/92.png" width="96" height="96" alt="Snow"></a>
+<a href="Item-snow" title="Snow"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/92.png?v=8c4542363cd0" width="96" height="96" alt="Snow"></a>
 
 A white surface block used for building.
 

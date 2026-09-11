@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-gold-ore" title="Gold ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/12.png" width="96" height="96" alt="Gold ore"></a>
+<a href="Item-gold-ore" title="Gold ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/12.png?v=37c5cd47e2b2" width="96" height="96" alt="Gold ore"></a>
 
 A finite underground deposit found at **Y −240 to −64**, with the strongest generation preference near **Y −160**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
 
@@ -22,7 +22,7 @@ A finite underground deposit found at **Y −240 to −64**, with the strongest 
 
 Find this deposit in stone. Mine it with a **iron pickaxe or better**.
 
-Mining yields <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png" width="40" height="40" alt="Raw gold"><br>Raw gold</a> ×1.
+Mining yields <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=4866962ff10a" width="40" height="40" alt="Raw gold"><br>Raw gold</a> ×1.
 
 ## Crafting and processing
 
