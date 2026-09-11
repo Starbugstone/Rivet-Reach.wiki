@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-copper-ore" title="Copper ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/10.png?v=d34cc1f5bc1d" width="96" height="96" alt="Copper ore"></a>
+<a href="Item-copper-ore" title="Copper ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/10.png?v=e25c31c3de4b" width="96" height="96" alt="Copper ore"></a>
 
-A finite underground deposit found at **Y −48 to 64**, with the strongest generation preference near **Y 16**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
+Orange copper seams and pockets in fractured dark stone. A finite underground deposit found at **Y −48 to 64**, with the strongest generation preference near **Y 16**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
 
 ## At a glance
 

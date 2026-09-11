@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-coal-ore" title="Coal ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/11.png?v=e71113c12209" width="96" height="96" alt="Coal ore"></a>
+<a href="Item-coal-ore" title="Coal ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/11.png?v=7a2395cb3e4e" width="96" height="96" alt="Coal ore"></a>
 
-A finite underground deposit found at **Y 0 to 80**, with the strongest generation preference near **Y 40**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
+Black coal pockets in lighter fractured host rock. A finite underground deposit found at **Y 0 to 80**, with the strongest generation preference near **Y 40**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
 
 ## At a glance
 

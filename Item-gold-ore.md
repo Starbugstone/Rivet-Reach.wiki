@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-gold-ore" title="Gold ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/12.png?v=37c5cd47e2b2" width="96" height="96" alt="Gold ore"></a>
+<a href="Item-gold-ore" title="Gold ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/12.png?v=f66b8c12eb9c" width="96" height="96" alt="Gold ore"></a>
 
-A finite underground deposit found at **Y −240 to −64**, with the strongest generation preference near **Y −160**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
+Golden seams and pockets in fractured dark stone. A finite underground deposit found at **Y −240 to −64**, with the strongest generation preference near **Y −160**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
 
 ## At a glance
 
