@@ -10,7 +10,7 @@ This is different from the single-block **Water Tank**, which stores 100 L on it
 
 This is an actual in-game Rivet Reach multiblock tank. The dark reinforced blocks make the frame, the large panels/glass fill the faces, and the controller/ports replace ordinary side panels.
 
-![Actual in-game multiblock tank](https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/.docs/verification/machinery-02-tank-hero-2026-09-10.png)
+![Actual in-game multiblock tank](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/machinery-02-tank-hero-2026-09-10.png)
 
 ## Start here: build this 3×3×3 tank
 
@@ -20,11 +20,11 @@ A 3×3×3 tank is the smallest possible multiblock tank. It has one empty block 
 
 | In-game block | Count | What it does |
 |---|---:|---|
-| <img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/160.png" width="72"><br>**Reinforced Tank Frame** | **20** | Every corner and every edge block |
-| <img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/161.png" width="72"><br>**Tank Wall** | **2** | Centre of the floor and roof |
-| <img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/163.png" width="72"><br>**Tank Controller** | **1** | Required. Forms and manages the tank |
-| <img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/165.png" width="72"><br>**Tank Access Hatch** | **1** | Optional but convenient for buckets |
-| <img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/164.png" width="72"><br>**Tank Fluid Port** | **2** | One INPUT and one OUTPUT in this example |
+| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png" width="72"><br>**Reinforced Tank Frame** | **20** | Every corner and every edge block |
+| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="72"><br>**Tank Wall** | **2** | Centre of the floor and roof |
+| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png" width="72"><br>**Tank Controller** | **1** | Required. Forms and manages the tank |
+| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png" width="72"><br>**Tank Access Hatch** | **1** | Optional but convenient for buckets |
+| <img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png" width="72"><br>**Tank Fluid Port** | **2** | One INPUT and one OUTPUT in this example |
 
 The **Access Hatch is optional** because the controller can also accept buckets. Any unused side-panel position can instead be a **Tank Wall** or **Reinforced Tank Glass**. A tank must have **exactly one Tank Controller**.
 
@@ -99,13 +99,13 @@ All tank-component recipes below use the **4×4 Machinist's Bench**. They are **
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/124.png" width="64"><br><b>Iron Plate ×3</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="64"><br><b>Iron Plate ×3</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/126.png" width="64"><br><b>Rivets ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="64"><br><b>Rivets ×4</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/123.png" width="64"><br><b>Copper Plate ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="64"><br><b>Copper Plate ×1</b></td>
 <td>→</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/160.png" width="72"><br><b>Frame ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/160.png" width="72"><br><b>Frame ×4</b></td>
 </tr>
 </table>
 
@@ -115,11 +115,11 @@ For the example tank you need **20 frames**, so craft this recipe **5 times**.
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/127.png" width="64"><br><b>Machine Casing ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png" width="64"><br><b>Machine Casing ×1</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/124.png" width="64"><br><b>Iron Plate ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png" width="64"><br><b>Iron Plate ×4</b></td>
 <td>→</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/161.png" width="72"><br><b>Tank Wall ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="72"><br><b>Tank Wall ×4</b></td>
 </tr>
 </table>
 
@@ -129,13 +129,13 @@ Keep some Tank Walls available: the controller, ports and hatch below are themse
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/161.png" width="64"><br><b>Tank Wall ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="64"><br><b>Tank Wall ×1</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/125.png" width="64"><br><b>Cog ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png" width="64"><br><b>Cog ×1</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/121.png" width="64"><br><b>Azure Crystal ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png" width="64"><br><b>Azure Crystal ×1</b></td>
 <td>→</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/163.png" width="72"><br><b>Controller ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png" width="72"><br><b>Controller ×1</b></td>
 </tr>
 </table>
 
@@ -145,11 +145,11 @@ Every tank needs **exactly one** controller.
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/161.png" width="64"><br><b>Tank Wall ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="64"><br><b>Tank Wall ×1</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/147.png" width="64"><br><b>Fluid Pipe ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/147.png" width="64"><br><b>Fluid Pipe ×1</b></td>
 <td>→</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/164.png" width="72"><br><b>Fluid Port ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png" width="72"><br><b>Fluid Port ×1</b></td>
 </tr>
 </table>
 
@@ -159,11 +159,11 @@ The example uses two ports so it can have a clearly separate INPUT and OUTPUT, b
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/161.png" width="64"><br><b>Tank Wall ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/161.png" width="64"><br><b>Tank Wall ×1</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/123.png" width="64"><br><b>Copper Plate ×2</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png" width="64"><br><b>Copper Plate ×2</b></td>
 <td>→</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/165.png" width="72"><br><b>Access Hatch ×1</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/165.png" width="72"><br><b>Access Hatch ×1</b></td>
 </tr>
 </table>
 
@@ -173,11 +173,11 @@ The hatch gives you another convenient place for 10 L bucket transfers. It is no
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/128.png" width="64"><br><b>Glass ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png" width="64"><br><b>Glass ×4</b></td>
 <td>+</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/126.png" width="64"><br><b>Rivets ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png" width="64"><br><b>Rivets ×4</b></td>
 <td>→</td>
-<td align="center"><img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/162.png" width="72"><br><b>Tank Glass ×4</b></td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/162.png" width="72"><br><b>Tank Glass ×4</b></td>
 </tr>
 </table>
 
@@ -233,7 +233,7 @@ These are not needed for your first tank.
 
 ### Signal Valve Port
 
-<img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/166.png" width="80">
+<img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/166.png" width="80">
 
 Craft **1 Tank Fluid Port + 1 Signal Conduit → 1 Signal Valve Port** at the Machinist's Bench.
 
@@ -241,7 +241,7 @@ It replaces an ordinary side port. Configure its fluid direction and connect Blu
 
 ### Tank Level Sensor
 
-<img src="https://raw.githubusercontent.com/Starbugstone/Rivet-Reach/main/Assets/RivetReach/Resources/Industry/Icons/167.png" width="80">
+<img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/167.png" width="80">
 
 Craft **1 Tank Wall + 1 Signal Wire + 1 Glass → 1 Tank Level Sensor** at the Machinist's Bench.
 
