@@ -245,7 +245,7 @@ It replaces an ordinary side port. Configure its fluid direction and connect Blu
 
 Craft **1 Tank Wall + 1 Signal Wire + 1 Glass → 1 Tank Level Sensor** at the Machinist's Bench.
 
-It outputs Blue Signal when the stored percentage reaches its configured threshold. See [Blue Signal](Blue-Signal.md).
+It outputs Blue Signal when the stored percentage reaches its configured threshold. See [Blue Signal](Blue-Signal).
 
 ## Troubleshooting
 
@@ -269,4 +269,4 @@ Breaking any shell block suspends normal transfers, but the stored liquid remain
 
 If you resize a tank smaller than its current contents can fit, drain enough liquid before the smaller structure can become valid.
 
-A bank of batteries is a different kind of multiblock and is **solid rather than hollow**: see the [battery-bank guide](Electricity-and-batteries.md).
+A bank of batteries is a different kind of multiblock and is **solid rather than hollow**: see the [battery-bank guide](Electricity-and-batteries).
