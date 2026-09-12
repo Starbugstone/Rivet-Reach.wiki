@@ -8,7 +8,8 @@
 
 <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="96" height="96" alt="Crusher"></a>
 
-1 raw copper / iron / gold → 2 crushed ore.
+1 raw ore → 2 crushed ore
+1 stone / cobblestone → 1 sand.
 
 ## At a glance
 
@@ -24,7 +25,7 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-Connect power on any face. Use [Item Pipes](Item-item-pipe) on any face and a selected [Wrench](Item-wrench) to set blue raw-ore inputs and red product outputs. Optional Blue Signal remains at the front. One raw copper, iron or gold makes two matching crushed pieces in five seconds at **160 W**. Smelt each piece in a [Furnace](Item-furnace). See [Pipes](Pipes).
+Connect power on any face. Use [Item Pipes](Item-item-pipe) on any face and a selected [Wrench](Item-wrench) to set blue ingredient inputs and red product outputs. Optional Blue Signal remains at the front. One raw copper, iron or gold makes two matching crushed pieces in five seconds at **160 W**. Smelt each piece in a [Furnace](Item-furnace). One [Stone](Item-stone) or [Cobblestone](Item-cobblestone) instead makes one [Sand](Item-sand), with the same time and power. See [Pipes](Pipes).
 
 ## Crafting and processing
 
@@ -75,6 +76,8 @@ The station is reusable; it is not consumed by these recipes.
 
 | Result | Station | Recipe |
 |---|---|---|
+| <a href="Item-sand#recipe-1" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> ×1 [Sand](Item-sand) | [Crusher](Item-crusher) | [View recipe](Item-sand#recipe-1) |
 | <a href="Item-crushed-iron#recipe-1" title="Crushed Iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/151.png?v=f7091ecf6357" width="32" height="32" alt="Crushed Iron"></a> ×2 [Crushed Iron](Item-crushed-iron) | [Crusher](Item-crusher) | [View recipe](Item-crushed-iron#recipe-1) |
 | <a href="Item-crushed-copper#recipe-1" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="32" height="32" alt="Crushed Copper"></a> ×2 [Crushed Copper](Item-crushed-copper) | [Crusher](Item-crusher) | [View recipe](Item-crushed-copper#recipe-1) |
 | <a href="Item-crushed-gold#recipe-1" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png?v=23dff4fa5b59" width="32" height="32" alt="Crushed Gold"></a> ×2 [Crushed Gold](Item-crushed-gold) | [Crusher](Item-crusher) | [View recipe](Item-crushed-gold#recipe-1) |
+| <a href="Item-sand#recipe-2" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> ×1 [Sand](Item-sand) | [Crusher](Item-crusher) | [View recipe](Item-sand#recipe-2) |

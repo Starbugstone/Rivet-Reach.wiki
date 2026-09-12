@@ -19,11 +19,33 @@ A pale building material that can be smelted into [Glass](Item-glass).
 
 ## How to obtain
 
-Gather sand from sandy terrain, including desert surfaces and water beds.
+Gather sand from sandy terrain, including desert surfaces and water beds, or crush one [Stone](Item-stone) or [Cobblestone](Item-cobblestone) into one sand in a powered [Crusher](Item-crusher).
 
 ## Crafting and processing
 
-There is no registered crafting or processing recipe for this item. Use the acquisition method above.
+### Recipe 1
+
+**Station:** <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="40" height="40" alt="Crusher"><br>Crusher</a>
+
+**Processing time:** 5 seconds per operation at **160 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-sand" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="56" height="56" alt="Sand"><br>Sand</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-stone" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> [Stone](Item-stone) | 1 |
+
+### Recipe 2
+
+**Station:** <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="40" height="40" alt="Crusher"><br>Crusher</a>
+
+**Processing time:** 5 seconds per operation at **160 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-sand" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="56" height="56" alt="Sand"><br>Sand</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png?v=7f67d33d9064" width="32" height="32" alt="Cobblestone"></a> [Cobblestone](Item-cobblestone) | 1 |
 
 ## Used to make
 

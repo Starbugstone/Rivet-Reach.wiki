@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **94 grid recipes, 11 furnace recipes and 3 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **94 grid recipes, 11 furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -166,9 +166,11 @@ Choose a result below to open its item page at the exact recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
+| <a href="Item-sand#recipe-1" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> ×1 [Sand](Item-sand) | [Crusher](Item-crusher) | [View recipe](Item-sand#recipe-1) |
 | <a href="Item-crushed-iron#recipe-1" title="Crushed Iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/151.png?v=f7091ecf6357" width="32" height="32" alt="Crushed Iron"></a> ×2 [Crushed Iron](Item-crushed-iron) | [Crusher](Item-crusher) | [View recipe](Item-crushed-iron#recipe-1) |
 | <a href="Item-crushed-copper#recipe-1" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="32" height="32" alt="Crushed Copper"></a> ×2 [Crushed Copper](Item-crushed-copper) | [Crusher](Item-crusher) | [View recipe](Item-crushed-copper#recipe-1) |
 | <a href="Item-crushed-gold#recipe-1" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png?v=23dff4fa5b59" width="32" height="32" alt="Crushed Gold"></a> ×2 [Crushed Gold](Item-crushed-gold) | [Crusher](Item-crusher) | [View recipe](Item-crushed-gold#recipe-1) |
+| <a href="Item-sand#recipe-2" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> ×1 [Sand](Item-sand) | [Crusher](Item-crusher) | [View recipe](Item-sand#recipe-2) |
 
 ## Workshop guides
 
