@@ -30,7 +30,7 @@ A stone furnace with a recessed arched firebox. The embers glow while fuel is bu
 
 ![Placed furnace in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/starter-furnace.png?v=9b0a8d468969)
 
-Connect [Item Pipes](Item-item-pipe) on any face. Blue Input accepts only smeltable ingredients or valid fuel and routes them to the correct slots; red Output takes finished products only. Use a [Wrench](Item-wrench) to set each end. See [the crusher → furnace setup](Pipes#example-crusher--furnace--chest).
+Connect [Item Pipes](Item-item-pipe) on any face. Blue Input at the back accepts fuel only; the other five faces accept smeltable ingredients only. Rear-fed logs burn as fuel, while logs entering another face become charcoal. Red Output takes finished products only. Use a [Wrench](Item-wrench) to set each end. See [the crusher → furnace setup](Pipes#example-crusher--furnace--chest).
 
 ## Crafting and processing
 

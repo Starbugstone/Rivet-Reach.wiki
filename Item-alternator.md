@@ -8,7 +8,7 @@
 
 <a href="Item-alternator" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png?v=e6258c5fe783" width="96" height="96" alt="Alternator"></a>
 
-Left shaft couples to Boiler · 400 W output.
+Left shaft couples to Boiler · 800 W output.
 
 ## At a glance
 
