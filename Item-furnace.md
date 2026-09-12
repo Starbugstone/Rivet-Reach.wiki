@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Recipes made here](#recipes-made-here)
 
-<a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="96" height="96" alt="Furnace"></a>
+<a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="96" height="96" alt="Furnace"></a>
 
 A fuel-burning station for smelting ore, making charcoal and glass, and cooking potatoes.
 
@@ -26,11 +26,15 @@ Make this item using the crafting or processing recipes below.
 
 Place and open it with **E or right-click**. Add an input, add fuel separately, and collect the output. Fuel continues burning after ignition even if input runs out. The recipes below list processing time and accepted fuels.
 
+A stone furnace with a recessed arched firebox. The embers glow while fuel is burning and go dark when it runs out.
+
+![Placed furnace in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/starter-furnace.png?v=9b0a8d468969)
+
 ## Crafting and processing
 
 ### Recipe 1
 
-**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
+**Station:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=b476d5c9a367" width="40" height="40" alt="Workbench"><br>Workbench</a> · 3×3
 
 **Shaped:** keep the arrangement below. The pattern can move within a compatible grid.
 
@@ -52,7 +56,7 @@ Place and open it with **E or right-click**. Add an input, add fuel separately, 
 </tr>
 </table>
 
-**Output:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="56" height="56" alt="Furnace"><br>Furnace</a> ×1
+**Output:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="56" height="56" alt="Furnace"><br>Furnace</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -69,7 +73,7 @@ The station is reusable; it is not consumed by these recipes.
 | <a href="Item-iron-ingot#recipe-2" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Furnace](Item-furnace) | [View recipe](Item-iron-ingot#recipe-2) |
 | <a href="Item-gold-ingot#recipe-2" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-2) |
 | <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |
-| <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=7e2a60af326b" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |
+| <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |
 | <a href="Item-azure-crystal#recipe-1" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Furnace](Item-furnace) | [View recipe](Item-azure-crystal#recipe-1) |
 | <a href="Item-glass#recipe-1" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Furnace](Item-furnace) | [View recipe](Item-glass#recipe-1) |
 | <a href="Item-copper-ingot#recipe-3" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-3) |

@@ -61,6 +61,7 @@
   "Item-gold-ingot.md",
   "Item-gold-ore.md",
   "Item-grass.md",
+  "Item-hand-crank.md",
   "Item-inventory-sensor.md",
   "Item-iron-axe.md",
   "Item-iron-block.md",
@@ -186,6 +187,7 @@
   "icons/168.png",
   "icons/169.png",
   "icons/17.png",
+  "icons/170.png",
   "icons/18.png",
   "icons/19.png",
   "icons/2.png",
@@ -270,6 +272,10 @@
   "images/machinery-02-tank-hero-2026-09-10.png",
   "images/machinery-03-connected-controls-2026-09-10.png",
   "images/machinery-05-steam-and-steel-2026-09-10.png",
+  "images/starter-chest.png",
+  "images/starter-furnace.png",
+  "images/starter-workbench.png",
+  "images/starter-workshop.png",
   "images/workshop-battery-bank-control-2026-09-10.png",
   "images/workshop-battery-bank-powered-lamp-2026-09-10.png"
 ]

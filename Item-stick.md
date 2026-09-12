@@ -80,6 +80,7 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-torch#recipe-1" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-1) |
 | <a href="Item-torch#recipe-2" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-2) |
 | <a href="Item-lever#recipe-1" title="Lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="32" height="32" alt="Lever"></a> ×1 [Lever](Item-lever) | [Workbench](Item-workbench) | [View recipe](Item-lever#recipe-1) |
+| <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
 
 ## Furnace fuel
 

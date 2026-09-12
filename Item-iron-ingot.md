@@ -47,7 +47,7 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 2
 
-**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="40" height="40" alt="Furnace"><br>Furnace</a>
+**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="40" height="40" alt="Furnace"><br>Furnace</a>
 
 **Processing time:** 10 seconds per operation.
 
@@ -63,7 +63,7 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 ### Recipe 3
 
-**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="40" height="40" alt="Furnace"><br>Furnace</a>
+**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="40" height="40" alt="Furnace"><br>Furnace</a>
 
 **Processing time:** 10 seconds per operation.
 
@@ -98,3 +98,4 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-iron-plate#recipe-1" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> ×3 [Iron Plate](Item-iron-plate) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-iron-plate#recipe-1) |
 | <a href="Item-cog#recipe-1" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="32" height="32" alt="Iron Cog"></a> ×1 [Iron Cog](Item-cog) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-cog#recipe-1) |
 | <a href="Item-rivets#recipe-1" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="32" height="32" alt="Rivets"></a> ×8 [Rivets](Item-rivets) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-rivets#recipe-1) |
+| <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |

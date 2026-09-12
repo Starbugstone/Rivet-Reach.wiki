@@ -32,7 +32,7 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-furnace#recipe-1" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="32" height="32" alt="Furnace"></a> ×1 [Furnace](Item-furnace) | [Workbench](Item-workbench) | [View recipe](Item-furnace#recipe-1) |
+| <a href="Item-furnace#recipe-1" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="32" height="32" alt="Furnace"></a> ×1 [Furnace](Item-furnace) | [Workbench](Item-workbench) | [View recipe](Item-furnace#recipe-1) |
 | <a href="Item-stone-axe#recipe-1" title="Stone axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/45.png?v=a1f807409ae2" width="32" height="32" alt="Stone axe"></a> ×1 [Stone axe](Item-stone-axe) | [Workbench](Item-workbench) | [View recipe](Item-stone-axe#recipe-1) |
 | <a href="Item-stone-pickaxe#recipe-1" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png?v=f1d5ee297115" width="32" height="32" alt="Stone pickaxe"></a> ×1 [Stone pickaxe](Item-stone-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-stone-pickaxe#recipe-1) |
 | <a href="Item-stone-sword#recipe-1" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png?v=19a945c25c97" width="32" height="32" alt="Stone sword"></a> ×1 [Stone sword](Item-stone-sword) | [Workbench](Item-workbench) | [View recipe](Item-stone-sword#recipe-1) |

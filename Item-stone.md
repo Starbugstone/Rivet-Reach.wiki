@@ -26,7 +26,7 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 1
 
-**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="40" height="40" alt="Furnace"><br>Furnace</a>
+**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="40" height="40" alt="Furnace"><br>Furnace</a>
 
 **Processing time:** 10 seconds per operation.
 

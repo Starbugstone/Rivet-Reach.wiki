@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make) · [Recipes made here](#recipes-made-here)
 
-<a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="96" height="96" alt="Workbench"></a>
+<a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=b476d5c9a367" width="96" height="96" alt="Workbench"></a>
 
 A placed crafting station with a **3×3 grid** for tools, armor, storage and the first Machinist’s Bench.
 
@@ -24,6 +24,10 @@ Make this item using the crafting or processing recipes below.
 ## Using it
 
 Place it, then press **E or right-click** to open it. The workbench can also make personal 2×2 recipes. See the [crafting guide](Crafting-Recipes) for the first steps.
+
+A wooden carpenter’s bench with iron-bound trestles, a vise and hand tools.
+
+![Placed workbench in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/starter-workbench.png?v=b1a61b4335e5)
 
 ## Crafting and processing
 
@@ -44,7 +48,7 @@ Place it, then press **E or right-click** to open it. The workbench can also mak
 </tr>
 </table>
 
-**Output:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=aad0f0ee34d0" width="56" height="56" alt="Workbench"><br>Workbench</a> ×1
+**Output:** <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=b476d5c9a367" width="56" height="56" alt="Workbench"><br>Workbench</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -64,8 +68,8 @@ The station is reusable; it is not consumed by these recipes.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-furnace#recipe-1" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="32" height="32" alt="Furnace"></a> ×1 [Furnace](Item-furnace) | [Workbench](Item-workbench) | [View recipe](Item-furnace#recipe-1) |
-| <a href="Item-chest#recipe-1" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=42ec6d9b7fc8" width="32" height="32" alt="Chest"></a> ×1 [Chest](Item-chest) | [Workbench](Item-workbench) | [View recipe](Item-chest#recipe-1) |
+| <a href="Item-furnace#recipe-1" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="32" height="32" alt="Furnace"></a> ×1 [Furnace](Item-furnace) | [Workbench](Item-workbench) | [View recipe](Item-furnace#recipe-1) |
+| <a href="Item-chest#recipe-1" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=19d5edd3c7a9" width="32" height="32" alt="Chest"></a> ×1 [Chest](Item-chest) | [Workbench](Item-workbench) | [View recipe](Item-chest#recipe-1) |
 | <a href="Item-wood-axe#recipe-1" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png?v=1565fd7dc9e0" width="32" height="32" alt="Wood axe"></a> ×1 [Wood axe](Item-wood-axe) | [Workbench](Item-workbench) | [View recipe](Item-wood-axe#recipe-1) |
 | <a href="Item-wood-pickaxe#recipe-1" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png?v=8bf39fc959e7" width="32" height="32" alt="Wood pickaxe"></a> ×1 [Wood pickaxe](Item-wood-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-wood-pickaxe#recipe-1) |
 | <a href="Item-wood-sword#recipe-1" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png?v=4d77cb76603a" width="32" height="32" alt="Wood sword"></a> ×1 [Wood sword](Item-wood-sword) | [Workbench](Item-workbench) | [View recipe](Item-wood-sword#recipe-1) |
@@ -112,3 +116,4 @@ The station is reusable; it is not consumed by these recipes.
 | <a href="Item-machinist-bench#recipe-1" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="32" height="32" alt="Machinist&#x27;s Bench"></a> ×1 [Machinist's Bench](Item-machinist-bench) | [Workbench](Item-workbench) | [View recipe](Item-machinist-bench#recipe-1) |
 | <a href="Item-lever#recipe-1" title="Lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="32" height="32" alt="Lever"></a> ×1 [Lever](Item-lever) | [Workbench](Item-workbench) | [View recipe](Item-lever#recipe-1) |
 | <a href="Item-button#recipe-1" title="Button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png?v=fffb9203d4af" width="32" height="32" alt="Button"></a> ×1 [Button](Item-button) | [Workbench](Item-workbench) | [View recipe](Item-button#recipe-1) |
+| <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |

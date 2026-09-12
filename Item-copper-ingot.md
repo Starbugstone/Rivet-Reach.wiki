@@ -47,7 +47,7 @@ Make this item using the crafting or processing recipes below.
 
 ### Recipe 2
 
-**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="40" height="40" alt="Furnace"><br>Furnace</a>
+**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="40" height="40" alt="Furnace"><br>Furnace</a>
 
 **Processing time:** 10 seconds per operation.
 
@@ -63,7 +63,7 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 ### Recipe 3
 
-**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=6ae3cdc0ec26" width="40" height="40" alt="Furnace"><br>Furnace</a>
+**Station:** <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="40" height="40" alt="Furnace"><br>Furnace</a>
 
 **Processing time:** 10 seconds per operation.
 
@@ -96,3 +96,4 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-machinist-bench#recipe-1" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="32" height="32" alt="Machinist&#x27;s Bench"></a> ×1 [Machinist's Bench](Item-machinist-bench) | [Workbench](Item-workbench) | [View recipe](Item-machinist-bench#recipe-1) |
 | <a href="Item-copper-wire#recipe-1" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> ×4 [Copper Wire](Item-copper-wire) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-copper-wire#recipe-1) |
 | <a href="Item-copper-plate#recipe-1" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> ×3 [Copper Plate](Item-copper-plate) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-copper-plate#recipe-1) |
+| <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
