@@ -8,7 +8,7 @@
 
 <a href="Item-copper-ore" title="Copper ore"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/10.png?v=e25c31c3de4b" width="96" height="96" alt="Copper ore"></a>
 
-Orange copper seams and pockets in fractured dark stone. A finite underground deposit found at **Y −48 to 64**, with the strongest generation preference near **Y 16**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining.
+Orange copper seams and pockets in fractured dark stone. A finite underground deposit found at **Y −48 to 64**, with the strongest generation preference near **Y 16**. These are world heights, not depth below the surface. Ore replaces stone and does not regenerate after mining. Mining drops one [Raw Copper](Item-raw-copper) with this same stylised ore-block appearance, ready for smelting or crushing.
 
 ## At a glance
 
@@ -22,7 +22,7 @@ Orange copper seams and pockets in fractured dark stone. A finite underground de
 
 Find this deposit in stone. Mine it with a **stone pickaxe or better**.
 
-Mining yields <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=fa8e0531d5ef" width="40" height="40" alt="Raw copper"><br>Raw copper</a> ×1.
+Mining yields <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=e25c31c3de4b" width="40" height="40" alt="Raw copper"><br>Raw copper</a> ×1.
 
 ## Crafting and processing
 

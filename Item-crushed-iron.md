@@ -32,7 +32,7 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-raw-iron" title="Raw iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/15.png?v=690e42bb0ffb" width="32" height="32" alt="Raw iron"></a> [Raw iron](Item-raw-iron) | 1 |
+| <a href="Item-raw-iron" title="Raw iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/15.png?v=754544f87fed" width="32" height="32" alt="Raw iron"></a> [Raw iron](Item-raw-iron) | 1 |
 
 ## Used to make
 

@@ -32,7 +32,7 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=fa8e0531d5ef" width="32" height="32" alt="Raw copper"></a> [Raw copper](Item-raw-copper) | 1 |
+| <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=e25c31c3de4b" width="32" height="32" alt="Raw copper"></a> [Raw copper](Item-raw-copper) | 1 |
 
 ## Used to make
 
