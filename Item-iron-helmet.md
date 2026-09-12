@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-iron-helmet" title="Iron helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/74.png?v=1823f98f378a" width="96" height="96" alt="Iron helmet"></a>
+<a href="Item-iron-helmet" title="Iron helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/74.png?v=5a956e38d4df" width="96" height="96" alt="Iron helmet"></a>
 
-Equip in the head armor slot to add 2 protection points. Armor reduces incoming damage and currently has no durability loss.
+Equip in the head armor slot to add 2 protection points. The equipped piece appears on your explorer and the inventory portrait. Armor reduces incoming damage and currently has no durability loss.
 
 ## At a glance
 
@@ -31,14 +31,14 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -47,8 +47,8 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-helmet" title="Iron helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/74.png?v=1823f98f378a" width="56" height="56" alt="Iron helmet"><br>Iron helmet</a> ×1
+**Output:** <a href="Item-iron-helmet" title="Iron helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/74.png?v=5a956e38d4df" width="56" height="56" alt="Iron helmet"><br>Iron helmet</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 5 |
+| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 5 |

@@ -23,7 +23,7 @@ Craft at a 3×3 workbench from 2 copper ingots, 1 iron ingot, 1 stick and 2 plan
 
 ## Using it
 
-Select it and right-click a battery side to attach its rear power socket. Aim at the placed crank and right-click or press Interact for one turn; hold right-click to repeat. Connected loads use power first, then surplus charges eligible batteries. See [Electricity and batteries](Electricity-and-batteries#starting-power-with-a-hand-crank).
+Select it and right-click a battery side to attach it. Aim at the placed crank and right-click or press Interact for one turn; hold right-click to repeat. Connected loads use power first, then surplus charges eligible batteries. Power cables can connect on any face. See [Electricity and batteries](Electricity-and-batteries#starting-power-with-a-hand-crank).
 
 ## Crafting and processing
 
@@ -37,10 +37,10 @@ Select it and right-click a battery side to attach its rear power socket. Aim at
 <tr>
 <td align="center" width="72" height="64"><a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="48" height="48" alt="Planks"></a> ×2</td>
 <td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="48" height="48" alt="Copper ingot"></a> ×2</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -57,5 +57,5 @@ Select it and right-click a battery side to attach its rear power socket. Aim at
 |---|---:|
 | <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 2 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 1 |
-| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 2 |
-| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 1 |
+| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 2 |
+| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 1 |

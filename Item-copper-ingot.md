@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="96" height="96" alt="Copper ingot"></a>
+<a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="96" height="96" alt="Copper ingot"></a>
 
 Smelted metal used in crafting. Direct smelting makes one ingot per raw ore; crushing first makes two crushed pieces, each worth one ingot.
 
@@ -39,7 +39,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×9
+**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×9
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -51,7 +51,7 @@ Make this item using the crafting or processing recipes below.
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×1
+**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -67,7 +67,7 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×1
+**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -88,10 +88,10 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-copper-sword#recipe-1" title="Copper sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/52.png?v=d596206f8c80" width="32" height="32" alt="Copper sword"></a> ×1 [Copper sword](Item-copper-sword) | [Workbench](Item-workbench) | [View recipe](Item-copper-sword#recipe-1) |
 | <a href="Item-copper-shovel#recipe-1" title="Copper shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/53.png?v=e34d5e725645" width="32" height="32" alt="Copper shovel"></a> ×1 [Copper shovel](Item-copper-shovel) | [Workbench](Item-workbench) | [View recipe](Item-copper-shovel#recipe-1) |
 | <a href="Item-copper-hoe#recipe-1" title="Copper hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/54.png?v=78df55e0732f" width="32" height="32" alt="Copper hoe"></a> ×1 [Copper hoe](Item-copper-hoe) | [Workbench](Item-workbench) | [View recipe](Item-copper-hoe#recipe-1) |
-| <a href="Item-copper-helmet#recipe-1" title="Copper helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/70.png?v=a1151e31439f" width="32" height="32" alt="Copper helmet"></a> ×1 [Copper helmet](Item-copper-helmet) | [Workbench](Item-workbench) | [View recipe](Item-copper-helmet#recipe-1) |
-| <a href="Item-copper-chestplate#recipe-1" title="Copper chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/71.png?v=ec19372dd1e2" width="32" height="32" alt="Copper chestplate"></a> ×1 [Copper chestplate](Item-copper-chestplate) | [Workbench](Item-workbench) | [View recipe](Item-copper-chestplate#recipe-1) |
-| <a href="Item-copper-leggings#recipe-1" title="Copper leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/72.png?v=4551f257c464" width="32" height="32" alt="Copper leggings"></a> ×1 [Copper leggings](Item-copper-leggings) | [Workbench](Item-workbench) | [View recipe](Item-copper-leggings#recipe-1) |
-| <a href="Item-copper-boots#recipe-1" title="Copper boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/73.png?v=cb1c0109c7ce" width="32" height="32" alt="Copper boots"></a> ×1 [Copper boots](Item-copper-boots) | [Workbench](Item-workbench) | [View recipe](Item-copper-boots#recipe-1) |
+| <a href="Item-copper-helmet#recipe-1" title="Copper helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/70.png?v=597ff88c7ce3" width="32" height="32" alt="Copper helmet"></a> ×1 [Copper helmet](Item-copper-helmet) | [Workbench](Item-workbench) | [View recipe](Item-copper-helmet#recipe-1) |
+| <a href="Item-copper-chestplate#recipe-1" title="Copper chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/71.png?v=560e67ec4317" width="32" height="32" alt="Copper chestplate"></a> ×1 [Copper chestplate](Item-copper-chestplate) | [Workbench](Item-workbench) | [View recipe](Item-copper-chestplate#recipe-1) |
+| <a href="Item-copper-leggings#recipe-1" title="Copper leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/72.png?v=9e47d8cd30f0" width="32" height="32" alt="Copper leggings"></a> ×1 [Copper leggings](Item-copper-leggings) | [Workbench](Item-workbench) | [View recipe](Item-copper-leggings#recipe-1) |
+| <a href="Item-copper-boots#recipe-1" title="Copper boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/73.png?v=e1acf4db6dad" width="32" height="32" alt="Copper boots"></a> ×1 [Copper boots](Item-copper-boots) | [Workbench](Item-workbench) | [View recipe](Item-copper-boots#recipe-1) |
 | <a href="Item-copper-block#recipe-1" title="Copper block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/67.png?v=557bed86918e" width="32" height="32" alt="Copper block"></a> ×1 [Copper block](Item-copper-block) | [Workbench](Item-workbench) | [View recipe](Item-copper-block#recipe-1) |
 | <a href="Item-machinist-bench#recipe-1" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="32" height="32" alt="Machinist&#x27;s Bench"></a> ×1 [Machinist's Bench](Item-machinist-bench) | [Workbench](Item-workbench) | [View recipe](Item-machinist-bench#recipe-1) |
 | <a href="Item-copper-wire#recipe-1" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> ×4 [Copper Wire](Item-copper-wire) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-copper-wire#recipe-1) |

@@ -36,8 +36,8 @@ Place and open it with **E or right-click** for 4×4 crafting. It also accepts s
 <table>
 <tr>
 <td align="center" width="72" height="64"><a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=b476d5c9a367" width="48" height="48" alt="Workbench"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="48" height="48" alt="Copper ingot"></a> ×2</td>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="48" height="48" alt="Iron ingot"></a> ×4</td>
+<td align="center" width="72" height="64"><a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="48" height="48" alt="Copper ingot"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×4</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -56,8 +56,8 @@ Place and open it with **E or right-click** for 4×4 crafting. It also accepts s
 | Ingredient | Total per operation |
 |---|---:|
 | <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=b476d5c9a367" width="32" height="32" alt="Workbench"></a> [Workbench](Item-workbench) | 1 |
-| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 2 |
-| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 4 |
+| <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> [Copper ingot](Item-copper-ingot) | 2 |
+| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 4 |
 
 ## Recipes made here
 

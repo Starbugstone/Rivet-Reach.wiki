@@ -3,6 +3,8 @@
 - [Home](Home)
 - [Items](Items)
 - [Crafting recipes](Crafting-Recipes)
+- [Pipes and wrench](Pipes)
+- [Wrench recipe](Item-wrench)
 - [Build a tank](Tanks)
 - [Pumps and water](Pumps-and-water)
 - [Electricity and batteries](Electricity-and-batteries)

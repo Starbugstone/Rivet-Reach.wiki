@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-helmet" title="Diamond helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/78.png?v=a888cf42c849" width="96" height="96" alt="Diamond helmet"></a>
+<a href="Item-diamond-helmet" title="Diamond helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/78.png?v=b12b571e5bc7" width="96" height="96" alt="Diamond helmet"></a>
 
-Equip in the head armor slot to add 3 protection points. Armor reduces incoming damage and currently has no durability loss.
+Equip in the head armor slot to add 3 protection points. The equipped piece appears on your explorer and the inventory portrait. Armor reduces incoming damage and currently has no durability loss.
 
 ## At a glance
 
@@ -47,7 +47,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-helmet" title="Diamond helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/78.png?v=a888cf42c849" width="56" height="56" alt="Diamond helmet"><br>Diamond helmet</a> ×1
+**Output:** <a href="Item-diamond-helmet" title="Diamond helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/78.png?v=b12b571e5bc7" width="56" height="56" alt="Diamond helmet"><br>Diamond helmet</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

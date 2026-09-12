@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-chestplate" title="Diamond chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/79.png?v=2479e4a83cfa" width="96" height="96" alt="Diamond chestplate"></a>
+<a href="Item-diamond-chestplate" title="Diamond chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/79.png?v=65b2f87dedea" width="96" height="96" alt="Diamond chestplate"></a>
 
-Equip in the chest armor slot to add 8 protection points. Armor reduces incoming damage and currently has no durability loss.
+Equip in the chest armor slot to add 8 protection points. The equipped piece appears on your explorer and the inventory portrait. Armor reduces incoming damage and currently has no durability loss.
 
 ## At a glance
 
@@ -47,7 +47,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-chestplate" title="Diamond chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/79.png?v=2479e4a83cfa" width="56" height="56" alt="Diamond chestplate"><br>Diamond chestplate</a> ×1
+**Output:** <a href="Item-diamond-chestplate" title="Diamond chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/79.png?v=65b2f87dedea" width="56" height="56" alt="Diamond chestplate"><br>Diamond chestplate</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

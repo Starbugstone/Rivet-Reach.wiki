@@ -30,5 +30,5 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-gold-ingot#recipe-2" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-2) |
+| <a href="Item-gold-ingot#recipe-2" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-2) |
 | <a href="Item-crushed-gold#recipe-1" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png?v=23dff4fa5b59" width="32" height="32" alt="Crushed Gold"></a> ×2 [Crushed Gold](Item-crushed-gold) | [Crusher](Item-crusher) | [View recipe](Item-crushed-gold#recipe-1) |

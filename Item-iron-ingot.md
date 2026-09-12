@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="96" height="96" alt="Iron ingot"></a>
+<a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="96" height="96" alt="Iron ingot"></a>
 
 Smelted metal used in crafting. Direct smelting makes one ingot per raw ore; crushing first makes two crushed pieces, each worth one ingot.
 
@@ -39,7 +39,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×9
+**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×9
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -51,7 +51,7 @@ Make this item using the crafting or processing recipes below.
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×1
+**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -67,7 +67,7 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=52fc7532c393" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×1
+**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -88,10 +88,10 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-iron-sword#recipe-1" title="Iron sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/57.png?v=d07fd7d4696e" width="32" height="32" alt="Iron sword"></a> ×1 [Iron sword](Item-iron-sword) | [Workbench](Item-workbench) | [View recipe](Item-iron-sword#recipe-1) |
 | <a href="Item-iron-shovel#recipe-1" title="Iron shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/58.png?v=a4380c746e9a" width="32" height="32" alt="Iron shovel"></a> ×1 [Iron shovel](Item-iron-shovel) | [Workbench](Item-workbench) | [View recipe](Item-iron-shovel#recipe-1) |
 | <a href="Item-iron-hoe#recipe-1" title="Iron hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/59.png?v=2f4043f0a2dd" width="32" height="32" alt="Iron hoe"></a> ×1 [Iron hoe](Item-iron-hoe) | [Workbench](Item-workbench) | [View recipe](Item-iron-hoe#recipe-1) |
-| <a href="Item-iron-helmet#recipe-1" title="Iron helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/74.png?v=1823f98f378a" width="32" height="32" alt="Iron helmet"></a> ×1 [Iron helmet](Item-iron-helmet) | [Workbench](Item-workbench) | [View recipe](Item-iron-helmet#recipe-1) |
-| <a href="Item-iron-chestplate#recipe-1" title="Iron chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/75.png?v=f2bc954eb4b5" width="32" height="32" alt="Iron chestplate"></a> ×1 [Iron chestplate](Item-iron-chestplate) | [Workbench](Item-workbench) | [View recipe](Item-iron-chestplate#recipe-1) |
-| <a href="Item-iron-leggings#recipe-1" title="Iron leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/76.png?v=9224c662006d" width="32" height="32" alt="Iron leggings"></a> ×1 [Iron leggings](Item-iron-leggings) | [Workbench](Item-workbench) | [View recipe](Item-iron-leggings#recipe-1) |
-| <a href="Item-iron-boots#recipe-1" title="Iron boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/77.png?v=ed498d90941b" width="32" height="32" alt="Iron boots"></a> ×1 [Iron boots](Item-iron-boots) | [Workbench](Item-workbench) | [View recipe](Item-iron-boots#recipe-1) |
+| <a href="Item-iron-helmet#recipe-1" title="Iron helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/74.png?v=5a956e38d4df" width="32" height="32" alt="Iron helmet"></a> ×1 [Iron helmet](Item-iron-helmet) | [Workbench](Item-workbench) | [View recipe](Item-iron-helmet#recipe-1) |
+| <a href="Item-iron-chestplate#recipe-1" title="Iron chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/75.png?v=b122f0af5fc7" width="32" height="32" alt="Iron chestplate"></a> ×1 [Iron chestplate](Item-iron-chestplate) | [Workbench](Item-workbench) | [View recipe](Item-iron-chestplate#recipe-1) |
+| <a href="Item-iron-leggings#recipe-1" title="Iron leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/76.png?v=f0513a343011" width="32" height="32" alt="Iron leggings"></a> ×1 [Iron leggings](Item-iron-leggings) | [Workbench](Item-workbench) | [View recipe](Item-iron-leggings#recipe-1) |
+| <a href="Item-iron-boots#recipe-1" title="Iron boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/77.png?v=7c33e132ae94" width="32" height="32" alt="Iron boots"></a> ×1 [Iron boots](Item-iron-boots) | [Workbench](Item-workbench) | [View recipe](Item-iron-boots#recipe-1) |
 | <a href="Item-iron-block#recipe-1" title="Iron block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/66.png?v=6e2cfd2eb6e9" width="32" height="32" alt="Iron block"></a> ×1 [Iron block](Item-iron-block) | [Workbench](Item-workbench) | [View recipe](Item-iron-block#recipe-1) |
 | <a href="Item-bucket#recipe-1" title="Bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/94.png?v=f07cc363023e" width="32" height="32" alt="Bucket"></a> ×1 [Bucket](Item-bucket) | [Workbench](Item-workbench) | [View recipe](Item-bucket#recipe-1) |
 | <a href="Item-machinist-bench#recipe-1" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="32" height="32" alt="Machinist&#x27;s Bench"></a> ×1 [Machinist's Bench](Item-machinist-bench) | [Workbench](Item-workbench) | [View recipe](Item-machinist-bench#recipe-1) |
@@ -99,3 +99,4 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-cog#recipe-1" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="32" height="32" alt="Iron Cog"></a> ×1 [Iron Cog](Item-cog) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-cog#recipe-1) |
 | <a href="Item-rivets#recipe-1" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="32" height="32" alt="Rivets"></a> ×8 [Rivets](Item-rivets) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-rivets#recipe-1) |
 | <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
+| <a href="Item-wrench#recipe-1" title="Wrench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/173.png?v=e1968d2392a5" width="32" height="32" alt="Wrench"></a> ×1 [Wrench](Item-wrench) | [Workbench](Item-workbench) | [View recipe](Item-wrench#recipe-1) |

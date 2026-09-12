@@ -30,5 +30,5 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-copper-ingot#recipe-2" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=6bad509349ad" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-2) |
+| <a href="Item-copper-ingot#recipe-2" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-2) |
 | <a href="Item-crushed-copper#recipe-1" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="32" height="32" alt="Crushed Copper"></a> ×2 [Crushed Copper](Item-crushed-copper) | [Crusher](Item-crusher) | [View recipe](Item-crushed-copper#recipe-1) |

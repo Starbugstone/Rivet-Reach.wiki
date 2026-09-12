@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="96" height="96" alt="Gold ingot"></a>
+<a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="96" height="96" alt="Gold ingot"></a>
 
 Smelted metal used in crafting. Direct smelting makes one ingot per raw ore; crushing first makes two crushed pieces, each worth one ingot.
 
@@ -39,7 +39,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="56" height="56" alt="Gold ingot"><br>Gold ingot</a> ×9
+**Output:** <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="56" height="56" alt="Gold ingot"><br>Gold ingot</a> ×9
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -51,7 +51,7 @@ Make this item using the crafting or processing recipes below.
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="56" height="56" alt="Gold ingot"><br>Gold ingot</a> ×1
+**Output:** <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="56" height="56" alt="Gold ingot"><br>Gold ingot</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -67,7 +67,7 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 **Processing time:** 10 seconds per operation.
 
-**Output:** <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="56" height="56" alt="Gold ingot"><br>Gold ingot</a> ×1
+**Output:** <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="56" height="56" alt="Gold ingot"><br>Gold ingot</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

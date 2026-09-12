@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-boots" title="Diamond boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/81.png?v=19822e88f496" width="96" height="96" alt="Diamond boots"></a>
+<a href="Item-diamond-boots" title="Diamond boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/81.png?v=6a20754ab5ef" width="96" height="96" alt="Diamond boots"></a>
 
-Equip in the feet armor slot to add 3 protection points. Armor reduces incoming damage and currently has no durability loss.
+Equip in the feet armor slot to add 3 protection points. The equipped piece appears on your explorer and the inventory portrait. Armor reduces incoming damage and currently has no durability loss.
 
 ## At a glance
 
@@ -47,7 +47,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-boots" title="Diamond boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/81.png?v=19822e88f496" width="56" height="56" alt="Diamond boots"><br>Diamond boots</a> ×1
+**Output:** <a href="Item-diamond-boots" title="Diamond boots"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/81.png?v=6a20754ab5ef" width="56" height="56" alt="Diamond boots"><br>Diamond boots</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

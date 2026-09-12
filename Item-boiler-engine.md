@@ -24,7 +24,7 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-See [Electricity and batteries](Electricity-and-batteries) for generator placement, power sockets and example circuits.
+Supply coal/charcoal and water manually or through configured item/fluid pipe inputs on any face. Use a selected [Wrench](Item-wrench) to set blue input arrows. Its right-hand mechanical shaft must still meet an [Alternator](Item-alternator). See [Pipes](Pipes) and [Electricity](Electricity-and-batteries).
 
 ## Crafting and processing
 

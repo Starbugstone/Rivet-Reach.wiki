@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-leggings" title="Diamond leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/80.png?v=fdf7dd54b9dd" width="96" height="96" alt="Diamond leggings"></a>
+<a href="Item-diamond-leggings" title="Diamond leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/80.png?v=97da63463494" width="96" height="96" alt="Diamond leggings"></a>
 
-Equip in the legs armor slot to add 6 protection points. Armor reduces incoming damage and currently has no durability loss.
+Equip in the legs armor slot to add 6 protection points. The equipped piece appears on your explorer and the inventory portrait. Armor reduces incoming damage and currently has no durability loss.
 
 ## At a glance
 
@@ -47,7 +47,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-leggings" title="Diamond leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/80.png?v=fdf7dd54b9dd" width="56" height="56" alt="Diamond leggings"><br>Diamond leggings</a> ×1
+**Output:** <a href="Item-diamond-leggings" title="Diamond leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/80.png?v=97da63463494" width="56" height="56" alt="Diamond leggings"><br>Diamond leggings</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

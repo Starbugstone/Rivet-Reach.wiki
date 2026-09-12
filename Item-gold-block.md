@@ -32,19 +32,19 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×1</td>
 </tr>
 </table>
 
@@ -52,7 +52,7 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="32" height="32" alt="Gold ingot"></a> [Gold ingot](Item-gold-ingot) | 9 |
+| <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> [Gold ingot](Item-gold-ingot) | 9 |
 
 ## Used to make
 
@@ -60,4 +60,4 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-gold-ingot#recipe-1" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=9a2c1c6434df" width="32" height="32" alt="Gold ingot"></a> ×9 [Gold ingot](Item-gold-ingot) | Personal 2×2 | [View recipe](Item-gold-ingot#recipe-1) |
+| <a href="Item-gold-ingot#recipe-1" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×9 [Gold ingot](Item-gold-ingot) | Personal 2×2 | [View recipe](Item-gold-ingot#recipe-1) |
