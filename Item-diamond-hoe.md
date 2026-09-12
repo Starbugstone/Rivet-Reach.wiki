@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-hoe" title="Diamond hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/64.png?v=f206c6938c4a" width="96" height="96" alt="Diamond hoe"></a>
+<a href="Item-diamond-hoe" title="Diamond hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/64.png?v=5e9a58366bea" width="96" height="96" alt="Diamond hoe"></a>
 
 Tills grass or dirt into farmland and cuts leaves faster. Tools currently have no durability loss.
 
@@ -33,8 +33,8 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -49,9 +49,9 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-hoe" title="Diamond hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/64.png?v=f206c6938c4a" width="56" height="56" alt="Diamond hoe"><br>Diamond hoe</a> ×1
+**Output:** <a href="Item-diamond-hoe" title="Diamond hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/64.png?v=5e9a58366bea" width="56" height="56" alt="Diamond hoe"><br>Diamond hoe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 2 |
+| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 2 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |

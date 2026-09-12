@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-shovel" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=414f371c7a0e" width="96" height="96" alt="Diamond shovel"></a>
+<a href="Item-diamond-shovel" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=4a1706454e65" width="96" height="96" alt="Diamond shovel"></a>
 
 Digs dirt, grass and farmland faster. Tools currently have no durability loss.
 
@@ -33,7 +33,7 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -49,9 +49,9 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-shovel" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=414f371c7a0e" width="56" height="56" alt="Diamond shovel"><br>Diamond shovel</a> ×1
+**Output:** <a href="Item-diamond-shovel" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=4a1706454e65" width="56" height="56" alt="Diamond shovel"><br>Diamond shovel</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 1 |
+| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 1 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |

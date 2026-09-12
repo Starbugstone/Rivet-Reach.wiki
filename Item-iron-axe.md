@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-iron-axe" title="Iron axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/55.png?v=26c2cce5b7c6" width="96" height="96" alt="Iron axe"></a>
+<a href="Item-iron-axe" title="Iron axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/55.png?v=1e740ddf3c60" width="96" height="96" alt="Iron axe"></a>
 
 Chops wood faster and fells connected tree sections above the cut. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-axe" title="Iron axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/55.png?v=26c2cce5b7c6" width="56" height="56" alt="Iron axe"><br>Iron axe</a> ×1
+**Output:** <a href="Item-iron-axe" title="Iron axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/55.png?v=1e740ddf3c60" width="56" height="56" alt="Iron axe"><br>Iron axe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

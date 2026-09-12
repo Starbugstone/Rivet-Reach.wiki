@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-iron-sword" title="Iron sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/57.png?v=49904d116a33" width="96" height="96" alt="Iron sword"></a>
+<a href="Item-iron-sword" title="Iron sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/57.png?v=d07fd7d4696e" width="96" height="96" alt="Iron sword"></a>
 
 A melee weapon. It can also cut leaves faster. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-sword" title="Iron sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/57.png?v=49904d116a33" width="56" height="56" alt="Iron sword"><br>Iron sword</a> ×1
+**Output:** <a href="Item-iron-sword" title="Iron sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/57.png?v=d07fd7d4696e" width="56" height="56" alt="Iron sword"><br>Iron sword</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

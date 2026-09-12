@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-bucket" title="Bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/94.png?v=b9ef5ba50d90" width="96" height="96" alt="Bucket"></a>
+<a href="Item-bucket" title="Bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/94.png?v=f07cc363023e" width="96" height="96" alt="Bucket"></a>
 
 An empty container for moving one water source, equivalent to **10 L**.
 
@@ -50,7 +50,7 @@ Use it on a source cell to collect water; flowing water cannot be collected. Mac
 </tr>
 </table>
 
-**Output:** <a href="Item-bucket" title="Bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/94.png?v=b9ef5ba50d90" width="56" height="56" alt="Bucket"><br>Bucket</a> ×1
+**Output:** <a href="Item-bucket" title="Bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/94.png?v=f07cc363023e" width="56" height="56" alt="Bucket"><br>Bucket</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="96" height="96" alt="Wood hoe"></a>
+<a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=f22b43f76fe9" width="96" height="96" alt="Wood hoe"></a>
 
 Tills grass or dirt into farmland and cuts leaves faster. Tools currently have no durability loss.
 
@@ -50,7 +50,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="56" height="56" alt="Wood hoe"><br>Wood hoe</a> ×1
+**Output:** <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=f22b43f76fe9" width="56" height="56" alt="Wood hoe"><br>Wood hoe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

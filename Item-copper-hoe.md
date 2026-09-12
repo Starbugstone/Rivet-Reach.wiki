@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-copper-hoe" title="Copper hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/54.png?v=557798d3a1e0" width="96" height="96" alt="Copper hoe"></a>
+<a href="Item-copper-hoe" title="Copper hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/54.png?v=78df55e0732f" width="96" height="96" alt="Copper hoe"></a>
 
 Tills grass or dirt into farmland and cuts leaves faster. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-hoe" title="Copper hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/54.png?v=557798d3a1e0" width="56" height="56" alt="Copper hoe"><br>Copper hoe</a> ×1
+**Output:** <a href="Item-copper-hoe" title="Copper hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/54.png?v=78df55e0732f" width="56" height="56" alt="Copper hoe"><br>Copper hoe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

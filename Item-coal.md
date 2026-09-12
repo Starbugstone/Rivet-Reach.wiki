@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="96" height="96" alt="Coal"></a>
+<a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="96" height="96" alt="Coal"></a>
 
 A mined fuel and torch ingredient. It powers a [Furnace](Item-furnace) or [Boiler Engine](Item-boiler-engine) and is also used to craft batteries.
 
@@ -40,7 +40,7 @@ Gather by mining [Coal ore](Item-coal-ore). Follow each block’s tool requireme
 </tr>
 </table>
 
-**Output:** <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="56" height="56" alt="Coal"><br>Coal</a> ×9
+**Output:** <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="56" height="56" alt="Coal"><br>Coal</a> ×9
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -53,7 +53,7 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-coal-block#recipe-1" title="Coal block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/65.png?v=6e835da57a1c" width="32" height="32" alt="Coal block"></a> ×1 [Coal block](Item-coal-block) | [Workbench](Item-workbench) | [View recipe](Item-coal-block#recipe-1) |
-| <a href="Item-torch#recipe-1" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=67f1c237cf86" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-1) |
+| <a href="Item-torch#recipe-1" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=05f5b3c7468e" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-1) |
 | <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png?v=3375bb8b5171" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |
 
 ## Furnace fuel

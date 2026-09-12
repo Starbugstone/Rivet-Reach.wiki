@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-pickaxe" title="Diamond pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/61.png?v=bf933d6e62e8" width="96" height="96" alt="Diamond pickaxe"></a>
+<a href="Item-diamond-pickaxe" title="Diamond pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/61.png?v=1d01caaa7344" width="96" height="96" alt="Diamond pickaxe"></a>
 
 Mines stone and ore when its tier meets the deposit’s requirement. Tools currently have no durability loss.
 
@@ -33,9 +33,9 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 </tr>
 <tr>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -49,9 +49,9 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-pickaxe" title="Diamond pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/61.png?v=bf933d6e62e8" width="56" height="56" alt="Diamond pickaxe"><br>Diamond pickaxe</a> ×1
+**Output:** <a href="Item-diamond-pickaxe" title="Diamond pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/61.png?v=1d01caaa7344" width="56" height="56" alt="Diamond pickaxe"><br>Diamond pickaxe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 3 |
+| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 3 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-iron-hoe" title="Iron hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/59.png?v=e343027bb96b" width="96" height="96" alt="Iron hoe"></a>
+<a href="Item-iron-hoe" title="Iron hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/59.png?v=2f4043f0a2dd" width="96" height="96" alt="Iron hoe"></a>
 
 Tills grass or dirt into farmland and cuts leaves faster. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-hoe" title="Iron hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/59.png?v=e343027bb96b" width="56" height="56" alt="Iron hoe"><br>Iron hoe</a> ×1
+**Output:** <a href="Item-iron-hoe" title="Iron hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/59.png?v=2f4043f0a2dd" width="56" height="56" alt="Iron hoe"><br>Iron hoe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

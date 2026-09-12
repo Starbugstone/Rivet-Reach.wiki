@@ -32,7 +32,7 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=4866962ff10a" width="32" height="32" alt="Raw gold"></a> [Raw gold](Item-raw-gold) | 1 |
+| <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=2d9b74c6e212" width="32" height="32" alt="Raw gold"></a> [Raw gold](Item-raw-gold) | 1 |
 
 ## Used to make
 

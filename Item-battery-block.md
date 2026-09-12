@@ -35,7 +35,7 @@ Starts **empty**, even in Creative. Stores **100 kJ** and charges or discharges 
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×2</td>
 <td align="center" width="72" height="64"><a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="48" height="48" alt="Copper Wire"></a> ×4</td>
 <td align="center" width="72" height="64"><a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="48" height="48" alt="Copper Plate"></a> ×2</td>
 <td align="center" width="72" height="64"><a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="48" height="48" alt="Machine Casing"></a> ×1</td>
@@ -64,7 +64,7 @@ Starts **empty**, even in Creative. Stores **100 kJ** and charges or discharges 
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 2 |
+| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 2 |
 | <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 4 |
 | <a href="Item-copper-plate" title="Copper Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/123.png?v=0fc7f0297f68" width="32" height="32" alt="Copper Plate"></a> [Copper Plate](Item-copper-plate) | 2 |
 | <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 1 |

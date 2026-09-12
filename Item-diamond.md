@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="96" height="96" alt="Diamond"></a>
+<a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="96" height="96" alt="Diamond"></a>
 
 A deep-mined gem used for the highest current tool tier and armor. It can also be packed into storage blocks.
 
@@ -39,7 +39,7 @@ Gather by mining [Diamond ore](Item-diamond-ore). Follow each block’s tool req
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="56" height="56" alt="Diamond"><br>Diamond</a> ×9
+**Output:** <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="56" height="56" alt="Diamond"><br>Diamond</a> ×9
 
 | Ingredient | Total per operation |
 |---|---:|
@@ -51,11 +51,11 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-diamond-axe#recipe-1" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=6c887fe9a7a5" width="32" height="32" alt="Diamond axe"></a> ×1 [Diamond axe](Item-diamond-axe) | [Workbench](Item-workbench) | [View recipe](Item-diamond-axe#recipe-1) |
-| <a href="Item-diamond-pickaxe#recipe-1" title="Diamond pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/61.png?v=bf933d6e62e8" width="32" height="32" alt="Diamond pickaxe"></a> ×1 [Diamond pickaxe](Item-diamond-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-diamond-pickaxe#recipe-1) |
-| <a href="Item-diamond-sword#recipe-1" title="Diamond sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/62.png?v=fe7cee9eb4aa" width="32" height="32" alt="Diamond sword"></a> ×1 [Diamond sword](Item-diamond-sword) | [Workbench](Item-workbench) | [View recipe](Item-diamond-sword#recipe-1) |
-| <a href="Item-diamond-shovel#recipe-1" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=414f371c7a0e" width="32" height="32" alt="Diamond shovel"></a> ×1 [Diamond shovel](Item-diamond-shovel) | [Workbench](Item-workbench) | [View recipe](Item-diamond-shovel#recipe-1) |
-| <a href="Item-diamond-hoe#recipe-1" title="Diamond hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/64.png?v=f206c6938c4a" width="32" height="32" alt="Diamond hoe"></a> ×1 [Diamond hoe](Item-diamond-hoe) | [Workbench](Item-workbench) | [View recipe](Item-diamond-hoe#recipe-1) |
+| <a href="Item-diamond-axe#recipe-1" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=c4dc0c9860a9" width="32" height="32" alt="Diamond axe"></a> ×1 [Diamond axe](Item-diamond-axe) | [Workbench](Item-workbench) | [View recipe](Item-diamond-axe#recipe-1) |
+| <a href="Item-diamond-pickaxe#recipe-1" title="Diamond pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/61.png?v=1d01caaa7344" width="32" height="32" alt="Diamond pickaxe"></a> ×1 [Diamond pickaxe](Item-diamond-pickaxe) | [Workbench](Item-workbench) | [View recipe](Item-diamond-pickaxe#recipe-1) |
+| <a href="Item-diamond-sword#recipe-1" title="Diamond sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/62.png?v=a7e4afecf8bb" width="32" height="32" alt="Diamond sword"></a> ×1 [Diamond sword](Item-diamond-sword) | [Workbench](Item-workbench) | [View recipe](Item-diamond-sword#recipe-1) |
+| <a href="Item-diamond-shovel#recipe-1" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=4a1706454e65" width="32" height="32" alt="Diamond shovel"></a> ×1 [Diamond shovel](Item-diamond-shovel) | [Workbench](Item-workbench) | [View recipe](Item-diamond-shovel#recipe-1) |
+| <a href="Item-diamond-hoe#recipe-1" title="Diamond hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/64.png?v=5e9a58366bea" width="32" height="32" alt="Diamond hoe"></a> ×1 [Diamond hoe](Item-diamond-hoe) | [Workbench](Item-workbench) | [View recipe](Item-diamond-hoe#recipe-1) |
 | <a href="Item-diamond-helmet#recipe-1" title="Diamond helmet"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/78.png?v=a888cf42c849" width="32" height="32" alt="Diamond helmet"></a> ×1 [Diamond helmet](Item-diamond-helmet) | [Workbench](Item-workbench) | [View recipe](Item-diamond-helmet#recipe-1) |
 | <a href="Item-diamond-chestplate#recipe-1" title="Diamond chestplate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/79.png?v=2479e4a83cfa" width="32" height="32" alt="Diamond chestplate"></a> ×1 [Diamond chestplate](Item-diamond-chestplate) | [Workbench](Item-workbench) | [View recipe](Item-diamond-chestplate#recipe-1) |
 | <a href="Item-diamond-leggings#recipe-1" title="Diamond leggings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/80.png?v=fdf7dd54b9dd" width="32" height="32" alt="Diamond leggings"></a> ×1 [Diamond leggings](Item-diamond-leggings) | [Workbench](Item-workbench) | [View recipe](Item-diamond-leggings#recipe-1) |

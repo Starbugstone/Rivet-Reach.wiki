@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-starter-dagger" title="Starter dagger"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/8.png?v=6c4bc9aa4f32" width="96" height="96" alt="Starter dagger"></a>
+<a href="Item-starter-dagger" title="Starter dagger"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/8.png?v=18be91bba630" width="96" height="96" alt="Starter dagger"></a>
 
 Legacy equipment retained for historical test fixtures. Ordinary Survival expeditions start empty-handed and use the wood-to-diamond tool progression.
 

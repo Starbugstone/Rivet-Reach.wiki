@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=4866962ff10a" width="96" height="96" alt="Raw gold"></a>
+<a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=2d9b74c6e212" width="96" height="96" alt="Raw gold"></a>
 
 Raw metal obtained from an ore deposit. Smelt it directly for one ingot, or use a [Crusher](Item-crusher) to make two crushed pieces and smelt those for two ingots. Raw ore items cannot be placed back as ore blocks.
 

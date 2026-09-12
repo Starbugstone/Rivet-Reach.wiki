@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-water-bucket" title="Water bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/95.png?v=df8fe86c7193" width="96" height="96" alt="Water bucket"></a>
+<a href="Item-water-bucket" title="Water bucket"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/95.png?v=c895f4748bc7" width="96" height="96" alt="Water bucket"></a>
 
 A bucket holding one water source, equivalent to **10 L**.
 

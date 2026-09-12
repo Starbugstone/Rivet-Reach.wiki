@@ -33,19 +33,19 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="48" height="48" alt="Coal"></a> ×1</td>
 </tr>
 </table>
 
@@ -53,7 +53,7 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 9 |
+| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 9 |
 
 ## Used to make
 
@@ -61,7 +61,7 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
-| <a href="Item-coal#recipe-1" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="32" height="32" alt="Coal"></a> ×9 [Coal](Item-coal) | Personal 2×2 | [View recipe](Item-coal#recipe-1) |
+| <a href="Item-coal#recipe-1" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="32" height="32" alt="Coal"></a> ×9 [Coal](Item-coal) | Personal 2×2 | [View recipe](Item-coal#recipe-1) |
 
 ## Furnace fuel
 

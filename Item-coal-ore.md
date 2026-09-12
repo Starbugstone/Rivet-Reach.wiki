@@ -22,7 +22,7 @@ Black coal pockets in lighter fractured host rock. A finite underground deposit 
 
 Find this deposit in stone. Mine it with a **wood pickaxe or better**.
 
-Mining yields <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="40" height="40" alt="Coal"><br>Coal</a> ×1.
+Mining yields <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="40" height="40" alt="Coal"><br>Coal</a> ×1.
 
 ## Crafting and processing
 

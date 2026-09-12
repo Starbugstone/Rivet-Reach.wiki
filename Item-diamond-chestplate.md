@@ -31,19 +31,19 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 </tr>
 </table>
 
@@ -51,4 +51,4 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 8 |
+| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 8 |

@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-copper-sword" title="Copper sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/52.png?v=5fe1b188b22e" width="96" height="96" alt="Copper sword"></a>
+<a href="Item-copper-sword" title="Copper sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/52.png?v=d596206f8c80" width="96" height="96" alt="Copper sword"></a>
 
 A melee weapon. It can also cut leaves faster. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-sword" title="Copper sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/52.png?v=5fe1b188b22e" width="56" height="56" alt="Copper sword"><br>Copper sword</a> ×1
+**Output:** <a href="Item-copper-sword" title="Copper sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/52.png?v=d596206f8c80" width="56" height="56" alt="Copper sword"><br>Copper sword</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

@@ -22,7 +22,7 @@ Golden seams and pockets in fractured dark stone. A finite underground deposit f
 
 Find this deposit in stone. Mine it with a **iron pickaxe or better**.
 
-Mining yields <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=4866962ff10a" width="40" height="40" alt="Raw gold"><br>Raw gold</a> ×1.
+Mining yields <a href="Item-raw-gold" title="Raw gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/18.png?v=2d9b74c6e212" width="40" height="40" alt="Raw gold"><br>Raw gold</a> ×1.
 
 ## Crafting and processing
 

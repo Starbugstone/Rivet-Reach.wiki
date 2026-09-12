@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-iron-pickaxe" title="Iron pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/56.png?v=6b16fdb69af9" width="96" height="96" alt="Iron pickaxe"></a>
+<a href="Item-iron-pickaxe" title="Iron pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/56.png?v=c46c343f5c20" width="96" height="96" alt="Iron pickaxe"></a>
 
 Mines stone and ore when its tier meets the deposit’s requirement. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-pickaxe" title="Iron pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/56.png?v=6b16fdb69af9" width="56" height="56" alt="Iron pickaxe"><br>Iron pickaxe</a> ×1
+**Output:** <a href="Item-iron-pickaxe" title="Iron pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/56.png?v=c46c343f5c20" width="56" height="56" alt="Iron pickaxe"><br>Iron pickaxe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

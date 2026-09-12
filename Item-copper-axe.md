@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-copper-axe" title="Copper axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/50.png?v=7c954a34cafe" width="96" height="96" alt="Copper axe"></a>
+<a href="Item-copper-axe" title="Copper axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/50.png?v=c6128c281ce9" width="96" height="96" alt="Copper axe"></a>
 
 Chops wood faster and fells connected tree sections above the cut. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-copper-axe" title="Copper axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/50.png?v=7c954a34cafe" width="56" height="56" alt="Copper axe"><br>Copper axe</a> ×1
+**Output:** <a href="Item-copper-axe" title="Copper axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/50.png?v=c6128c281ce9" width="56" height="56" alt="Copper axe"><br>Copper axe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

@@ -22,7 +22,7 @@ Green-tinted turquoise crystal pockets in fractured dark stone. A finite undergr
 
 Find this deposit in stone. Mine it with a **iron pickaxe or better**.
 
-Mining yields <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="40" height="40" alt="Diamond"><br>Diamond</a> ×1.
+Mining yields <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="40" height="40" alt="Diamond"><br>Diamond</a> ×1.
 
 ## Crafting and processing
 

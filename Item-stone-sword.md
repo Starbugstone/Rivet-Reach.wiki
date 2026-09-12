@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-stone-sword" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png?v=19a945c25c97" width="96" height="96" alt="Stone sword"></a>
+<a href="Item-stone-sword" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png?v=20a4a7dc2734" width="96" height="96" alt="Stone sword"></a>
 
 A melee weapon. It can also cut leaves faster. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-stone-sword" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png?v=19a945c25c97" width="56" height="56" alt="Stone sword"><br>Stone sword</a> ×1
+**Output:** <a href="Item-stone-sword" title="Stone sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/47.png?v=20a4a7dc2734" width="56" height="56" alt="Stone sword"><br>Stone sword</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

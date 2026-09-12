@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-stone-pickaxe" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png?v=f1d5ee297115" width="96" height="96" alt="Stone pickaxe"></a>
+<a href="Item-stone-pickaxe" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png?v=5a72f5465acc" width="96" height="96" alt="Stone pickaxe"></a>
 
 Mines stone and ore when its tier meets the deposit’s requirement. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-stone-pickaxe" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png?v=f1d5ee297115" width="56" height="56" alt="Stone pickaxe"><br>Stone pickaxe</a> ×1
+**Output:** <a href="Item-stone-pickaxe" title="Stone pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/46.png?v=5a72f5465acc" width="56" height="56" alt="Stone pickaxe"><br>Stone pickaxe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

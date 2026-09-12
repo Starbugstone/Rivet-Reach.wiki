@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=d1bb85adb605" width="96" height="96" alt="Wood shovel"></a>
+<a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=5dcf5c052685" width="96" height="96" alt="Wood shovel"></a>
 
 Digs dirt, grass and farmland faster. Tools currently have no durability loss.
 
@@ -50,7 +50,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=d1bb85adb605" width="56" height="56" alt="Wood shovel"><br>Wood shovel</a> ×1
+**Output:** <a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=5dcf5c052685" width="56" height="56" alt="Wood shovel"><br>Wood shovel</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

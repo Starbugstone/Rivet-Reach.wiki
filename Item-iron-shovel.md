@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-iron-shovel" title="Iron shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/58.png?v=df881dfd12ab" width="96" height="96" alt="Iron shovel"></a>
+<a href="Item-iron-shovel" title="Iron shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/58.png?v=a4380c746e9a" width="96" height="96" alt="Iron shovel"></a>
 
 Digs dirt, grass and farmland faster. Tools currently have no durability loss.
 
@@ -49,7 +49,7 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-iron-shovel" title="Iron shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/58.png?v=df881dfd12ab" width="56" height="56" alt="Iron shovel"><br>Iron shovel</a> ×1
+**Output:** <a href="Item-iron-shovel" title="Iron shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/58.png?v=a4380c746e9a" width="56" height="56" alt="Iron shovel"><br>Iron shovel</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|

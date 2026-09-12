@@ -85,13 +85,13 @@ The station is reusable; it is not consumed by these recipes.
 | Fuel | Seconds per item |
 |---|---:|
 | <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) | 15 |
-| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=5cee4dce46c9" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 80 |
+| <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 80 |
 | <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 15 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 5 |
 | <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> [Charcoal](Item-charcoal) | 80 |
-| <a href="Item-wood-axe" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png?v=1565fd7dc9e0" width="32" height="32" alt="Wood axe"></a> [Wood axe](Item-wood-axe) | 10 |
-| <a href="Item-wood-pickaxe" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png?v=8bf39fc959e7" width="32" height="32" alt="Wood pickaxe"></a> [Wood pickaxe](Item-wood-pickaxe) | 10 |
-| <a href="Item-wood-sword" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png?v=4d77cb76603a" width="32" height="32" alt="Wood sword"></a> [Wood sword](Item-wood-sword) | 10 |
-| <a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=d1bb85adb605" width="32" height="32" alt="Wood shovel"></a> [Wood shovel](Item-wood-shovel) | 10 |
-| <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=8d3576595c41" width="32" height="32" alt="Wood hoe"></a> [Wood hoe](Item-wood-hoe) | 10 |
+| <a href="Item-wood-axe" title="Wood axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/40.png?v=dfff3360c7a2" width="32" height="32" alt="Wood axe"></a> [Wood axe](Item-wood-axe) | 10 |
+| <a href="Item-wood-pickaxe" title="Wood pickaxe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/41.png?v=d8e860fef734" width="32" height="32" alt="Wood pickaxe"></a> [Wood pickaxe](Item-wood-pickaxe) | 10 |
+| <a href="Item-wood-sword" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png?v=20927930c7c4" width="32" height="32" alt="Wood sword"></a> [Wood sword](Item-wood-sword) | 10 |
+| <a href="Item-wood-shovel" title="Wood shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/43.png?v=5dcf5c052685" width="32" height="32" alt="Wood shovel"></a> [Wood shovel](Item-wood-shovel) | 10 |
+| <a href="Item-wood-hoe" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=f22b43f76fe9" width="32" height="32" alt="Wood hoe"></a> [Wood hoe](Item-wood-hoe) | 10 |
 | <a href="Item-coal-block" title="Coal block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/65.png?v=6e835da57a1c" width="32" height="32" alt="Coal block"></a> [Coal block](Item-coal-block) | 800 |

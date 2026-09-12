@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-diamond-axe" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=6c887fe9a7a5" width="96" height="96" alt="Diamond axe"></a>
+<a href="Item-diamond-axe" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=c4dc0c9860a9" width="96" height="96" alt="Diamond axe"></a>
 
 Chops wood faster and fells connected tree sections above the cut. Tools currently have no durability loss.
 
@@ -33,12 +33,12 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="48" height="48" alt="Diamond"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×1</td>
 <td align="center" width="72" height="64"><a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="48" height="48" alt="Stick"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
@@ -49,9 +49,9 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-diamond-axe" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=6c887fe9a7a5" width="56" height="56" alt="Diamond axe"><br>Diamond axe</a> ×1
+**Output:** <a href="Item-diamond-axe" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=c4dc0c9860a9" width="56" height="56" alt="Diamond axe"><br>Diamond axe</a> ×1
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=02d99ff5fcda" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 3 |
+| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 3 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 2 |
