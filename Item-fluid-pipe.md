@@ -25,7 +25,7 @@ Make this item using the crafting or processing recipes below.
 
 Connect any face of a water machine or functional tank fluid port. A selected [Wrench](Item-wrench) plus right-click on the machine-facing end cycles blue Input, red Output and No connection. Arrows show only while holding the wrench; No connection removes the arm, and clicking that side again reconnects it. Opening the pipe normally gives access to separate signal/power fittings. See [Pipes](Pipes) and [tanks](Tanks).
 
-Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces). Branched grids share compatible transfers equally; full destinations give their share to those with room. See [sharing a branched grid](Pipes#sharing-a-branched-grid).
 
 ## Crafting and processing
 
