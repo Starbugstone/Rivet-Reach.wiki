@@ -29,6 +29,8 @@ A wooden storage chest with an iron-banded lid and brass latch.
 
 ![Placed chest in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/starter-chest.png?v=2bca2c635abd) Item Pipes can connect on every face. A selected [Wrench](Item-wrench) sets each chest-facing pipe end to blue Input (store) or red Output (supply). See [Pipes](Pipes).
 
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
 ## Crafting and processing
 
 ### Recipe 1

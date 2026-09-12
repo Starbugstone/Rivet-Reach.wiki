@@ -25,6 +25,8 @@ Make this item using the crafting or processing recipes below.
 
 Use this part in a sealed [multiblock tank](Tanks), facing outward for formation. Enable its port in the interface; attach Fluid Pipe on an accessible face and use a selected [Wrench](Item-wrench) to choose blue Input or red Output at each end. An attached ON [Blue Signal](Blue-Signal) is also required; OFF or missing signal keeps the valve closed. See [Pipes](Pipes).
 
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
 ## Crafting and processing
 
 ### Recipe 1

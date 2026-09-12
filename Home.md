@@ -4,6 +4,7 @@ Build, connect, and troubleshoot your workshop. These guides describe the curren
 
 Start here:
 
+- [Machine interfaces](Machine-interfaces) — identify the machine you opened and find its controls.
 - [Items](Items) — browse icons, item uses and individual recipes.
 - [Crafting recipes](Crafting-Recipes) — complete reference for crafting and processing recipes.
 - [Pipes and wrench](Pipes) — all-face connections, blue input/red output arrows and hands-on setup.

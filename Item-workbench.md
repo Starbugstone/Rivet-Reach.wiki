@@ -29,6 +29,8 @@ A wooden carpenter’s bench with iron-bound trestles, a vise and hand tools.
 
 ![Placed workbench in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/starter-workbench.png?v=b1a61b4335e5)
 
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
 ## Crafting and processing
 
 ### Recipe 1

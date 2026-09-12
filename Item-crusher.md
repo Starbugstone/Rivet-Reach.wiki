@@ -27,6 +27,8 @@ Make this item using the crafting or processing recipes below.
 
 Connect power on any face. Use [Item Pipes](Item-item-pipe) on any face and a selected [Wrench](Item-wrench) to set blue ingredient inputs and red product outputs. Optional Blue Signal remains at the front. One raw copper, iron or gold makes two matching crushed pieces in five seconds at **160 W**. Smelt each piece in a [Furnace](Item-furnace). One [Stone](Item-stone) or [Cobblestone](Item-cobblestone) instead makes one [Sand](Item-sand), with the same time and power. See [Pipes](Pipes).
 
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
 ## Crafting and processing
 
 ### Recipe 1

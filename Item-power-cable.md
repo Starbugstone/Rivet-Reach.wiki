@@ -25,6 +25,8 @@ Make this item using the crafting or processing recipes below.
 
 Connect to any of the six faces of generators, powered machines or eligible batteries. Electricity flows automatically; it has no wrench direction setting. Bank member cells are disconnected while claimed, so use the bank controller. See [Electricity and batteries](Electricity-and-batteries) and [Pipes](Pipes).
 
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
 ## Crafting and processing
 
 ### Recipe 1
