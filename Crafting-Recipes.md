@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **92 grid recipes, 11 furnace recipes and 3 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **93 grid recipes, 11 furnace recipes and 3 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -105,6 +105,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-lever#recipe-1" title="Lever"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/134.png?v=e4a756de6fea" width="32" height="32" alt="Lever"></a> ×1 [Lever](Item-lever) | [Workbench](Item-workbench) | [View recipe](Item-lever#recipe-1) |
 | <a href="Item-button#recipe-1" title="Button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png?v=fffb9203d4af" width="32" height="32" alt="Button"></a> ×1 [Button](Item-button) | [Workbench](Item-workbench) | [View recipe](Item-button#recipe-1) |
 | <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
+| <a href="Item-wooden-door#recipe-1" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="32" height="32" alt="Wooden Door"></a> ×3 [Wooden Door](Item-wooden-door) | [Workbench](Item-workbench) | [View recipe](Item-wooden-door#recipe-1) |
 
 ## Machinist’s Bench — 4×4
 

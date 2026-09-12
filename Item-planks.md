@@ -63,6 +63,7 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-wood-hoe#recipe-1" title="Wood hoe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/44.png?v=f22b43f76fe9" width="32" height="32" alt="Wood hoe"></a> ×1 [Wood hoe](Item-wood-hoe) | [Workbench](Item-workbench) | [View recipe](Item-wood-hoe#recipe-1) |
 | <a href="Item-power-cable#recipe-1" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="32" height="32" alt="Power Cable"></a> ×4 [Power Cable](Item-power-cable) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-cable#recipe-1) |
 | <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
+| <a href="Item-wooden-door#recipe-1" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="32" height="32" alt="Wooden Door"></a> ×3 [Wooden Door](Item-wooden-door) | [Workbench](Item-workbench) | [View recipe](Item-wooden-door#recipe-1) |
 
 ## Furnace fuel
 
