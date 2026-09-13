@@ -2,7 +2,7 @@
 
 [All mobs](Mobs) · [Dusk prowler](Dusk-Prowler) · [Floater](Floater)
 
-The Rustback beetle is a territorial native creature with orange wing cases, six legs, antennae and mandibles. It can appear on supported outdoor terrain during either day or night.
+The Rustback beetle is a territorial native creature with orange wing cases, six legs, antennae and mandibles. It can appear on supported outdoor terrain when the ground is dark enough (light level 7 or lower). Daylight and sufficiently bright placed lights prevent new spawns; existing beetles remain.
 
 ![Rustback beetle in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/mobs/rustback-beetle.png?v=1bfb3e684fa8)
 
