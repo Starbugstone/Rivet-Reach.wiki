@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **100 grid recipes, 11 furnace recipes, 11 electric furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **104 grid recipes, 11 furnace recipes, 11 electric furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -24,6 +24,8 @@ This reference covers **100 grid recipes, 11 furnace recipes, 11 electric furnac
 | <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="48" height="48" alt="Furnace"><br>Furnace</a> | Fuel-driven smelting and cooking |
 | <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="48" height="48" alt="Electric Furnace"><br>Electric Furnace</a> | Electric smelting and cooking · 200 W |
 | <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="48" height="48" alt="Crusher"><br>Crusher</a> | Powered ore processing |
+| <a href="Item-cooker" title="Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/240.png?v=90ad6f64b039" width="48" height="48" alt="Cooker"><br>Cooker</a> | Food recipes with fuel |
+| <a href="Item-electric-cooker" title="Electric Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/241.png?v=5bece2f6c9d7" width="48" height="48" alt="Electric Cooker"><br>Electric Cooker</a> | Food recipes with electricity |
 
 ## How to read a recipe
 
@@ -60,6 +62,8 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-diamond#recipe-1" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> ×9 [Diamond](Item-diamond) | Personal 2×2 | [View recipe](Item-diamond#recipe-1) |
 | <a href="Item-torch#recipe-1" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=05f5b3c7468e" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-1) |
 | <a href="Item-torch#recipe-2" title="Torch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/96.png?v=05f5b3c7468e" width="32" height="32" alt="Torch"></a> ×4 [Torch](Item-torch) | Personal 2×2 | [View recipe](Item-torch#recipe-2) |
+| <a href="Item-string#recipe-1" title="String"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/224.png?v=69bed8f91081" width="32" height="32" alt="String"></a> ×1 [String](Item-string) | Personal 2×2 | [View recipe](Item-string#recipe-1) |
+| <a href="Item-cloth#recipe-1" title="Cloth"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/225.png?v=9bb919bd77c2" width="32" height="32" alt="Cloth"></a> ×1 [Cloth](Item-cloth) | Personal 2×2 | [View recipe](Item-cloth#recipe-1) |
 
 ## Workbench — 3×3
 
@@ -116,6 +120,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
 | <a href="Item-wooden-door#recipe-1" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="32" height="32" alt="Wooden Door"></a> ×3 [Wooden Door](Item-wooden-door) | [Workbench](Item-workbench) | [View recipe](Item-wooden-door#recipe-1) |
 | <a href="Item-wrench#recipe-1" title="Wrench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/173.png?v=e1968d2392a5" width="32" height="32" alt="Wrench"></a> ×1 [Wrench](Item-wrench) | [Workbench](Item-workbench) | [View recipe](Item-wrench#recipe-1) |
+| <a href="Item-cooker#recipe-1" title="Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/240.png?v=90ad6f64b039" width="32" height="32" alt="Cooker"></a> ×1 [Cooker](Item-cooker) | [Workbench](Item-workbench) | [View recipe](Item-cooker#recipe-1) |
 
 ## Machinist’s Bench — 4×4
 
@@ -160,6 +165,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-power-bridge#recipe-1" title="Power Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/192.png?v=b7a06579d5aa" width="32" height="32" alt="Power Bridge"></a> ×2 [Power Bridge](Item-power-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-bridge#recipe-1) |
 | <a href="Item-chunk-loader#recipe-1" title="Chunk Loader"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/193.png?v=11658649db28" width="32" height="32" alt="Chunk Loader"></a> ×1 [Chunk Loader](Item-chunk-loader) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-chunk-loader#recipe-1) |
 | <a href="Item-ranged-liquid-pump#recipe-1" title="Ranged Liquid Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/180.png?v=49fcd47d14c6" width="32" height="32" alt="Ranged Liquid Pump"></a> ×1 [Ranged Liquid Pump](Item-ranged-liquid-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-ranged-liquid-pump#recipe-1) |
+| <a href="Item-electric-cooker#recipe-1" title="Electric Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/241.png?v=5bece2f6c9d7" width="32" height="32" alt="Electric Cooker"></a> ×1 [Electric Cooker](Item-electric-cooker) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-electric-cooker#recipe-1) |
 
 ## Furnace processing
 
@@ -169,7 +175,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-copper-ingot#recipe-2" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-2) |
 | <a href="Item-iron-ingot#recipe-2" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Furnace](Item-furnace) | [View recipe](Item-iron-ingot#recipe-2) |
 | <a href="Item-gold-ingot#recipe-2" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-2) |
-| <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |
+| <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=533d4772b25f" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |
 | <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |
 | <a href="Item-azure-crystal#recipe-1" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Furnace](Item-furnace) | [View recipe](Item-azure-crystal#recipe-1) |
 | <a href="Item-glass#recipe-1" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Furnace](Item-furnace) | [View recipe](Item-glass#recipe-1) |
@@ -185,7 +191,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-copper-ingot#recipe-4" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-copper-ingot#recipe-4) |
 | <a href="Item-iron-ingot#recipe-4" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-iron-ingot#recipe-4) |
 | <a href="Item-gold-ingot#recipe-4" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-gold-ingot#recipe-4) |
-| <a href="Item-stone#recipe-2" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-stone#recipe-2) |
+| <a href="Item-stone#recipe-2" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=533d4772b25f" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-stone#recipe-2) |
 | <a href="Item-baked-potato#recipe-2" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-baked-potato#recipe-2) |
 | <a href="Item-azure-crystal#recipe-2" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-azure-crystal#recipe-2) |
 | <a href="Item-glass#recipe-2" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-glass#recipe-2) |
@@ -202,6 +208,28 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-crushed-copper#recipe-1" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="32" height="32" alt="Crushed Copper"></a> ×2 [Crushed Copper](Item-crushed-copper) | [Crusher](Item-crusher) | [View recipe](Item-crushed-copper#recipe-1) |
 | <a href="Item-crushed-gold#recipe-1" title="Crushed Gold"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/152.png?v=23dff4fa5b59" width="32" height="32" alt="Crushed Gold"></a> ×2 [Crushed Gold](Item-crushed-gold) | [Crusher](Item-crusher) | [View recipe](Item-crushed-gold#recipe-1) |
 | <a href="Item-sand#recipe-2" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> ×1 [Sand](Item-sand) | [Crusher](Item-crusher) | [View recipe](Item-sand#recipe-2) |
+
+## Cooker recipes
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-bread#recipe-1" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="32" height="32" alt="Bread"></a> ×1 [Bread](Item-bread) | [Cooker](Item-cooker) | [View recipe](Item-bread#recipe-1) |
+| <a href="Item-baked-potato#recipe-3" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Cooker](Item-cooker) | [View recipe](Item-baked-potato#recipe-3) |
+| <a href="Item-roast-carrot#recipe-1" title="Roasted Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/232.png?v=9c482d8be9a0" width="32" height="32" alt="Roasted Carrot"></a> ×1 [Roasted Carrot](Item-roast-carrot) | [Cooker](Item-cooker) | [View recipe](Item-roast-carrot#recipe-1) |
+| <a href="Item-cooked-mushroom#recipe-1" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> ×1 [Cooked Mushrooms](Item-cooked-mushroom) | [Cooker](Item-cooker) | [View recipe](Item-cooked-mushroom#recipe-1) |
+| <a href="Item-vegetable-stew#recipe-1" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Cooker](Item-cooker) | [View recipe](Item-vegetable-stew#recipe-1) |
+| <a href="Item-fruit-porridge#recipe-1" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Cooker](Item-cooker) | [View recipe](Item-fruit-porridge#recipe-1) |
+
+## Electric cooker recipes
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-bread#recipe-2" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="32" height="32" alt="Bread"></a> ×1 [Bread](Item-bread) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-bread#recipe-2) |
+| <a href="Item-baked-potato#recipe-4" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-baked-potato#recipe-4) |
+| <a href="Item-roast-carrot#recipe-2" title="Roasted Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/232.png?v=9c482d8be9a0" width="32" height="32" alt="Roasted Carrot"></a> ×1 [Roasted Carrot](Item-roast-carrot) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-roast-carrot#recipe-2) |
+| <a href="Item-cooked-mushroom#recipe-2" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> ×1 [Cooked Mushrooms](Item-cooked-mushroom) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-cooked-mushroom#recipe-2) |
+| <a href="Item-vegetable-stew#recipe-2" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-vegetable-stew#recipe-2) |
+| <a href="Item-fruit-porridge#recipe-2" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fruit-porridge#recipe-2) |
 
 ## Workshop guides
 

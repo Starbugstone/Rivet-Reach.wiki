@@ -19,3 +19,5 @@
 - [Ranged Liquid Pump](Ranged-Liquid-Pump)
 
 - [Bridges and chunk loaders](Bridges-and-chunk-loaders)
+
+- [Farming and cooking](Farming-and-cooking) — wild crops, fibre and basic/electric food preparation.

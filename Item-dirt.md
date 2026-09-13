@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-dirt" title="Dirt"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/2.png?v=a59b282cf354" width="96" height="96" alt="Dirt"></a>
+<a href="Item-dirt" title="Dirt"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/2.png?v=c9502a56b089" width="96" height="96" alt="Dirt"></a>
 
 A common building block and the base material for farmland.
 

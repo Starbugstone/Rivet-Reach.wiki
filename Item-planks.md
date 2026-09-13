@@ -15,6 +15,7 @@ Processed wood for early tools, sticks, stations and building. One log makes fou
 | Property | Value |
 |---|---|
 | Stack size | 64 |
+| Tags | `burnable` |
 | Furnace fuel duration | 15 seconds |
 | Placement | Place from the hotbar |
 
@@ -32,7 +33,7 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="48" height="48" alt="Log"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=2dbf09eb4853" width="48" height="48" alt="Log"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -45,7 +46,7 @@ Make this item using the crafting or processing recipes below.
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
+| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=2dbf09eb4853" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
 
 ## Used to make
 
@@ -67,4 +68,4 @@ Follow a result to see its complete ingredients and recipe.
 
 ## Furnace fuel
 
-One item supplies **15 seconds** of burning fuel. Use it in a [Furnace](Item-furnace) for smelting or cooking.
+One item supplies **15 seconds** of burning fuel. Use it in a [Furnace](Item-furnace) or [Cooker](Item-cooker) for smelting or cooking.

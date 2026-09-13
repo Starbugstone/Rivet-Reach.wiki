@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-apple" title="Apple"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/98.png?v=891dda6d9df4" width="96" height="96" alt="Apple"></a>
 
@@ -15,6 +15,7 @@ A ready-to-eat fruit restoring four food points (two food icons).
 | Property | Value |
 |---|---|
 | Stack size | 64 |
+| Tags | `edible`, `fruit` |
 | Food restored | 4 points |
 
 ## How to obtain
@@ -28,3 +29,12 @@ Hold Use for 1.2 seconds to eat one. Releasing early cancels the bite; full hung
 ## Crafting and processing
 
 There is no registered crafting or processing recipe for this item. Use the acquisition method above.
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-fruit-porridge#recipe-1" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Cooker](Item-cooker) | [View recipe](Item-fruit-porridge#recipe-1) |
+| <a href="Item-fruit-porridge#recipe-2" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fruit-porridge#recipe-2) |

@@ -33,7 +33,7 @@ Gather sand from sandy terrain, including desert surfaces and water beds, or cru
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-stone" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> [Stone](Item-stone) | 1 |
+| <a href="Item-stone" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=533d4772b25f" width="32" height="32" alt="Stone"></a> [Stone](Item-stone) | 1 |
 
 ### Recipe 2
 

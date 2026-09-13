@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
-<a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="96" height="96" alt="Log"></a>
+<a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=2dbf09eb4853" width="96" height="96" alt="Log"></a>
 
 Wood from tree trunks. It starts the plank, tool and charcoal crafting chains.
 
@@ -15,6 +15,7 @@ Wood from tree trunks. It starts the plank, tool and charcoal crafting chains.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
+| Tags | `burnable` |
 | Furnace fuel duration | 15 seconds |
 | Placement | Place from the hotbar |
 
@@ -38,4 +39,4 @@ Follow a result to see its complete ingredients and recipe.
 
 ## Furnace fuel
 
-One item supplies **15 seconds** of burning fuel. Use it in a [Furnace](Item-furnace) for smelting or cooking.
+One item supplies **15 seconds** of burning fuel. Use it in a [Furnace](Item-furnace) or [Cooker](Item-cooker) for smelting or cooking.

@@ -73,6 +73,7 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-electric-furnace#recipe-1" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="32" height="32" alt="Electric Furnace"></a> ×1 [Electric Furnace](Item-electric-furnace) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-electric-furnace#recipe-1) |
+| <a href="Item-cooker#recipe-1" title="Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/240.png?v=90ad6f64b039" width="32" height="32" alt="Cooker"></a> ×1 [Cooker](Item-cooker) | [Workbench](Item-workbench) | [View recipe](Item-cooker#recipe-1) |
 
 ## Recipes made here
 
@@ -84,7 +85,7 @@ The station is reusable; it is not consumed by these recipes.
 | <a href="Item-copper-ingot#recipe-2" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-2) |
 | <a href="Item-iron-ingot#recipe-2" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Furnace](Item-furnace) | [View recipe](Item-iron-ingot#recipe-2) |
 | <a href="Item-gold-ingot#recipe-2" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-2) |
-| <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |
+| <a href="Item-stone#recipe-1" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=533d4772b25f" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Furnace](Item-furnace) | [View recipe](Item-stone#recipe-1) |
 | <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |
 | <a href="Item-azure-crystal#recipe-1" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Furnace](Item-furnace) | [View recipe](Item-azure-crystal#recipe-1) |
 | <a href="Item-glass#recipe-1" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Furnace](Item-furnace) | [View recipe](Item-glass#recipe-1) |
@@ -96,7 +97,7 @@ The station is reusable; it is not consumed by these recipes.
 
 | Fuel | Seconds per item |
 |---|---:|
-| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) | 15 |
+| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=2dbf09eb4853" width="32" height="32" alt="Log"></a> [Log](Item-log) | 15 |
 | <a href="Item-coal" title="Coal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/17.png?v=777d37a1313d" width="32" height="32" alt="Coal"></a> [Coal](Item-coal) | 80 |
 | <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 15 |
 | <a href="Item-stick" title="Stick"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/21.png?v=809a4c717c5a" width="32" height="32" alt="Stick"></a> [Stick](Item-stick) | 5 |

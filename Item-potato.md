@@ -15,6 +15,7 @@ A food item and planting material. Eat it raw for 1 food point, or bake it for 5
 | Property | Value |
 |---|---|
 | Stack size | 64 |
+| Tags | `edible`, `vegetable` |
 | Food restored | 1 points |
 
 ## How to obtain
@@ -37,3 +38,7 @@ Follow a result to see its complete ingredients and recipe.
 |---|---|---|
 | <a href="Item-baked-potato#recipe-1" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Furnace](Item-furnace) | [View recipe](Item-baked-potato#recipe-1) |
 | <a href="Item-baked-potato#recipe-2" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-baked-potato#recipe-2) |
+| <a href="Item-baked-potato#recipe-3" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Cooker](Item-cooker) | [View recipe](Item-baked-potato#recipe-3) |
+| <a href="Item-baked-potato#recipe-4" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-baked-potato#recipe-4) |
+| <a href="Item-vegetable-stew#recipe-1" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Cooker](Item-cooker) | [View recipe](Item-vegetable-stew#recipe-1) |
+| <a href="Item-vegetable-stew#recipe-2" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-vegetable-stew#recipe-2) |

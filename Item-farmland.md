@@ -6,9 +6,9 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-farmland" title="Farmland"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/32.png?v=1a661d78c273" width="96" height="96" alt="Farmland"></a>
+<a href="Item-farmland" title="Farmland"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/32.png?v=b056804035db" width="96" height="96" alt="Farmland"></a>
 
-Tilled soil used to grow potatoes.
+Tilled soil for potatoes, wheat, flax, carrots and berry plants.
 
 ## At a glance
 
@@ -23,7 +23,7 @@ Use a [hoe](Item-wood-hoe) on grass or dirt with open space above it. Farmland i
 
 ## Using it
 
-Use a [Potato](Item-potato) to plant a crop. Keep the crop exposed and its terrain loaded while it grows.
+Select the planting item and right-click farmland. Keep crops exposed and their terrain loaded. No watering is required; see [Farming and cooking](Farming-and-cooking).
 
 ## Crafting and processing
 
