@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-item-pipe" title="Item Pipe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/146.png?v=f2330c9ca9ac" width="96" height="96" alt="Item Pipe"></a>
 
@@ -68,3 +68,11 @@ Opening its controls shows a matching illustration and name in the left panel. S
 |---|---:|
 | <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 2 |
 | <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 2 |
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-item-bridge#recipe-1" title="Item Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/190.png?v=421f927d6191" width="32" height="32" alt="Item Bridge"></a> ×2 [Item Bridge](Item-item-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-item-bridge#recipe-1) |

@@ -75,3 +75,4 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-tank-port#recipe-1" title="Tank Fluid Port"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/164.png?v=8d106118803e" width="32" height="32" alt="Tank Fluid Port"></a> ×1 [Tank Fluid Port](Item-tank-port) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-port#recipe-1) |
+| <a href="Item-liquid-bridge#recipe-1" title="Liquid Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/191.png?v=f72b9e5a4c14" width="32" height="32" alt="Liquid Bridge"></a> ×2 [Liquid Bridge](Item-liquid-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-liquid-bridge#recipe-1) |

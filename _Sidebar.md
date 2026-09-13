@@ -17,3 +17,5 @@
 - [Floater](Floater) — hovering stone enemies and Floater Rock drops.
 
 - [Ranged Liquid Pump](Ranged-Liquid-Pump)
+
+- [Bridges and chunk loaders](Bridges-and-chunk-loaders)

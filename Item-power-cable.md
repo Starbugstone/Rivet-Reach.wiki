@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="96" height="96" alt="Power Cable"></a>
 
@@ -70,3 +70,11 @@ For boiler generation, connect this cable to the **Alternator**, not the boiler�
 |---|---:|
 | <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 1 |
 | <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 4 |
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-power-bridge#recipe-1" title="Power Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/192.png?v=b7a06579d5aa" width="32" height="32" alt="Power Bridge"></a> ×2 [Power Bridge](Item-power-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-bridge#recipe-1) |

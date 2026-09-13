@@ -8,7 +8,7 @@
 
 <a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="96" height="96" alt="Floater Rock"></a>
 
-A stone fragment from a defeated [Floater](Floater), with the same gray facets and pale mineral vein.
+A magical rock that enables the Floater to hover. Used in remote workshop technology.
 
 ## At a glance
 
@@ -22,7 +22,7 @@ Kill a Floater to receive exactly one Floater Rock. Walk near the dropped rock t
 
 ## Using it
 
-Craft a [Ranged Liquid Pump](Item-ranged-liquid-pump) with a [Pump](Item-pump) at the Machinist’s Bench. See [setup](Ranged-Liquid-Pump).
+Craft [bridges and chunk loaders](Bridges-and-chunk-loaders) at the Machinist’s Bench. Combine one rock with a [Pump](Item-pump) to craft a [Ranged Liquid Pump](Item-ranged-liquid-pump); see [its setup guide](Ranged-Liquid-Pump).
 
 ## Crafting and processing
 
@@ -34,4 +34,8 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
+| <a href="Item-item-bridge#recipe-1" title="Item Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/190.png?v=421f927d6191" width="32" height="32" alt="Item Bridge"></a> ×2 [Item Bridge](Item-item-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-item-bridge#recipe-1) |
+| <a href="Item-liquid-bridge#recipe-1" title="Liquid Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/191.png?v=f72b9e5a4c14" width="32" height="32" alt="Liquid Bridge"></a> ×2 [Liquid Bridge](Item-liquid-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-liquid-bridge#recipe-1) |
+| <a href="Item-power-bridge#recipe-1" title="Power Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/192.png?v=b7a06579d5aa" width="32" height="32" alt="Power Bridge"></a> ×2 [Power Bridge](Item-power-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-bridge#recipe-1) |
+| <a href="Item-chunk-loader#recipe-1" title="Chunk Loader"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/193.png?v=11658649db28" width="32" height="32" alt="Chunk Loader"></a> ×1 [Chunk Loader](Item-chunk-loader) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-chunk-loader#recipe-1) |
 | <a href="Item-ranged-liquid-pump#recipe-1" title="Ranged Liquid Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/180.png?v=49fcd47d14c6" width="32" height="32" alt="Ranged Liquid Pump"></a> ×1 [Ranged Liquid Pump](Item-ranged-liquid-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-ranged-liquid-pump#recipe-1) |
