@@ -44,3 +44,5 @@ A compatible [multiblock tank](Tanks) can store lava through its bucket controls
 These captures are from the September 13, 2026 lava review player. The stone deck is a verification setup; the underground lake is generated terrain.
 
 [All items](Items) · [Pumps and water](Pumps-and-water) · [Home](Home)
+
+For automatic source collection, craft a [Ranged Liquid Pump](Ranged-Liquid-Pump) from a Pump and Floater Rock, then pipe the lava to a tank.

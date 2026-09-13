@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **95 grid recipes, 11 furnace recipes, 11 electric furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **96 grid recipes, 11 furnace recipes, 11 electric furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -155,6 +155,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png?v=3375bb8b5171" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |
 | <a href="Item-battery-controller#recipe-1" title="Battery Bank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png?v=0c35327b162f" width="32" height="32" alt="Battery Bank Controller"></a> ×1 [Battery Bank Controller](Item-battery-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-controller#recipe-1) |
 | <a href="Item-electric-furnace#recipe-1" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="32" height="32" alt="Electric Furnace"></a> ×1 [Electric Furnace](Item-electric-furnace) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-electric-furnace#recipe-1) |
+| <a href="Item-ranged-liquid-pump#recipe-1" title="Ranged Liquid Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/180.png?v=49fcd47d14c6" width="32" height="32" alt="Ranged Liquid Pump"></a> ×1 [Ranged Liquid Pump](Item-ranged-liquid-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-ranged-liquid-pump#recipe-1) |
 
 ## Furnace processing
 

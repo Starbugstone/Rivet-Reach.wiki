@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="96" height="96" alt="Floater Rock"></a>
 
@@ -22,8 +22,16 @@ Kill a Floater to receive exactly one Floater Rock. Walk near the dropped rock t
 
 ## Using it
 
-Keep it in inventory or a chest; stacks hold 64. It currently has no crafting, processing, fuel, food or placement use. Save/load preserves carried, stored and dropped rocks.
+Craft a [Ranged Liquid Pump](Item-ranged-liquid-pump) with a [Pump](Item-pump) at the Machinist’s Bench. See [setup](Ranged-Liquid-Pump).
 
 ## Crafting and processing
 
 There is no registered crafting or processing recipe for this item. Use the acquisition method above.
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-ranged-liquid-pump#recipe-1" title="Ranged Liquid Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/180.png?v=49fcd47d14c6" width="32" height="32" alt="Ranged Liquid Pump"></a> ×1 [Ranged Liquid Pump](Item-ranged-liquid-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-ranged-liquid-pump#recipe-1) |

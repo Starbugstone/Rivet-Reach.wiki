@@ -15,3 +15,5 @@
 - [Lava](Lava) — deep lakes, buckets and burning hazards.
 
 - [Floater](Floater) — hovering stone enemies and Floater Rock drops.
+
+- [Ranged Liquid Pump](Ranged-Liquid-Pump)
