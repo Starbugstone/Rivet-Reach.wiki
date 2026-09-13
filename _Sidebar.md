@@ -21,3 +21,5 @@
 - [Bridges and chunk loaders](Bridges-and-chunk-loaders)
 
 - [Farming and cooking](Farming-and-cooking) — wild crops, fibre and basic/electric food preparation.
+
+- [Mobs](Mobs) — Rustback beetles, Dusk prowlers and Floaters; encounters, combat and persistence.

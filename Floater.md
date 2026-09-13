@@ -1,5 +1,7 @@
 # Floater
 
+[All mobs](Mobs) · [Rustback beetle](Rustback-Beetle) · [Dusk prowler](Dusk-Prowler)
+
 Floaters are hostile stone creatures: a hovering rocky sphere with a scowling face and heavy arms. They appear on supported outdoor terrain **at night**. Existing Floaters remain dangerous after sunrise.
 
 ![An actual Floater hovering above terrain in the September 13 review build](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/floater-hover.png?v=610397a5a966)

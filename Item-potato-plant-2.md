@@ -8,7 +8,7 @@
 
 <a href="Item-potato-plant-2" title="Flowering potatoes"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/35.png?v=f11877e3e78d" width="96" height="96" alt="Flowering potatoes"></a>
 
-Flowering potatoes are stage 3 of the potato crop. Harvesting early returns one potato; wait until ripe for a larger yield.
+Flowering potatoes are stage 3 of the potato crop. Harvesting early returns nothing; wait until ripe for potatoes.
 
 ## At a glance
 
