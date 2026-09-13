@@ -8,7 +8,7 @@
 
 <a href="Item-tank-controller" title="Tank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/163.png?v=586feac8556b" width="96" height="96" alt="Tank Controller"></a>
 
-Exactly one · face outward · empty before dismantling.
+Exactly one · face outward · mining retains contents.
 
 ## At a glance
 
@@ -23,9 +23,11 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-Use exactly one outward-facing controller in a sealed [multiblock tank](Tanks). Drain all stored fluid before mining it. Recovery Out allows red Output pipe ends on its exposed faces to drain even a breached tank; a blue Input end never fills a recovery controller. Select a [Wrench](Item-wrench) to configure the pipe end. See [Pipes](Pipes).
+Use exactly one outward-facing controller in a sealed [multiblock tank](Tanks). Mining retains all stored liquid and capacity in the recovered controller. Recovery Out allows red Output pipe ends on its exposed faces to drain even a breached tank; a blue Input end never fills a recovery controller. Select a [Wrench](Item-wrench) to configure the pipe end. See [Pipes](Pipes).
 
 Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
+Accepts any registered liquid, including lava, one type at a time. Mining keeps its exact liquid; filled items each use one slot and empty ones stack normally. Shift-left-click with one in hand to discard its liquid. See [tank recovery and controls](Tanks#repairs-and-dismantling).
 
 ## Crafting and processing
 
