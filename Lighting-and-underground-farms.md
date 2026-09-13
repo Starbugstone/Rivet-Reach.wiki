@@ -17,9 +17,9 @@ Torches cast a stronger warm light up to fourteen blocks away, whether held or p
 3. Place torches around the growing area. Keep each plant within five open-cell steps of a torch; walls block light and paths around corners are longer.
 4. Stay nearby, or keep the area loaded with a chunk loader. Each stage normally takes one minute, with three stages to maturity. Darkness pauses growth; adding enough light lets it resume.
 
-![Torch-lit underground crops growing](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-growing.png?v=be44af9da5a3)
+![Torch-lit underground crops growing](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-growing-bright.png?v=be44af9da5a3)
 
-![The same underground farm reaches maturity](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-mature.png?v=542e3d7e6fc2)
+![The same underground farm reaches maturity](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-mature-bright.png?v=542e3d7e6fc2)
 
 Powered [Workshop Lamps](Item-workshop-lamp) also support crops. The light continues to count when its source is outside the camera view. Holding a torch helps you see but does not replace placed farm lighting. Water is not required for crop growth.
 
