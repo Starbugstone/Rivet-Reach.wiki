@@ -8,6 +8,8 @@ Caves now depend on their access to the sky. A sealed cave stays dark. Open shaf
 
 ![Light fades inward from a side entrance](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/cave-side-entrance.png?v=d265229e7ddc)
 
+Torches cast a stronger warm light up to fourteen blocks away, whether held or placed. Place additional torches to cover larger rooms; solid walls still cast shadows.
+
 ## Growing crops underground
 
 1. Prepare dirt or grass with a hoe to make farmland.
@@ -15,12 +17,12 @@ Caves now depend on their access to the sky. A sealed cave stays dark. Open shaf
 3. Place torches around the growing area. Keep each plant within five open-cell steps of a torch; walls block light and paths around corners are longer.
 4. Stay nearby, or keep the area loaded with a chunk loader. Each stage normally takes one minute, with three stages to maturity. Darkness pauses growth; adding enough light lets it resume.
 
-![Torch-lit underground crops growing](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-growing.png?v=2d14775ec0e5)
+![Torch-lit underground crops growing](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-growing.png?v=be44af9da5a3)
 
-![The same underground farm reaches maturity](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-mature.png?v=95d32a8c2e65)
+![The same underground farm reaches maturity](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-mature.png?v=542e3d7e6fc2)
 
 Powered [Workshop Lamps](Item-workshop-lamp) also support crops. The light continues to count when its source is outside the camera view. Holding a torch helps you see but does not replace placed farm lighting. Water is not required for crop growth.
 
 [Compost](Compost) can accelerate a stage when the plant has enough light. See [Farming and cooking](Farming-and-cooking) for planting stock, harvests and meals, and [Torches](Item-torch) for the recipe.
 
-Captures: Unity Windows player, 2026-09-13. These show the lighting fix in a constructed enclosed test farm.
+Captures: Unity Windows player, 2026-09-13. These show the lighting fix in a constructed enclosed test farm; the torch-farm captures include the subsequent brightness increase.
