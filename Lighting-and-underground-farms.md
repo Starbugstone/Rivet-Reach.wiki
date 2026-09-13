@@ -8,9 +8,17 @@ Caves now depend on their access to the sky. A sealed cave receives no sunlight,
 
 ![Light fades inward from a side entrance](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/cave-side-entrance-ambient.png?v=b7b31e79bb3c)
 
-Torches now cast a much stronger warm light up to fourteen blocks away, whether held or placed. Placed torch lighting fades into view farther away as you approach, avoiding the old nearby switch-on. A held torch also adds a soft warm glow around you to reveal nearby shadows. Place additional torches to cover larger rooms; solid walls still cast shadows.
+Torches now cast a much stronger warm light up to fourteen blocks away, whether held or placed. Placed lighting remains visible throughout loaded terrain up to the terrain view distance, so you can look across an illuminated base. All placed sources contribute, even when many torches are closer to you. Nearby lights add smoothly changing highlights and shadows. A held torch also adds a soft warm glow around you to reveal nearby shadows. Place additional torches to cover larger rooms; solid walls still cast shadows.
 
 ![A held torch adds warm light around the player](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/held-torch-ambient.png?v=762cd48c1020)
+
+## Viewing a large base
+
+Lighting and torch models follow the terrain view distance: about 304 blocks at the default setting, fading with terrain fog. There is no eight-torch limit on illuminated rooms. Powered lamps also keep their diffuse illumination visible across the base. Unloaded terrain still waits for loading and light updates.
+
+![A 160-block enclosed base illuminated by 26 torches](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/base-lighting-160-blocks.png?v=83502a81c340)
+
+![The base remains illuminated while approaching its far end](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/base-lighting-approach.png?v=9aa99e8ba6ac)
 
 ## Growing crops underground
 
@@ -19,13 +27,13 @@ Torches now cast a much stronger warm light up to fourteen blocks away, whether 
 3. Place torches around the growing area. Keep each plant within five open-cell steps of a torch; walls block light and paths around corners are longer.
 4. Stay nearby, or keep the area loaded with a chunk loader. Each stage normally takes one minute, with three stages to maturity. Darkness pauses growth; adding enough light lets it resume.
 
-![Torch-lit underground crops growing](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-growing-ambient.png?v=0fa328f99ee9)
+![Torch-lit underground crops growing](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-growing-cached.png?v=22660448ad31)
 
-![The same underground farm reaches maturity](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-mature-ambient.png?v=73908a965fa4)
+![The same underground farm reaches maturity](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/torch-farm-mature-cached.png?v=331e1599abd5)
 
 Powered [Workshop Lamps](Item-workshop-lamp) light a wider area, up to twenty blocks away, and also support nearby crops. The light continues to count when its source is outside the camera view. Holding a torch helps you see but does not replace placed farm lighting. The faint ambient cave glow helps you see but is not enough to grow crops. Water is not required for crop growth.
 
-![A powered Workshop Lamp lights the underground farm](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/workshop-lamp-wide.png?v=77d44315cf09)
+![A powered Workshop Lamp lights the underground farm](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/workshop-lamp-cached.png?v=2dedc9992c2a)
 
 ![The same room with the lamp disconnected from power](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lighting/workshop-lamp-unpowered.png?v=4cb03ab80a87)
 
@@ -33,4 +41,4 @@ Placed light also [prevents new hostile spawns](Mobs#lighting-prevents-new-hosti
 
 [Compost](Compost) can accelerate a stage when the plant has enough light. See [Farming and cooking](Farming-and-cooking) for planting stock, harvests and meals, and [Torches](Item-torch) for the recipe.
 
-Captures: Unity Windows player, 2026-09-13. These show the current dim cave visibility, held glow, stronger torches and powered/unpowered lamp in a constructed enclosed test farm.
+Captures: Unity Windows player, 2026-09-13. These show the dim cave visibility, held glow, persistent placed lighting and powered/unpowered lamp in a constructed enclosed test farm.

@@ -26,7 +26,7 @@ Make this item using the crafting or processing recipes below.
 
 Connect electricity on any face; it needs **20 W**. Front Blue Signal control is optional. See [Electricity and batteries](Electricity-and-batteries).
 
-Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces). While powered, the lamp casts a strong light up to twenty blocks away, with gradual fade-in as you approach from a distance. It also supplies growth light to nearby crops. See [Lighting and underground farms](Lighting-and-underground-farms).
+Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces). While powered, the lamp casts a strong light up to twenty blocks away, with persistent diffuse illumination visible through the terrain view distance and smoothly changing nearby highlights. It also supplies growth light to nearby crops. See [Lighting and underground farms](Lighting-and-underground-farms).
 
 ## Crafting and processing
 
