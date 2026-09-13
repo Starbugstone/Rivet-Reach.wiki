@@ -15,7 +15,7 @@ Craft three fibres into one String.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `fibre` |
+| Tags | `compostable`, `fibre` |
 
 ## How to obtain
 
@@ -32,3 +32,4 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-string#recipe-1" title="String"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/224.png?v=69bed8f91081" width="32" height="32" alt="String"></a> ×1 [String](Item-string) | Personal 2×2 | [View recipe](Item-string#recipe-1) |
+| <a href="Item-compost#recipe-9" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-9) |

@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-baked-potato" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="96" height="96" alt="Baked potato"></a>
 
@@ -15,7 +15,7 @@ Cooked food that restores **5 food points**, compared with 1 for a raw potato. B
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `edible` |
+| Tags | `compostable`, `edible` |
 | Food restored | 5 points |
 
 ## How to obtain
@@ -84,3 +84,12 @@ Cookers retain unused heat while blocked or idle. See the [Cooker](Item-cooker) 
 | <a href="Item-potato" title="Potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/30.png?v=93436cc0af97" width="32" height="32" alt="Potato"></a> [Potato](Item-potato) | 1 |
 
 For tagged ingredients, any listed item counts; combinations and split stacks are accepted. Select this recipe on the cooker.
+
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-compost#recipe-5" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-5) |

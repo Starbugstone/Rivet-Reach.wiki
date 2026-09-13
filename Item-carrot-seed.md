@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-carrot-seed" title="Carrot Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/226.png?v=43fad11dadfa" width="96" height="96" alt="Carrot Seeds"></a>
 
@@ -15,7 +15,7 @@ Planting stock for carrot.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `seed` |
+| Tags | `compostable`, `seed` |
 
 ## How to obtain
 
@@ -28,3 +28,11 @@ Select these seeds and right-click farmland prepared with a hoe. See [Farming an
 ## Crafting and processing
 
 There is no registered crafting or processing recipe for this item. Use the acquisition method above.
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-compost#recipe-10" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-10) |

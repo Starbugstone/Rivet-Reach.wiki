@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **104 grid recipes, 11 furnace recipes, 11 electric furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **105 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 12 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -26,6 +26,7 @@ This reference covers **104 grid recipes, 11 furnace recipes, 11 electric furnac
 | <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="48" height="48" alt="Crusher"><br>Crusher</a> | Powered ore processing |
 | <a href="Item-cooker" title="Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/240.png?v=90ad6f64b039" width="48" height="48" alt="Cooker"><br>Cooker</a> | Food recipes with fuel |
 | <a href="Item-electric-cooker" title="Electric Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/241.png?v=5bece2f6c9d7" width="48" height="48" alt="Electric Cooker"><br>Electric Cooker</a> | Food recipes with electricity |
+| <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="48" height="48" alt="Compost Bin"><br>Compost Bin</a> | Organic surplus into crop growth accelerator |
 
 ## How to read a recipe
 
@@ -121,6 +122,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-wooden-door#recipe-1" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="32" height="32" alt="Wooden Door"></a> ×3 [Wooden Door](Item-wooden-door) | [Workbench](Item-workbench) | [View recipe](Item-wooden-door#recipe-1) |
 | <a href="Item-wrench#recipe-1" title="Wrench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/173.png?v=e1968d2392a5" width="32" height="32" alt="Wrench"></a> ×1 [Wrench](Item-wrench) | [Workbench](Item-workbench) | [View recipe](Item-wrench#recipe-1) |
 | <a href="Item-cooker#recipe-1" title="Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/240.png?v=90ad6f64b039" width="32" height="32" alt="Cooker"></a> ×1 [Cooker](Item-cooker) | [Workbench](Item-workbench) | [View recipe](Item-cooker#recipe-1) |
+| <a href="Item-compost-bin#recipe-1" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="32" height="32" alt="Compost Bin"></a> ×1 [Compost Bin](Item-compost-bin) | [Workbench](Item-workbench) | [View recipe](Item-compost-bin#recipe-1) |
 
 ## Machinist’s Bench — 4×4
 
@@ -230,6 +232,30 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-cooked-mushroom#recipe-2" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> ×1 [Cooked Mushrooms](Item-cooked-mushroom) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-cooked-mushroom#recipe-2) |
 | <a href="Item-vegetable-stew#recipe-2" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-vegetable-stew#recipe-2) |
 | <a href="Item-fruit-porridge#recipe-2" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fruit-porridge#recipe-2) |
+
+## Compost conversions
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-compost#recipe-1" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-1) |
+| <a href="Item-compost#recipe-2" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-2) |
+| <a href="Item-compost#recipe-3" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-3) |
+| <a href="Item-compost#recipe-4" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-4) |
+| <a href="Item-compost#recipe-5" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-5) |
+| <a href="Item-compost#recipe-6" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-6) |
+| <a href="Item-compost#recipe-7" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-7) |
+| <a href="Item-compost#recipe-8" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-8) |
+| <a href="Item-compost#recipe-9" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-9) |
+| <a href="Item-compost#recipe-10" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-10) |
+| <a href="Item-compost#recipe-11" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-11) |
+| <a href="Item-compost#recipe-12" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-12) |
+| <a href="Item-compost#recipe-13" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-13) |
+| <a href="Item-compost#recipe-14" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-14) |
+| <a href="Item-compost#recipe-15" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-15) |
+| <a href="Item-compost#recipe-16" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-16) |
+| <a href="Item-compost#recipe-17" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-17) |
+| <a href="Item-compost#recipe-18" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-18) |
+| <a href="Item-compost#recipe-19" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-19) |
 
 ## Workshop guides
 

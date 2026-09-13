@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-bread" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="96" height="96" alt="Bread"></a>
 
@@ -15,7 +15,7 @@ Prepared food from a basic or electric cooker. Food never spoils.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `edible`, `prepared_food` |
+| Tags | `compostable`, `edible`, `prepared_food` |
 | Food restored | 7 points |
 
 ## How to obtain
@@ -60,3 +60,12 @@ Cookers retain unused heat while blocked or idle. See the [Cooker](Item-cooker) 
 | <a href="Item-grain" title="Grain"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/221.png?v=102ab0580540" width="32" height="32" alt="Grain"></a> [Grain](Item-grain) | 3 |
 
 For tagged ingredients, any listed item counts; combinations and split stacks are accepted. Select this recipe on the cooker.
+
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-compost#recipe-15" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-15) |

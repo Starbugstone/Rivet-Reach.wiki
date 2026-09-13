@@ -15,7 +15,7 @@ A ready-to-eat fruit restoring four food points (two food icons).
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `edible`, `fruit` |
+| Tags | `compostable`, `edible`, `fruit` |
 | Food restored | 4 points |
 
 ## How to obtain
@@ -38,3 +38,4 @@ Follow a result to see its complete ingredients and recipe.
 |---|---|---|
 | <a href="Item-fruit-porridge#recipe-1" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Cooker](Item-cooker) | [View recipe](Item-fruit-porridge#recipe-1) |
 | <a href="Item-fruit-porridge#recipe-2" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fruit-porridge#recipe-2) |
+| <a href="Item-compost#recipe-3" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-3) |

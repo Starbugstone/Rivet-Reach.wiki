@@ -15,7 +15,7 @@ Eat raw, cook it, or add it to vegetable stew.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `edible`, `mushroom` |
+| Tags | `compostable`, `edible`, `mushroom` |
 | Food restored | 1 points |
 
 ## How to obtain
@@ -36,3 +36,4 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-cooked-mushroom#recipe-2" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> ×1 [Cooked Mushrooms](Item-cooked-mushroom) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-cooked-mushroom#recipe-2) |
 | <a href="Item-vegetable-stew#recipe-1" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Cooker](Item-cooker) | [View recipe](Item-vegetable-stew#recipe-1) |
 | <a href="Item-vegetable-stew#recipe-2" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-vegetable-stew#recipe-2) |
+| <a href="Item-compost#recipe-14" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-14) |

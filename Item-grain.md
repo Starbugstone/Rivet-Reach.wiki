@@ -15,7 +15,7 @@ Cook bread or fruit porridge.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `grain` |
+| Tags | `compostable`, `grain` |
 
 ## How to obtain
 
@@ -35,3 +35,4 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-bread#recipe-2" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="32" height="32" alt="Bread"></a> ×1 [Bread](Item-bread) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-bread#recipe-2) |
 | <a href="Item-fruit-porridge#recipe-1" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Cooker](Item-cooker) | [View recipe](Item-fruit-porridge#recipe-1) |
 | <a href="Item-fruit-porridge#recipe-2" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fruit-porridge#recipe-2) |
+| <a href="Item-compost#recipe-7" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-7) |

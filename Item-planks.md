@@ -65,6 +65,7 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-power-cable#recipe-1" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="32" height="32" alt="Power Cable"></a> ×4 [Power Cable](Item-power-cable) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-power-cable#recipe-1) |
 | <a href="Item-hand-crank#recipe-1" title="Hand Crank"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/170.png?v=f0877c8d4a3e" width="32" height="32" alt="Hand Crank"></a> ×1 [Hand Crank](Item-hand-crank) | [Workbench](Item-workbench) | [View recipe](Item-hand-crank#recipe-1) |
 | <a href="Item-wooden-door#recipe-1" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="32" height="32" alt="Wooden Door"></a> ×3 [Wooden Door](Item-wooden-door) | [Workbench](Item-workbench) | [View recipe](Item-wooden-door#recipe-1) |
+| <a href="Item-compost-bin#recipe-1" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="32" height="32" alt="Compost Bin"></a> ×1 [Compost Bin](Item-compost-bin) | [Workbench](Item-workbench) | [View recipe](Item-compost-bin#recipe-1) |
 
 ## Furnace fuel
 

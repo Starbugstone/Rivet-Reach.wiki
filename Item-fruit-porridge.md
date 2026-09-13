@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-fruit-porridge" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="96" height="96" alt="Fruit Porridge"></a>
 
@@ -15,7 +15,7 @@ Prepared food from a basic or electric cooker. Food never spoils.
 | Property | Value |
 |---|---|
 | Stack size | 64 |
-| Tags | `edible`, `prepared_food` |
+| Tags | `compostable`, `edible`, `prepared_food` |
 | Food restored | 9 points |
 
 ## How to obtain
@@ -62,3 +62,12 @@ Cookers retain unused heat while blocked or idle. See the [Cooker](Item-cooker) 
 | **#fruit**: <a href="Item-apple" title="Apple"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/98.png?v=891dda6d9df4" width="32" height="32" alt="Apple"></a> [Apple](Item-apple) / <a href="Item-berries" title="Berries"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/229.png?v=b4f99fd82aed" width="32" height="32" alt="Berries"></a> [Berries](Item-berries) | 1 |
 
 For tagged ingredients, any listed item counts; combinations and split stacks are accepted. Select this recipe on the cooker.
+
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-compost#recipe-19" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="32" height="32" alt="Compost"></a> ×1 [Compost](Item-compost) | [Compost Bin](Item-compost-bin) | [View recipe](Item-compost#recipe-19) |
