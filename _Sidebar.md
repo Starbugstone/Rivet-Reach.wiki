@@ -25,3 +25,5 @@
 - [Mobs](Mobs) — Rustback beetles, Dusk prowlers and Floaters; encounters, combat and persistence.
 
 - [Compost](Compost) — organic surplus, crop acceleration and bin automation.
+
+- [Lighting and underground farms](Lighting-and-underground-farms) — cave openings and growing with torches.

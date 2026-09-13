@@ -55,3 +55,5 @@ Drain finite lava deposits with a [Ranged Liquid Pump](Ranged-Liquid-Pump), craf
 - [Mobs](Mobs) — Rustback beetles, Dusk prowlers and Floaters; encounters, combat and persistence.
 
 - [Compost](Compost) — organic surplus, crop acceleration and bin automation.
+
+[Lighting and underground farms](Lighting-and-underground-farms) explains cave skylights and growing crops with placed torches.
