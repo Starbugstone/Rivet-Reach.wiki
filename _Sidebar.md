@@ -13,3 +13,5 @@
 - [Electric Furnace](Electric-Furnace) — smelting and cooking with electricity.
 
 - [Lava](Lava) — deep lakes, buckets and burning hazards.
+
+- [Floater](Floater) — hovering stone enemies and Floater Rock drops.
