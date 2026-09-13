@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Recipes made here](#recipes-made-here)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make) · [Recipes made here](#recipes-made-here)
 
 <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="96" height="96" alt="Furnace"></a>
 
@@ -65,6 +65,14 @@ Opening its controls shows a matching illustration and name in the left panel. S
 | Ingredient | Total per operation |
 |---|---:|
 | <a href="Item-cobblestone" title="Cobblestone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/22.png?v=7f67d33d9064" width="32" height="32" alt="Cobblestone"></a> [Cobblestone](Item-cobblestone) | 8 |
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-electric-furnace#recipe-1" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="32" height="32" alt="Electric Furnace"></a> ×1 [Electric Furnace](Item-electric-furnace) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-electric-furnace#recipe-1) |
 
 ## Recipes made here
 

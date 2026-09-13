@@ -38,6 +38,18 @@ Make this item using the crafting or processing recipes below.
 
 Fuel burns down after ignition even if the input runs out. See the [Furnace](Item-furnace) page for fuel durations.
 
+### Recipe 2
+
+**Station:** <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="40" height="40" alt="Electric Furnace"><br>Electric Furnace</a>
+
+**Processing time:** 10 seconds per operation at **200 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-glass" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="56" height="56" alt="Glass"><br>Glass</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-sand" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> [Sand](Item-sand) | 1 |
+
 ## Used to make
 
 Follow a result to see its complete ingredients and recipe.

@@ -41,3 +41,4 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-copper-ingot#recipe-3" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-3) |
+| <a href="Item-copper-ingot#recipe-5" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-copper-ingot#recipe-5) |

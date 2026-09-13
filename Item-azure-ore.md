@@ -39,3 +39,4 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-azure-crystal#recipe-1" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Furnace](Item-furnace) | [View recipe](Item-azure-crystal#recipe-1) |
+| <a href="Item-azure-crystal#recipe-2" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-azure-crystal#recipe-2) |

@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **94 grid recipes, 11 furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **95 grid recipes, 11 furnace recipes, 11 electric furnace recipes and 5 crusher recipes** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -22,6 +22,7 @@ This reference covers **94 grid recipes, 11 furnace recipes and 5 crusher recipe
 | <a href="Item-workbench" title="Workbench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/23.png?v=b476d5c9a367" width="48" height="48" alt="Workbench"><br>Workbench</a> | 3×3 |
 | <a href="Item-machinist-bench" title="Machinist&#x27;s Bench"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/130.png?v=b70dba21010b" width="48" height="48" alt="Machinist&#x27;s Bench"><br>Machinist&#x27;s Bench</a> | 4×4 |
 | <a href="Item-furnace" title="Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/24.png?v=687ff93bd645" width="48" height="48" alt="Furnace"><br>Furnace</a> | Fuel-driven smelting and cooking |
+| <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="48" height="48" alt="Electric Furnace"><br>Electric Furnace</a> | Electric smelting and cooking · 200 W |
 | <a href="Item-crusher" title="Crusher"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/142.png?v=b7cb1b3eac0c" width="48" height="48" alt="Crusher"><br>Crusher</a> | Powered ore processing |
 
 ## How to read a recipe
@@ -153,6 +154,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-tank-sensor#recipe-1" title="Tank Level Sensor"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/167.png?v=75bb7482ab3a" width="32" height="32" alt="Tank Level Sensor"></a> ×1 [Tank Level Sensor](Item-tank-sensor) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-tank-sensor#recipe-1) |
 | <a href="Item-battery-block#recipe-1" title="Battery Block"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/168.png?v=3375bb8b5171" width="32" height="32" alt="Battery Block"></a> ×1 [Battery Block](Item-battery-block) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-block#recipe-1) |
 | <a href="Item-battery-controller#recipe-1" title="Battery Bank Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/169.png?v=0c35327b162f" width="32" height="32" alt="Battery Bank Controller"></a> ×1 [Battery Bank Controller](Item-battery-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-battery-controller#recipe-1) |
+| <a href="Item-electric-furnace#recipe-1" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="32" height="32" alt="Electric Furnace"></a> ×1 [Electric Furnace](Item-electric-furnace) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-electric-furnace#recipe-1) |
 
 ## Furnace processing
 
@@ -169,6 +171,22 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-copper-ingot#recipe-3" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Furnace](Item-furnace) | [View recipe](Item-copper-ingot#recipe-3) |
 | <a href="Item-iron-ingot#recipe-3" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Furnace](Item-furnace) | [View recipe](Item-iron-ingot#recipe-3) |
 | <a href="Item-gold-ingot#recipe-3" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Furnace](Item-furnace) | [View recipe](Item-gold-ingot#recipe-3) |
+
+## Electric furnace processing
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-charcoal#recipe-2" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> ×1 [Charcoal](Item-charcoal) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-charcoal#recipe-2) |
+| <a href="Item-copper-ingot#recipe-4" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-copper-ingot#recipe-4) |
+| <a href="Item-iron-ingot#recipe-4" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-iron-ingot#recipe-4) |
+| <a href="Item-gold-ingot#recipe-4" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-gold-ingot#recipe-4) |
+| <a href="Item-stone#recipe-2" title="Stone"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/3.png?v=c3d75e71e7cc" width="32" height="32" alt="Stone"></a> ×1 [Stone](Item-stone) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-stone#recipe-2) |
+| <a href="Item-baked-potato#recipe-2" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> ×1 [Baked potato](Item-baked-potato) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-baked-potato#recipe-2) |
+| <a href="Item-azure-crystal#recipe-2" title="Azure Crystal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/121.png?v=eb6b42076aea" width="32" height="32" alt="Azure Crystal"></a> ×1 [Azure Crystal](Item-azure-crystal) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-azure-crystal#recipe-2) |
+| <a href="Item-glass#recipe-2" title="Glass"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/128.png?v=75198cd97f4a" width="32" height="32" alt="Glass"></a> ×1 [Glass](Item-glass) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-glass#recipe-2) |
+| <a href="Item-copper-ingot#recipe-5" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="32" height="32" alt="Copper ingot"></a> ×1 [Copper ingot](Item-copper-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-copper-ingot#recipe-5) |
+| <a href="Item-iron-ingot#recipe-5" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> ×1 [Iron ingot](Item-iron-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-iron-ingot#recipe-5) |
+| <a href="Item-gold-ingot#recipe-5" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> ×1 [Gold ingot](Item-gold-ingot) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-gold-ingot#recipe-5) |
 
 ## Crusher processing
 

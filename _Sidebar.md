@@ -9,3 +9,5 @@
 - [Pumps and water](Pumps-and-water)
 - [Electricity and batteries](Electricity-and-batteries)
 - [Blue Signal](Blue-Signal)
+
+- [Electric Furnace](Electric-Furnace) — smelting and cooking with electricity.

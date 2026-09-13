@@ -39,6 +39,18 @@ Make this item using the crafting or processing recipes below.
 
 Fuel burns down after ignition even if the input runs out. See the [Furnace](Item-furnace) page for fuel durations.
 
+### Recipe 2
+
+**Station:** <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="40" height="40" alt="Electric Furnace"><br>Electric Furnace</a>
+
+**Processing time:** 10 seconds per operation at **200 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-charcoal" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="56" height="56" alt="Charcoal"><br>Charcoal</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-log" title="Log"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/4.png?v=341a3ccad6f0" width="32" height="32" alt="Log"></a> [Log](Item-log) | 1 |
+
 ## Used to make
 
 Follow a result to see its complete ingredients and recipe.

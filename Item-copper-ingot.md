@@ -77,6 +77,30 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 Fuel burns down after ignition even if the input runs out. See the [Furnace](Item-furnace) page for fuel durations.
 
+### Recipe 4
+
+**Station:** <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="40" height="40" alt="Electric Furnace"><br>Electric Furnace</a>
+
+**Processing time:** 10 seconds per operation at **200 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-raw-copper" title="Raw copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/16.png?v=e25c31c3de4b" width="32" height="32" alt="Raw copper"></a> [Raw copper](Item-raw-copper) | 1 |
+
+### Recipe 5
+
+**Station:** <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="40" height="40" alt="Electric Furnace"><br>Electric Furnace</a>
+
+**Processing time:** 10 seconds per operation at **200 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-copper-ingot" title="Copper ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/27.png?v=11fc74df22d5" width="56" height="56" alt="Copper ingot"><br>Copper ingot</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-crushed-copper" title="Crushed Copper"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/150.png?v=b46fc9a4cce6" width="32" height="32" alt="Crushed Copper"></a> [Crushed Copper](Item-crushed-copper) | 1 |
+
 ## Used to make
 
 Follow a result to see its complete ingredients and recipe.

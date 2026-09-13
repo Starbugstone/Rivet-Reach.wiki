@@ -77,6 +77,30 @@ Fuel burns down after ignition even if the input runs out. See the [Furnace](Ite
 
 Fuel burns down after ignition even if the input runs out. See the [Furnace](Item-furnace) page for fuel durations.
 
+### Recipe 4
+
+**Station:** <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="40" height="40" alt="Electric Furnace"><br>Electric Furnace</a>
+
+**Processing time:** 10 seconds per operation at **200 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-raw-iron" title="Raw iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/15.png?v=754544f87fed" width="32" height="32" alt="Raw iron"></a> [Raw iron](Item-raw-iron) | 1 |
+
+### Recipe 5
+
+**Station:** <a href="Item-electric-furnace" title="Electric Furnace"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/174.png?v=9334db0016a2" width="40" height="40" alt="Electric Furnace"><br>Electric Furnace</a>
+
+**Processing time:** 10 seconds per operation at **200 W**. Reduced power slows progress.
+
+**Output:** <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="56" height="56" alt="Iron ingot"><br>Iron ingot</a> ×1
+
+| Ingredient | Total per operation |
+|---|---:|
+| <a href="Item-crushed-iron" title="Crushed Iron"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/151.png?v=f7091ecf6357" width="32" height="32" alt="Crushed Iron"></a> [Crushed Iron](Item-crushed-iron) | 1 |
+
 ## Used to make
 
 Follow a result to see its complete ingredients and recipe.

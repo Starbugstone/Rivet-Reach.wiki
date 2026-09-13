@@ -34,6 +34,7 @@ Follow a result to see its complete ingredients and recipe.
 |---|---|---|
 | <a href="Item-planks#recipe-1" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> ×4 [Planks](Item-planks) | Personal 2×2 | [View recipe](Item-planks#recipe-1) |
 | <a href="Item-charcoal#recipe-1" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> ×1 [Charcoal](Item-charcoal) | [Furnace](Item-furnace) | [View recipe](Item-charcoal#recipe-1) |
+| <a href="Item-charcoal#recipe-2" title="Charcoal"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/26.png?v=23536d07c76f" width="32" height="32" alt="Charcoal"></a> ×1 [Charcoal](Item-charcoal) | [Electric Furnace](Item-electric-furnace) | [View recipe](Item-charcoal#recipe-2) |
 
 ## Furnace fuel
 
