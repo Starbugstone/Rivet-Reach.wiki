@@ -8,11 +8,21 @@ Use the [Machinist’s Bench](Item-machinist-bench). Each bridge recipe makes **
 
 | Pair | Ingredients |
 |---|---|
-| [Item Bridges](Item-item-bridge) | 2 Floater Rocks + 2 Machine Casings + 4 Item Pipes |
-| [Liquid Bridges](Item-liquid-bridge) | 2 Floater Rocks + 2 Machine Casings + 4 Fluid Pipes |
-| [Power Bridges](Item-power-bridge) | 2 Floater Rocks + 2 Machine Casings + 4 Power Cables |
+| [Item Bridges](Item-item-bridge) | 2 Floater Rocks + 2 Machine Casings + 4 Item Pipes + 2 Gold Ingots + 2 Diamonds |
+| [Liquid Bridges](Item-liquid-bridge) | 2 Floater Rocks + 2 Machine Casings + 4 Fluid Pipes + 2 Gold Ingots + 2 Diamonds |
+| [Power Bridges](Item-power-bridge) | 2 Floater Rocks + 2 Machine Casings + 4 Power Cables + 2 Gold Ingots + 2 Diamonds |
+
+Gold and diamond are required **per crafted pair**. Mine [Gold ore](Item-gold-ore) and [Diamond ore](Item-diamond-ore) with an iron pickaxe or better, smelt the raw gold, and defeat [Floaters](Floater) for their high-tier rocks.
 
 ![Three bridge types connected to a battery, chest and liquid tank](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/bridges-source-networks.png?v=9fe77b5e6724)
+
+![Item Bridge recipe with two gold ingots and two diamonds per pair](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/tier-recipe-190.png?v=8f00e5543a73)
+
+![Liquid Bridge recipe with the same advanced material cost](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/tier-recipe-191.png?v=72995311c570)
+
+![Power Bridge recipe with the same advanced material cost](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/tier-recipe-192.png?v=c73eb6c2222c)
+
+*Recipe screenshots: 2026-09-13 RecipeTiers Windows build; ingredients shown as missing in the empty review inventory.*
 
 ## Link two workshops
 

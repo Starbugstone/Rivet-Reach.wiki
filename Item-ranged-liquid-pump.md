@@ -20,7 +20,7 @@ Collects liquid source blocks within eight blocks along each axis (a 17×17×17 
 
 ## How to obtain
 
-Combine one Pump and one Floater Rock at the Machinist’s Bench.
+Combine one Pump, one Floater Rock and two Gold Ingots at the Machinist’s Bench.
 
 ## Using it
 
@@ -36,9 +36,9 @@ See [Ranged Liquid Pump](Ranged-Liquid-Pump) for setup. Each source gives 10 L a
 
 <table>
 <tr>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×2</td>
 <td align="center" width="72" height="64"><a href="Item-pump" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="48" height="48" alt="Pump"></a> ×1</td>
 <td align="center" width="72" height="64"><a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="48" height="48" alt="Floater Rock"></a> ×1</td>
-<td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
@@ -65,5 +65,6 @@ See [Ranged Liquid Pump](Ranged-Liquid-Pump) for setup. Each source gives 10 L a
 
 | Ingredient | Total per operation |
 |---|---:|
+| <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> [Gold ingot](Item-gold-ingot) | 2 |
 | <a href="Item-pump" title="Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/143.png?v=e3667d798c3f" width="32" height="32" alt="Pump"></a> [Pump](Item-pump) | 1 |
 | <a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="32" height="32" alt="Floater Rock"></a> [Floater Rock](Item-floater-rock) | 1 |

@@ -35,13 +35,13 @@ Connect matching pipes/cables, then give both bridges the same private network n
 
 <table>
 <tr>
+<td align="center" width="72" height="64"><a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="48" height="48" alt="Diamond"></a> ×2</td>
+<td align="center" width="72" height="64"><a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="48" height="48" alt="Gold ingot"></a> ×2</td>
 <td align="center" width="72" height="64"><a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="48" height="48" alt="Machine Casing"></a> ×2</td>
 <td align="center" width="72" height="64"><a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="48" height="48" alt="Power Cable"></a> ×4</td>
-<td align="center" width="72" height="64"><a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="48" height="48" alt="Floater Rock"></a> ×2</td>
-<td align="center" width="72" height="64">&nbsp;</td>
 </tr>
 <tr>
-<td align="center" width="72" height="64">&nbsp;</td>
+<td align="center" width="72" height="64"><a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="48" height="48" alt="Floater Rock"></a> ×2</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -64,6 +64,8 @@ Connect matching pipes/cables, then give both bridges the same private network n
 
 | Ingredient | Total per operation |
 |---|---:|
+| <a href="Item-diamond" title="Diamond"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/19.png?v=8433322ee339" width="32" height="32" alt="Diamond"></a> [Diamond](Item-diamond) | 2 |
+| <a href="Item-gold-ingot" title="Gold ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/29.png?v=ac7a28de53f5" width="32" height="32" alt="Gold ingot"></a> [Gold ingot](Item-gold-ingot) | 2 |
 | <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 2 |
 | <a href="Item-power-cable" title="Power Cable"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/138.png?v=c00d677310fe" width="32" height="32" alt="Power Cable"></a> [Power Cable](Item-power-cable) | 4 |
 | <a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="32" height="32" alt="Floater Rock"></a> [Floater Rock](Item-floater-rock) | 2 |

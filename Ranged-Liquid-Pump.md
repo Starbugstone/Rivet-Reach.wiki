@@ -4,7 +4,11 @@ Use the [Ranged Liquid Pump](Item-ranged-liquid-pump) to drain finite liquid dep
 
 ## Crafting
 
-Combine **one [Pump](Item-pump) and one [Floater Rock](Item-floater-rock)** at the **[Machinist's Bench](Item-machinist-bench)**. This shapeless recipe makes one Ranged Liquid Pump. Defeat a [Floater](Floater) to obtain its rock.
+Combine **one [Pump](Item-pump), one [Floater Rock](Item-floater-rock) and two [Gold ingots](Item-gold-ingot)** at the **[Machinist's Bench](Item-machinist-bench)**. This shapeless recipe makes one Ranged Liquid Pump. Defeat a [Floater](Floater) to obtain its rock.
+
+![Ranged Liquid Pump recipe with two gold ingots, one Pump and one Floater Rock](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/tier-recipe-180.png?v=399f4b088d1b)
+
+*Recipe screenshot: 2026-09-13 RecipeTiers Windows build; the operating captures below retain their original RangedPump review identity.*
 
 ## Setup
 

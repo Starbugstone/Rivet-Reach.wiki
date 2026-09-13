@@ -8,7 +8,7 @@
 
 <a href="Item-floater-rock" title="Floater Rock"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/175.png?v=68978f517e46" width="96" height="96" alt="Floater Rock"></a>
 
-A magical rock that enables the Floater to hover. Used in remote workshop technology.
+A high-tier magical crafting material that enables the Floater to hover. Used in advanced pumps, remote workshop bridges and chunk loaders.
 
 ## At a glance
 
@@ -22,7 +22,7 @@ Kill a Floater to receive exactly one Floater Rock. Walk near the dropped rock t
 
 ## Using it
 
-Craft [bridges and chunk loaders](Bridges-and-chunk-loaders) at the Machinist’s Bench. Combine one rock with a [Pump](Item-pump) to craft a [Ranged Liquid Pump](Item-ranged-liquid-pump); see [its setup guide](Ranged-Liquid-Pump).
+Craft [bridges and chunk loaders](Bridges-and-chunk-loaders) at the Machinist’s Bench. Combine one rock with a [Pump](Item-pump) and two [Gold ingots](Item-gold-ingot) to craft a [Ranged Liquid Pump](Item-ranged-liquid-pump); see [its setup guide](Ranged-Liquid-Pump).
 
 ## Crafting and processing
 
