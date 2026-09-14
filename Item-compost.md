@@ -8,7 +8,7 @@
 
 <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="96" height="96" alt="Compost"></a>
 
-An optional crop growth accelerator made from organic surplus in a [Compost Bin](Item-compost-bin).
+An optional crop growth accelerator made from mixed biological surplus.
 
 ## At a glance
 
@@ -22,7 +22,7 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-Select it and right-click an immature wild or cultivated crop to advance one stage. One successful click uses one Compost; invalid or mature targets consume nothing. See [Compost](Compost).
+Hold and right-click an immature wild or cultivated crop to spend one Compost and advance one stage. Requires suitable support and sufficient sky or placed light. See [Compost](Compost).
 
 ## Crafting and processing
 
@@ -30,226 +30,454 @@ Select it and right-click an immature wild or cultivated crop to advance one sta
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-leaves" title="Leaves"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/5.png?v=4ae2b43b2985" width="32" height="32" alt="Leaves"></a> [Leaves](Item-leaves) | 24 |
+| <a href="Item-leaves" title="Leaves"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/5.png?v=4ae2b43b2985" width="32" height="32" alt="Leaves"></a> [Leaves](Item-leaves) | 1 |
 
 ### Recipe 2
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-sapling" title="Sapling"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/97.png?v=6837affb2484" width="32" height="32" alt="Sapling"></a> [Sapling](Item-sapling) | 12 |
+| <a href="Item-sapling" title="Sapling"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/97.png?v=6837affb2484" width="32" height="32" alt="Sapling"></a> [Sapling](Item-sapling) | 1 |
 
 ### Recipe 3
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-apple" title="Apple"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/98.png?v=891dda6d9df4" width="32" height="32" alt="Apple"></a> [Apple](Item-apple) | 12 |
+| <a href="Item-apple" title="Apple"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/98.png?v=891dda6d9df4" width="32" height="32" alt="Apple"></a> [Apple](Item-apple) | 1 |
 
 ### Recipe 4
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-potato" title="Potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/30.png?v=93436cc0af97" width="32" height="32" alt="Potato"></a> [Potato](Item-potato) | 12 |
+| <a href="Item-potato" title="Potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/30.png?v=93436cc0af97" width="32" height="32" alt="Potato"></a> [Potato](Item-potato) | 1 |
 
 ### Recipe 5
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-baked-potato" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> [Baked potato](Item-baked-potato) | 6 |
+| <a href="Item-baked-potato" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> [Baked potato](Item-baked-potato) | 1 |
 
 ### Recipe 6
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-wheat-seed" title="Wheat Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/220.png?v=071f6e890890" width="32" height="32" alt="Wheat Seeds"></a> [Wheat Seeds](Item-wheat-seed) | 24 |
+| <a href="Item-wheat-seed" title="Wheat Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/220.png?v=071f6e890890" width="32" height="32" alt="Wheat Seeds"></a> [Wheat Seeds](Item-wheat-seed) | 1 |
 
 ### Recipe 7
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-grain" title="Grain"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/221.png?v=102ab0580540" width="32" height="32" alt="Grain"></a> [Grain](Item-grain) | 12 |
+| <a href="Item-grain" title="Grain"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/221.png?v=102ab0580540" width="32" height="32" alt="Grain"></a> [Grain](Item-grain) | 1 |
 
 ### Recipe 8
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-flax-seed" title="Flax Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/222.png?v=2c4d4c73cb81" width="32" height="32" alt="Flax Seeds"></a> [Flax Seeds](Item-flax-seed) | 24 |
+| <a href="Item-flax-seed" title="Flax Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/222.png?v=2c4d4c73cb81" width="32" height="32" alt="Flax Seeds"></a> [Flax Seeds](Item-flax-seed) | 1 |
 
 ### Recipe 9
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-flax-fibre" title="Flax Fibre"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/223.png?v=8e7a1e51ec02" width="32" height="32" alt="Flax Fibre"></a> [Flax Fibre](Item-flax-fibre) | 24 |
+| <a href="Item-flax-fibre" title="Flax Fibre"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/223.png?v=8e7a1e51ec02" width="32" height="32" alt="Flax Fibre"></a> [Flax Fibre](Item-flax-fibre) | 1 |
 
 ### Recipe 10
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-carrot-seed" title="Carrot Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/226.png?v=43fad11dadfa" width="32" height="32" alt="Carrot Seeds"></a> [Carrot Seeds](Item-carrot-seed) | 24 |
+| <a href="Item-carrot-seed" title="Carrot Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/226.png?v=43fad11dadfa" width="32" height="32" alt="Carrot Seeds"></a> [Carrot Seeds](Item-carrot-seed) | 1 |
 
 ### Recipe 11
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-carrot" title="Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/227.png?v=71420a3d02e3" width="32" height="32" alt="Carrot"></a> [Carrot](Item-carrot) | 12 |
+| <a href="Item-carrot" title="Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/227.png?v=71420a3d02e3" width="32" height="32" alt="Carrot"></a> [Carrot](Item-carrot) | 1 |
 
 ### Recipe 12
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-berry-seed" title="Berry Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/228.png?v=32ae78756388" width="32" height="32" alt="Berry Seeds"></a> [Berry Seeds](Item-berry-seed) | 24 |
+| <a href="Item-berry-seed" title="Berry Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/228.png?v=32ae78756388" width="32" height="32" alt="Berry Seeds"></a> [Berry Seeds](Item-berry-seed) | 1 |
 
 ### Recipe 13
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-berries" title="Berries"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/229.png?v=b4f99fd82aed" width="32" height="32" alt="Berries"></a> [Berries](Item-berries) | 12 |
+| <a href="Item-berries" title="Berries"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/229.png?v=b4f99fd82aed" width="32" height="32" alt="Berries"></a> [Berries](Item-berries) | 1 |
 
 ### Recipe 14
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-mushroom" title="Mushroom"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/230.png?v=adb0fb2d7f96" width="32" height="32" alt="Mushroom"></a> [Mushroom](Item-mushroom) | 12 |
+| <a href="Item-mushroom" title="Mushroom"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/230.png?v=adb0fb2d7f96" width="32" height="32" alt="Mushroom"></a> [Mushroom](Item-mushroom) | 1 |
 
 ### Recipe 15
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-bread" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="32" height="32" alt="Bread"></a> [Bread](Item-bread) | 6 |
+| <a href="Item-bread" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="32" height="32" alt="Bread"></a> [Bread](Item-bread) | 1 |
 
 ### Recipe 16
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-roast-carrot" title="Roasted Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/232.png?v=9c482d8be9a0" width="32" height="32" alt="Roasted Carrot"></a> [Roasted Carrot](Item-roast-carrot) | 6 |
+| <a href="Item-roast-carrot" title="Roasted Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/232.png?v=9c482d8be9a0" width="32" height="32" alt="Roasted Carrot"></a> [Roasted Carrot](Item-roast-carrot) | 1 |
 
 ### Recipe 17
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-vegetable-stew" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> [Vegetable Stew](Item-vegetable-stew) | 6 |
+| <a href="Item-vegetable-stew" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> [Vegetable Stew](Item-vegetable-stew) | 1 |
 
 ### Recipe 18
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-cooked-mushroom" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> [Cooked Mushrooms](Item-cooked-mushroom) | 6 |
+| <a href="Item-cooked-mushroom" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> [Cooked Mushrooms](Item-cooked-mushroom) | 1 |
 
 ### Recipe 19
 
 **Station:** <a href="Item-compost-bin" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="40" height="40" alt="Compost Bin"><br>Compost Bin</a>
 
-**Processing time:** 10 seconds per operation.
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
 
-**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> ×1
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
 
-| Ingredient | Total per operation |
+| Ingredient | Items per deposit |
 |---|---:|
-| <a href="Item-fruit-porridge" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> [Fruit Porridge](Item-fruit-porridge) | 6 |
+| <a href="Item-fruit-porridge" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> [Fruit Porridge](Item-fruit-porridge) | 1 |
+
+### Recipe 20
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-leaves" title="Leaves"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/5.png?v=4ae2b43b2985" width="32" height="32" alt="Leaves"></a> [Leaves](Item-leaves) | 1 |
+
+### Recipe 21
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-sapling" title="Sapling"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/97.png?v=6837affb2484" width="32" height="32" alt="Sapling"></a> [Sapling](Item-sapling) | 1 |
+
+### Recipe 22
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-apple" title="Apple"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/98.png?v=891dda6d9df4" width="32" height="32" alt="Apple"></a> [Apple](Item-apple) | 1 |
+
+### Recipe 23
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-potato" title="Potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/30.png?v=93436cc0af97" width="32" height="32" alt="Potato"></a> [Potato](Item-potato) | 1 |
+
+### Recipe 24
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-baked-potato" title="Baked potato"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/31.png?v=c2acdfd2e824" width="32" height="32" alt="Baked potato"></a> [Baked potato](Item-baked-potato) | 1 |
+
+### Recipe 25
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-wheat-seed" title="Wheat Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/220.png?v=071f6e890890" width="32" height="32" alt="Wheat Seeds"></a> [Wheat Seeds](Item-wheat-seed) | 1 |
+
+### Recipe 26
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-grain" title="Grain"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/221.png?v=102ab0580540" width="32" height="32" alt="Grain"></a> [Grain](Item-grain) | 1 |
+
+### Recipe 27
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-flax-seed" title="Flax Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/222.png?v=2c4d4c73cb81" width="32" height="32" alt="Flax Seeds"></a> [Flax Seeds](Item-flax-seed) | 1 |
+
+### Recipe 28
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-flax-fibre" title="Flax Fibre"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/223.png?v=8e7a1e51ec02" width="32" height="32" alt="Flax Fibre"></a> [Flax Fibre](Item-flax-fibre) | 1 |
+
+### Recipe 29
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-carrot-seed" title="Carrot Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/226.png?v=43fad11dadfa" width="32" height="32" alt="Carrot Seeds"></a> [Carrot Seeds](Item-carrot-seed) | 1 |
+
+### Recipe 30
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-carrot" title="Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/227.png?v=71420a3d02e3" width="32" height="32" alt="Carrot"></a> [Carrot](Item-carrot) | 1 |
+
+### Recipe 31
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **4.17%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-berry-seed" title="Berry Seeds"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/228.png?v=32ae78756388" width="32" height="32" alt="Berry Seeds"></a> [Berry Seeds](Item-berry-seed) | 1 |
+
+### Recipe 32
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-berries" title="Berries"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/229.png?v=b4f99fd82aed" width="32" height="32" alt="Berries"></a> [Berries](Item-berries) | 1 |
+
+### Recipe 33
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **8.33%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-mushroom" title="Mushroom"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/230.png?v=adb0fb2d7f96" width="32" height="32" alt="Mushroom"></a> [Mushroom](Item-mushroom) | 1 |
+
+### Recipe 34
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-bread" title="Bread"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/231.png?v=383724890b63" width="32" height="32" alt="Bread"></a> [Bread](Item-bread) | 1 |
+
+### Recipe 35
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-roast-carrot" title="Roasted Carrot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/232.png?v=9c482d8be9a0" width="32" height="32" alt="Roasted Carrot"></a> [Roasted Carrot](Item-roast-carrot) | 1 |
+
+### Recipe 36
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-vegetable-stew" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> [Vegetable Stew](Item-vegetable-stew) | 1 |
+
+### Recipe 37
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-cooked-mushroom" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> [Cooked Mushrooms](Item-cooked-mushroom) | 1 |
+
+### Recipe 38
+
+**Station:** <a href="Item-auto-composter" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="40" height="40" alt="Autocomposter"><br>Autocomposter</a>
+
+**Contribution:** one item adds **16.67%** to the shared compost level. Mix any compostable inputs; stacks are accepted immediately. At 100%, receive **1–4 Compost**, carrying excess progress forward.
+
+**Output:** <a href="Item-compost" title="Compost"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/236.png?v=34bb2b86cecf" width="56" height="56" alt="Compost"><br>Compost</a> **1–4 when the combined level reaches 100%**
+
+| Ingredient | Items per deposit |
+|---|---:|
+| <a href="Item-fruit-porridge" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> [Fruit Porridge](Item-fruit-porridge) | 1 |

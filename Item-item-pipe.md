@@ -76,3 +76,4 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-item-bridge#recipe-1" title="Item Bridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/190.png?v=421f927d6191" width="32" height="32" alt="Item Bridge"></a> ×2 [Item Bridge](Item-item-bridge) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-item-bridge#recipe-1) |
+| <a href="Item-auto-composter#recipe-1" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="32" height="32" alt="Autocomposter"></a> ×1 [Autocomposter](Item-auto-composter) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-auto-composter#recipe-1) |
