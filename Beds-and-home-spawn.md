@@ -34,12 +34,12 @@ Using a different bed moves your home. Breaking a bed and replacing it in the sa
 
 Use a valid bed between **18:00 and 06:00** to set home and wake at **06:00**. Holding Use does not repeatedly skip days.
 
-![The bed before sleeping at night](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/beds/bed-night.png?v=470fa3a113e0)
+![The bed before sleeping at night](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/beds/bed-night.png?v=36e26eb67ea0)
 
-![Morning after using the bed](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/beds/bed-morning.png?v=1f77200b1e36)
+![Morning after using the bed](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/beds/bed-morning.png?v=fb8264d14dad)
 
-Sleep advances the sky and calendar. It does not give crops, chickens or machines a night's worth of production, consume a night's fuel, refill hunger or heal you. Existing hostile creatures remain, so keep your bedroom safe.
+Sleep advances the sky and calendar and checks [weather](Weather) again. You may wake to the same weather or a gradual change; daytime bed use does not reroll it. It does not give crops, chickens or machines a night's worth of production, consume a night's fuel, refill hunger or heal you. Existing hostile creatures remain, so keep your bedroom safe.
 
-Screenshots: September 19, 2026, from the bed development player. The review platform demonstrates crafting, placement, setting home, sleep and respawn.
+Screenshots: September 19, 2026, from the bed development player; the night/morning pair was refreshed in the Weather player for the sleep weather recheck. The review platform demonstrates crafting, placement, setting home, sleep and respawn.
 
 [All items](Items) · [Farming and cooking](Farming-and-cooking) · [Home](Home)
