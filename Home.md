@@ -59,3 +59,5 @@ Drain finite lava deposits with a [Ranged Liquid Pump](Ranged-Liquid-Pump), craf
 [Lighting and underground farms](Lighting-and-underground-farms) explains cave skylights and growing crops with placed torches.
 
 - [Fishing](Fishing) — rod crafting, deep source-water ponds, bite timing and fish meals.
+
+- [Chickens](Chickens) — lead, breed and raise a persistent flock; collect eggs and cook meals.

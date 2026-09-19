@@ -23,7 +23,7 @@ Harvest wild or cultivated carrot; young plants return one seed and mature plant
 
 ## Using it
 
-Select these seeds and right-click farmland prepared with a hoe. See [Farming and cooking](Farming-and-cooking).
+Select these seeds and right-click farmland prepared with a hoe. See [Farming and cooking](Farming-and-cooking). Hold to attract [Chickens](Chickens); right-click an eligible adult to feed one item for breeding.
 
 ## Crafting and processing
 

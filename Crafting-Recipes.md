@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **107 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 16 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **107 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -225,6 +225,9 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-fruit-porridge#recipe-1" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Cooker](Item-cooker) | [View recipe](Item-fruit-porridge#recipe-1) |
 | <a href="Item-cooked-fish#recipe-1" title="Cooked Fish"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/246.png?v=2eee7ef1fc55" width="32" height="32" alt="Cooked Fish"></a> ×1 [Cooked Fish](Item-cooked-fish) | [Cooker](Item-cooker) | [View recipe](Item-cooked-fish#recipe-1) |
 | <a href="Item-fish-stew#recipe-1" title="Fish Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/247.png?v=096188c1bf00" width="32" height="32" alt="Fish Stew"></a> ×1 [Fish Stew](Item-fish-stew) | [Cooker](Item-cooker) | [View recipe](Item-fish-stew#recipe-1) |
+| <a href="Item-cooked-chicken#recipe-1" title="Cooked Chicken"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/250.png?v=e8af07fa3715" width="32" height="32" alt="Cooked Chicken"></a> ×1 [Cooked Chicken](Item-cooked-chicken) | [Cooker](Item-cooker) | [View recipe](Item-cooked-chicken#recipe-1) |
+| <a href="Item-cooked-egg#recipe-1" title="Cooked Egg"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/252.png?v=e9d0c1a27951" width="32" height="32" alt="Cooked Egg"></a> ×1 [Cooked Egg](Item-cooked-egg) | [Cooker](Item-cooker) | [View recipe](Item-cooked-egg#recipe-1) |
+| <a href="Item-chicken-stew#recipe-1" title="Chicken Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/253.png?v=863a5855a92c" width="32" height="32" alt="Chicken Stew"></a> ×1 [Chicken Stew](Item-chicken-stew) | [Cooker](Item-cooker) | [View recipe](Item-chicken-stew#recipe-1) |
 
 ## Electric cooker recipes
 
@@ -238,6 +241,9 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-fruit-porridge#recipe-2" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fruit-porridge#recipe-2) |
 | <a href="Item-cooked-fish#recipe-2" title="Cooked Fish"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/246.png?v=2eee7ef1fc55" width="32" height="32" alt="Cooked Fish"></a> ×1 [Cooked Fish](Item-cooked-fish) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-cooked-fish#recipe-2) |
 | <a href="Item-fish-stew#recipe-2" title="Fish Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/247.png?v=096188c1bf00" width="32" height="32" alt="Fish Stew"></a> ×1 [Fish Stew](Item-fish-stew) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-fish-stew#recipe-2) |
+| <a href="Item-cooked-chicken#recipe-2" title="Cooked Chicken"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/250.png?v=e8af07fa3715" width="32" height="32" alt="Cooked Chicken"></a> ×1 [Cooked Chicken](Item-cooked-chicken) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-cooked-chicken#recipe-2) |
+| <a href="Item-cooked-egg#recipe-2" title="Cooked Egg"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/252.png?v=e9d0c1a27951" width="32" height="32" alt="Cooked Egg"></a> ×1 [Cooked Egg](Item-cooked-egg) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-cooked-egg#recipe-2) |
+| <a href="Item-chicken-stew#recipe-2" title="Chicken Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/253.png?v=863a5855a92c" width="32" height="32" alt="Chicken Stew"></a> ×1 [Chicken Stew](Item-chicken-stew) | [Electric Cooker](Item-electric-cooker) | [View recipe](Item-chicken-stew#recipe-2) |
 
 ## Compost contributions
 
