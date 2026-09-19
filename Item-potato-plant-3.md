@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-potato-plant-3" title="Ripe potatoes"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/36.png?v=ec67f142beba" width="96" height="96" alt="Ripe potatoes"></a>
+<a href="Item-potato-plant-3" title="Ripe potatoes"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/36.png?v=ad165a8a356b" width="96" height="96" alt="Ripe potatoes"></a>
 
 Ripe potatoes are stage 4 of the potato crop. Harvest for **2–4 potatoes**.
 

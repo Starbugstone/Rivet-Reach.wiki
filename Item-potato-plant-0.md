@@ -6,7 +6,7 @@
 
 [How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
 
-<a href="Item-potato-plant-0" title="Potato seedlings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/33.png?v=03f39b761b8f" width="96" height="96" alt="Potato seedlings"></a>
+<a href="Item-potato-plant-0" title="Potato seedlings"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/33.png?v=bc4e29ff3317" width="96" height="96" alt="Potato seedlings"></a>
 
 Potato seedlings are stage 1 of the potato crop. Harvesting early returns **one potato** for eating or replanting; wait until ripe for **2–4 potatoes**.
 
