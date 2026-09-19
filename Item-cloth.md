@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-cloth" title="Cloth"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/225.png?v=9bb919bd77c2" width="96" height="96" alt="Cloth"></a>
 
@@ -23,7 +23,7 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-Begins the textile chain; beds are a later increment.
+Three Cloth above three Planks make one [Bed](Item-bed) at a Workbench. See [Beds and home spawn](Beds-and-home-spawn).
 
 ## Crafting and processing
 
@@ -49,3 +49,11 @@ Begins the textile chain; beds are a later increment.
 | Ingredient | Total per operation |
 |---|---:|
 | <a href="Item-string" title="String"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/224.png?v=69bed8f91081" width="32" height="32" alt="String"></a> [String](Item-string) | 4 |
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-bed#recipe-1" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="32" height="32" alt="Bed"></a> ×1 [Bed](Item-bed) | [Workbench](Item-workbench) | [View recipe](Item-bed#recipe-1) |

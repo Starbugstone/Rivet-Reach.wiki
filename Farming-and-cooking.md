@@ -31,7 +31,7 @@ A manual [Compost Bin](Compost) immediately mixes spare biological items into a 
 
 ## Fibre and cloth
 
-Three [Flax Fibre](Item-flax-fibre) make one [String](Item-string), and four Strings make one [Cloth](Item-cloth), using personal crafting. These begin the renewable textile chain. String also makes the [Fishing Rod](Item-fishing-rod); beds remain a later increment.
+Three [Flax Fibre](Item-flax-fibre) make one [String](Item-string), and four Strings make one [Cloth](Item-cloth), using personal crafting. These begin the renewable textile chain. String also makes the [Fishing Rod](Item-fishing-rod); three Cloth above three Planks make a [Bed](Item-bed) at a Workbench. See [Beds and home spawn](Beds-and-home-spawn).
 
 ## Build a cooker
 

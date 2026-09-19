@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **107 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **108 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -124,6 +124,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-cooker#recipe-1" title="Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/240.png?v=90ad6f64b039" width="32" height="32" alt="Cooker"></a> ×1 [Cooker](Item-cooker) | [Workbench](Item-workbench) | [View recipe](Item-cooker#recipe-1) |
 | <a href="Item-compost-bin#recipe-1" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="32" height="32" alt="Compost Bin"></a> ×1 [Compost Bin](Item-compost-bin) | [Workbench](Item-workbench) | [View recipe](Item-compost-bin#recipe-1) |
 | <a href="Item-fishing-rod#recipe-1" title="Fishing Rod"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/244.png?v=4cb15346e41b" width="32" height="32" alt="Fishing Rod"></a> ×1 [Fishing Rod](Item-fishing-rod) | [Workbench](Item-workbench) | [View recipe](Item-fishing-rod#recipe-1) |
+| <a href="Item-bed#recipe-1" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="32" height="32" alt="Bed"></a> ×1 [Bed](Item-bed) | [Workbench](Item-workbench) | [View recipe](Item-bed#recipe-1) |
 
 ## Machinist’s Bench — 4×4
 

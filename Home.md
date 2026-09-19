@@ -65,3 +65,5 @@ Drain finite lava deposits with a [Ranged Liquid Pump](Ranged-Liquid-Pump), craf
 [Building and inventory shortcuts](Building-and-inventory) cover middle-click organisation, Pick Block and hoe replanting. Rare [Floater spawner rooms](Spawners) provide another route to encounter Floaters during underground exploration.
 
 - [Spawn mechanics](Spawn-mechanics) — light, floors, distances, natural populations, cage caps and persistent chickens.
+
+- [Beds and home spawn](Beds-and-home-spawn) — craft a bed, set home and sleep until morning.
