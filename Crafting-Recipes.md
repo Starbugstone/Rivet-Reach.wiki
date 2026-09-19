@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **108 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **110 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -125,6 +125,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-compost-bin#recipe-1" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="32" height="32" alt="Compost Bin"></a> ×1 [Compost Bin](Item-compost-bin) | [Workbench](Item-workbench) | [View recipe](Item-compost-bin#recipe-1) |
 | <a href="Item-fishing-rod#recipe-1" title="Fishing Rod"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/244.png?v=4cb15346e41b" width="32" height="32" alt="Fishing Rod"></a> ×1 [Fishing Rod](Item-fishing-rod) | [Workbench](Item-workbench) | [View recipe](Item-fishing-rod#recipe-1) |
 | <a href="Item-bed#recipe-1" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="32" height="32" alt="Bed"></a> ×1 [Bed](Item-bed) | [Workbench](Item-workbench) | [View recipe](Item-bed#recipe-1) |
+| <a href="Item-bulk-crate#recipe-1" title="Bulk Crate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/176.png?v=58b3ccfd5c8a" width="32" height="32" alt="Bulk Crate"></a> ×1 [Bulk Crate](Item-bulk-crate) | [Workbench](Item-workbench) | [View recipe](Item-bulk-crate#recipe-1) |
 
 ## Machinist’s Bench — 4×4
 
@@ -171,6 +172,7 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-ranged-liquid-pump#recipe-1" title="Ranged Liquid Pump"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/180.png?v=49fcd47d14c6" width="32" height="32" alt="Ranged Liquid Pump"></a> ×1 [Ranged Liquid Pump](Item-ranged-liquid-pump) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-ranged-liquid-pump#recipe-1) |
 | <a href="Item-electric-cooker#recipe-1" title="Electric Cooker"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/241.png?v=5bece2f6c9d7" width="32" height="32" alt="Electric Cooker"></a> ×1 [Electric Cooker](Item-electric-cooker) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-electric-cooker#recipe-1) |
 | <a href="Item-auto-composter#recipe-1" title="Autocomposter"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/243.png?v=0ad19e779730" width="32" height="32" alt="Autocomposter"></a> ×1 [Autocomposter](Item-auto-composter) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-auto-composter#recipe-1) |
+| <a href="Item-crate-controller#recipe-1" title="Crate Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/177.png?v=171b585baf6a" width="32" height="32" alt="Crate Controller"></a> ×1 [Crate Controller](Item-crate-controller) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-crate-controller#recipe-1) |
 
 ## Furnace processing
 

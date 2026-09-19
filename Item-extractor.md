@@ -23,7 +23,7 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-Place a [Chest](Item-chest) on its left. Attach [Item Pipe](Item-item-pipe) on any free face, with a red Output arrow set using a selected [Wrench](Item-wrench). It transfers up to four items per second and supports optional signal control. Direct chest-to-pipe output is also available; the Extractor adds signal control. See [Pipes](Pipes).
+Place a [Chest](Item-chest), [Bulk Crate](Item-bulk-crate) or [Crate Controller](Item-crate-controller) on its left. Attach [Item Pipe](Item-item-pipe) on any free face, with a red Output arrow set using a selected [Wrench](Item-wrench). It transfers up to four items per second and supports optional signal control. Direct chest-to-pipe output is also available; the Extractor adds signal control. See [Pipes](Pipes).
 
 Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
 

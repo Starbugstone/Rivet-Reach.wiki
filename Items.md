@@ -6,13 +6,13 @@ Click any icon or item name for what it does, how to obtain it, its recipes, and
 
 [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-Includes all **191 registered items and world-block entries** in the current development build. The downloadable alpha release may contain fewer items. Ore blocks, crops, bedrock and legacy test equipment have pages even when they cannot be crafted or placed.
+Includes all **193 registered items and world-block entries** in the current development build. The downloadable alpha release may contain fewer items. Ore blocks, crops, bedrock and legacy test equipment have pages even when they cannot be crafted or placed.
 
 [Building blocks](#building-blocks) · [Ore deposits and bedrock](#ore-deposits-and-bedrock) · [Materials and components](#materials-and-components) · [Tools and weapons](#tools-and-weapons) · [Armor](#armor) · [Food and farming](#food-and-farming) · [Home and storage](#home-and-storage) · [Light and buckets](#light-and-buckets) · [Stations and machines](#stations-and-machines) · [Connections and controls](#connections-and-controls) · [Multiblock tanks and batteries](#multiblock-tanks-and-batteries) · [Legacy test equipment](#legacy-test-equipment)
 
 ## Recent additions
 
-[Bed](Item-bed) · [Fishing Rod](Item-fishing-rod) · [Egg](Item-egg) · [Autocomposter](Item-auto-composter) · [Cooker](Item-cooker) · [Electric Cooker](Item-electric-cooker) · [Lava Rock](Item-lava-rock) · [Mob Spawner](Item-mob-spawner)
+[Bulk Crate](Item-bulk-crate) · [Crate Controller](Item-crate-controller) · [Bed](Item-bed) · [Fishing Rod](Item-fishing-rod) · [Egg](Item-egg) · [Autocomposter](Item-auto-composter) · [Cooker](Item-cooker) · [Electric Cooker](Item-electric-cooker) · [Lava Rock](Item-lava-rock) · [Mob Spawner](Item-mob-spawner)
 
 ## Building blocks
 
@@ -84,7 +84,8 @@ Includes all **191 registered items and world-block entries** in the current dev
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| <a href="Item-bed" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="56" height="56" alt="Bed"><br>Bed</a> | <a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=19d5edd3c7a9" width="56" height="56" alt="Chest"><br>Chest</a> | <a href="Item-wooden-door" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="56" height="56" alt="Wooden Door"><br>Wooden Door</a> |  |
+| <a href="Item-bed" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="56" height="56" alt="Bed"><br>Bed</a> | <a href="Item-bulk-crate" title="Bulk Crate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/176.png?v=58b3ccfd5c8a" width="56" height="56" alt="Bulk Crate"><br>Bulk Crate</a> | <a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=19d5edd3c7a9" width="56" height="56" alt="Chest"><br>Chest</a> | <a href="Item-crate-controller" title="Crate Controller"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/177.png?v=171b585baf6a" width="56" height="56" alt="Crate Controller"><br>Crate Controller</a> |
+| <a href="Item-wooden-door" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="56" height="56" alt="Wooden Door"><br>Wooden Door</a> |  |  |  |
 
 ## Light and buckets
 

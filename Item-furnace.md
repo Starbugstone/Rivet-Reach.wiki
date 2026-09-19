@@ -34,6 +34,8 @@ Connect [Item Pipes](Item-item-pipe) on any face. Blue Input at the back accepts
 
 Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
 
+Edit **ITEM PRIORITY** in this receiver’s interface to control pipe delivery. Higher values receive first; equal values round-robin among compatible destinations. See [Item-pipe routing](Item-pipe-routing).
+
 ## Crafting and processing
 
 ### Recipe 1

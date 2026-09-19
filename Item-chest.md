@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-chest" title="Chest"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/25.png?v=19d5edd3c7a9" width="96" height="96" alt="Chest"></a>
 
@@ -30,6 +30,8 @@ A wooden storage chest with an iron-banded lid and brass latch.
 ![Placed chest in the game](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/starter-chest.png?v=2bca2c635abd) Item Pipes can connect on every face. A selected [Wrench](Item-wrench) sets each chest-facing pipe end to blue Input (store) or red Output (supply). See [Pipes](Pipes).
 
 Opening its controls shows a matching illustration and name in the left panel. See [Machine interfaces](Machine-interfaces).
+
+Edit **ITEM PRIORITY** in this receiver’s interface to control pipe delivery. Higher values receive first; equal values round-robin among compatible destinations. See [Item-pipe routing](Item-pipe-routing).
 
 ## Crafting and processing
 
@@ -62,3 +64,11 @@ Opening its controls shows a matching illustration and name in the left panel. S
 | Ingredient | Total per operation |
 |---|---:|
 | <a href="Item-planks" title="Planks"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/20.png?v=5e588a1f553a" width="32" height="32" alt="Planks"></a> [Planks](Item-planks) | 8 |
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-bulk-crate#recipe-1" title="Bulk Crate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/176.png?v=58b3ccfd5c8a" width="32" height="32" alt="Bulk Crate"></a> ×1 [Bulk Crate](Item-bulk-crate) | [Workbench](Item-workbench) | [View recipe](Item-bulk-crate#recipe-1) |

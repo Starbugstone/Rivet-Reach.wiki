@@ -67,6 +67,7 @@ Follow a result to see its complete ingredients and recipe.
 | <a href="Item-wooden-door#recipe-1" title="Wooden Door"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/171.png?v=59db34df9922" width="32" height="32" alt="Wooden Door"></a> ×3 [Wooden Door](Item-wooden-door) | [Workbench](Item-workbench) | [View recipe](Item-wooden-door#recipe-1) |
 | <a href="Item-compost-bin#recipe-1" title="Compost Bin"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/242.png?v=ad7a71c145a4" width="32" height="32" alt="Compost Bin"></a> ×1 [Compost Bin](Item-compost-bin) | [Workbench](Item-workbench) | [View recipe](Item-compost-bin#recipe-1) |
 | <a href="Item-bed#recipe-1" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="32" height="32" alt="Bed"></a> ×1 [Bed](Item-bed) | [Workbench](Item-workbench) | [View recipe](Item-bed#recipe-1) |
+| <a href="Item-bulk-crate#recipe-1" title="Bulk Crate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/176.png?v=58b3ccfd5c8a" width="32" height="32" alt="Bulk Crate"></a> ×1 [Bulk Crate](Item-bulk-crate) | [Workbench](Item-workbench) | [View recipe](Item-bulk-crate#recipe-1) |
 
 ## Furnace fuel
 
