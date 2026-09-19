@@ -27,3 +27,5 @@
 - [Compost](Compost) — organic surplus, crop acceleration and bin automation.
 
 - [Lighting and underground farms](Lighting-and-underground-farms) — cave openings and growing with torches.
+
+- [Fishing](Fishing) — rod crafting, deep source-water ponds, bite timing and fish meals.

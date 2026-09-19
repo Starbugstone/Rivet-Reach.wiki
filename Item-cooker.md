@@ -78,6 +78,8 @@ The station is reusable; it is not consumed by these recipes.
 | <a href="Item-cooked-mushroom#recipe-1" title="Cooked Mushrooms"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/234.png?v=6db22b8feffd" width="32" height="32" alt="Cooked Mushrooms"></a> ×1 [Cooked Mushrooms](Item-cooked-mushroom) | [Cooker](Item-cooker) | [View recipe](Item-cooked-mushroom#recipe-1) |
 | <a href="Item-vegetable-stew#recipe-1" title="Vegetable Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/233.png?v=2d83198effa5" width="32" height="32" alt="Vegetable Stew"></a> ×1 [Vegetable Stew](Item-vegetable-stew) | [Cooker](Item-cooker) | [View recipe](Item-vegetable-stew#recipe-1) |
 | <a href="Item-fruit-porridge#recipe-1" title="Fruit Porridge"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/235.png?v=8c1f2fe3f70a" width="32" height="32" alt="Fruit Porridge"></a> ×1 [Fruit Porridge](Item-fruit-porridge) | [Cooker](Item-cooker) | [View recipe](Item-fruit-porridge#recipe-1) |
+| <a href="Item-cooked-fish#recipe-1" title="Cooked Fish"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/246.png?v=2eee7ef1fc55" width="32" height="32" alt="Cooked Fish"></a> ×1 [Cooked Fish](Item-cooked-fish) | [Cooker](Item-cooker) | [View recipe](Item-cooked-fish#recipe-1) |
+| <a href="Item-fish-stew#recipe-1" title="Fish Stew"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/247.png?v=096188c1bf00" width="32" height="32" alt="Fish Stew"></a> ×1 [Fish Stew](Item-fish-stew) | [Cooker](Item-cooker) | [View recipe](Item-fish-stew#recipe-1) |
 
 ## Fuel durations
 

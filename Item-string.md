@@ -23,7 +23,7 @@ Make this item using the crafting or processing recipes below.
 
 ## Using it
 
-Craft four Strings into one Cloth. Fishing rods are a later increment.
+Craft four Strings into one Cloth, or combine two String with three Sticks at a Workbench for a Fishing Rod. See [Fishing](Fishing).
 
 ## Crafting and processing
 
@@ -57,3 +57,4 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-cloth#recipe-1" title="Cloth"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/225.png?v=9bb919bd77c2" width="32" height="32" alt="Cloth"></a> ×1 [Cloth](Item-cloth) | Personal 2×2 | [View recipe](Item-cloth#recipe-1) |
+| <a href="Item-fishing-rod#recipe-1" title="Fishing Rod"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/244.png?v=4cb15346e41b" width="32" height="32" alt="Fishing Rod"></a> ×1 [Fishing Rod](Item-fishing-rod) | [Workbench](Item-workbench) | [View recipe](Item-fishing-rod#recipe-1) |
