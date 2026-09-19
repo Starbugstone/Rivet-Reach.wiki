@@ -8,7 +8,7 @@
 
 <a href="Item-iron-sword" title="Iron sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/57.png?v=d07fd7d4696e" width="96" height="96" alt="Iron sword"></a>
 
-A melee weapon. It can also cut leaves faster. Tools currently have no durability loss.
+A melee weapon. It can also cut leaves faster. Successful actions spend durability; better tiers last longer. [Tool wear guide](Tools-and-durability).
 
 ## At a glance
 
@@ -18,6 +18,7 @@ A melee weapon. It can also cut leaves faster. Tools currently have no durabilit
 | Tool tier | Iron |
 | Effective mining speed | 6× on suitable blocks |
 | Melee damage | 6 |
+| Durability | 512 successful uses; [tool wear guide](Tools-and-durability) |
 
 ## How to obtain
 

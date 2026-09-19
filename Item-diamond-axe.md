@@ -8,7 +8,7 @@
 
 <a href="Item-diamond-axe" title="Diamond axe"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/60.png?v=c4dc0c9860a9" width="96" height="96" alt="Diamond axe"></a>
 
-Chops wood faster and fells connected tree sections above the cut. Tools currently have no durability loss.
+Chops wood faster and fells connected tree sections above the cut. Successful actions spend durability; better tiers last longer. [Tool wear guide](Tools-and-durability).
 
 ## At a glance
 
@@ -18,6 +18,7 @@ Chops wood faster and fells connected tree sections above the cut. Tools current
 | Tool tier | Diamond |
 | Effective mining speed | 8× on suitable blocks |
 | Melee damage | 6 |
+| Durability | 1536 successful uses; [tool wear guide](Tools-and-durability) |
 
 ## How to obtain
 

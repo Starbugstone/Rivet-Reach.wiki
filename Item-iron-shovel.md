@@ -8,7 +8,7 @@
 
 <a href="Item-iron-shovel" title="Iron shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/58.png?v=a4380c746e9a" width="96" height="96" alt="Iron shovel"></a>
 
-Digs dirt, grass and farmland faster. Tools currently have no durability loss.
+Digs dirt, grass and farmland faster. Successful actions spend durability; better tiers last longer. [Tool wear guide](Tools-and-durability).
 
 ## At a glance
 
@@ -18,6 +18,7 @@ Digs dirt, grass and farmland faster. Tools currently have no durability loss.
 | Tool tier | Iron |
 | Effective mining speed | 6× on suitable blocks |
 | Melee damage | 4 |
+| Durability | 512 successful uses; [tool wear guide](Tools-and-durability) |
 
 ## How to obtain
 

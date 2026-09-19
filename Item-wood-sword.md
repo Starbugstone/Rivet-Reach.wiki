@@ -8,7 +8,7 @@
 
 <a href="Item-wood-sword" title="Wood sword"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/42.png?v=20927930c7c4" width="96" height="96" alt="Wood sword"></a>
 
-A melee weapon. It can also cut leaves faster. Tools currently have no durability loss.
+A melee weapon. It can also cut leaves faster. Successful actions spend durability; better tiers last longer. [Tool wear guide](Tools-and-durability).
 
 ## At a glance
 
@@ -19,6 +19,7 @@ A melee weapon. It can also cut leaves faster. Tools currently have no durabilit
 | Tool tier | Wood |
 | Effective mining speed | 2× on suitable blocks |
 | Melee damage | 4 |
+| Durability | 64 successful uses; [tool wear guide](Tools-and-durability) |
 | Furnace fuel duration | 10 seconds |
 
 ## How to obtain

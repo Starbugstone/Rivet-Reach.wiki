@@ -40,13 +40,13 @@ Opening a menu, switching slots, walking more than twelve blocks away, obstructi
 
 ## Cook your catch
 
-[Raw Fish](Item-raw-fish) restores **2 food points**. A fuel-burning or electric Cooker turns one raw fish into [Cooked Fish](Item-cooked-fish), restoring **6 food points plus 4 saturation**. Raw Fish grants no saturation.
+[Raw Fish](Item-raw-fish) restores **2 food points**. A fuel-burning or electric Cooker turns one raw fish into [Cooked Fish](Item-cooked-fish), restoring **6 food points plus 2 saturation**. Raw Fish grants no saturation.
 
 ![Cooked fish recipe](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/fishing/fishing-cooked-recipe.png?v=93f93a5c1e15)
 
 ![Cooker with finished cooked fish](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/fishing/fishing-cooking.png?v=6d554969458c)
 
-For [Fish Stew](Item-fish-stew), combine **one raw or cooked fish and two vegetables** in either Cooker. Potatoes, carrots or one of each work. Stew restores **12 food points plus 12 saturation**. [Food and hunger](Food-and-hunger) explains the reserve and current meal cadence. Both fish recipes take ten seconds at full heat/power; use the ordinary cooker fuel, power and pipe setup described in [Farming and cooking](Farming-and-cooking).
+For [Fish Stew](Item-fish-stew), combine **one raw or cooked fish and two vegetables** in either Cooker. Potatoes, carrots or one of each work. Stew restores **12 food points plus 4 saturation**. [Food and hunger](Food-and-hunger) explains the reserve and current meal cadence. Both fish recipes take ten seconds at full heat/power; use the ordinary cooker fuel, power and pipe setup described in [Farming and cooking](Farming-and-cooking).
 
 ![Fish stew ingredients and cooker recipe](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/fishing/fishing-meal-recipe.png?v=2b691b642d9c)
 

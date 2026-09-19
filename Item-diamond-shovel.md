@@ -8,7 +8,7 @@
 
 <a href="Item-diamond-shovel" title="Diamond shovel"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/63.png?v=4a1706454e65" width="96" height="96" alt="Diamond shovel"></a>
 
-Digs dirt, grass and farmland faster. Tools currently have no durability loss.
+Digs dirt, grass and farmland faster. Successful actions spend durability; better tiers last longer. [Tool wear guide](Tools-and-durability).
 
 ## At a glance
 
@@ -18,6 +18,7 @@ Digs dirt, grass and farmland faster. Tools currently have no durability loss.
 | Tool tier | Diamond |
 | Effective mining speed | 8× on suitable blocks |
 | Melee damage | 5 |
+| Durability | 1536 successful uses; [tool wear guide](Tools-and-durability) |
 
 ## How to obtain
 
