@@ -28,13 +28,13 @@ Defeating an adult gives one [Raw Chicken](Item-raw-chicken) and one or two [Fea
 
 Use either a [Cooker](Item-cooker) with burnable fuel or an [Electric Cooker](Item-electric-cooker) with electricity. Select the desired recipe and load its ingredients. Each takes ten seconds at full working rate.
 
-| Meal | Ingredients | Food restored |
-| --- | --- | ---: |
-| [Cooked Chicken](Item-cooked-chicken) | 1 Raw Chicken | 6 |
-| [Cooked Egg](Item-cooked-egg) | 1 Egg | 4 |
-| [Chicken Stew](Item-chicken-stew) | 1 raw or cooked chicken + 2 vegetables | 12 |
+| Meal | Ingredients | Food restored | Saturation |
+| --- | --- | ---: | ---: |
+| [Cooked Chicken](Item-cooked-chicken) | 1 Raw Chicken | 6 | 4 |
+| [Cooked Egg](Item-cooked-egg) | 1 Egg | 4 | 2 |
+| [Chicken Stew](Item-chicken-stew) | 1 raw or cooked chicken + 2 vegetables | 12 | 12 |
 
-Potatoes and carrots can be mixed for stew. Raw Chicken restores 2 food points when eaten directly; raw Eggs are cooking ingredients.
+Potatoes and carrots can be mixed for stew. Raw Chicken restores 2 food points when eaten directly; raw Eggs are cooking ingredients. Raw meat adds no saturation. [Food and hunger](Food-and-hunger) explains how prepared-food reserves delay the next meal.
 
 ![Cooked Chicken recipe in the actual item browser](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/chickens/chickens-recipe-250.png?v=8f6f6f7a6dc9)
 

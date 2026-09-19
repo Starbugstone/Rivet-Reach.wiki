@@ -52,6 +52,8 @@ Drain finite lava deposits with a [Ranged Liquid Pump](Ranged-Liquid-Pump), craf
 
 - [Farming and cooking](Farming-and-cooking) — wild crops, fibre and basic/electric food preparation.
 
+- [Food and hunger](Food-and-hunger) — eating, saturation and meal planning.
+
 - [Mobs](Mobs) — Rustback beetles, Dusk prowlers and Floaters; encounters, combat and persistence.
 
 - [Compost](Compost) — organic surplus, crop acceleration and bin automation.
