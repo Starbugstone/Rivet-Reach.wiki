@@ -1,5 +1,7 @@
 # Floater
 
+See [Spawn mechanics](Spawn-mechanics) for the complete light, habitat, distance, population and unloading rules.
+
 [All mobs](Mobs) · [Rustback beetle](Rustback-Beetle) · [Dusk prowler](Dusk-Prowler)
 
 Floaters are hostile stone creatures: a hovering rocky sphere with a scowling face and heavy arms. They spawn **only underground in dark, covered caves**, during either day or night. Look beneath the surface for dry chambers with enough room above a solid floor; mined underground chambers can also qualify. Open shafts and above-ground shelters do not qualify.
@@ -37,3 +39,5 @@ Floaters require light level 7 or lower immediately above their supporting floor
 ![An existing Floater remains on a torch-lit cave floor](https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/images/lit-cave-spawn-floor.png?v=55ef9992d649)
 
 September 13, 2026 verification capture: the placed torch gives this floor light level 12, which blocks new natural spawns. The Floater was explicitly placed for the check to show that existing creatures remain.
+
+Rare [cobblestone spawner rooms](Spawners) in newly explored terrain contain a Floater cage. Its five-mob allowance is separate from the natural population; placed light prevents new spawns. Breaking the cage destroys it without an item drop.

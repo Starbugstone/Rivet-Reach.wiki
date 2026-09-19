@@ -31,3 +31,8 @@
 - [Fishing](Fishing) — rod crafting, deep source-water ponds, bite timing and fish meals.
 
 - [Chickens](Chickens) — lead, breed and raise a persistent flock; collect eggs and cook meals.
+
+- [Building and inventory](Building-and-inventory) — picking blocks, sorting and farmland harvests.
+- [Floater spawners](Spawners) — rare cave rooms, lighting and independent cage populations.
+
+- [Spawn mechanics](Spawn-mechanics) — light, floors, distances, natural populations, cage caps and persistent chickens.
