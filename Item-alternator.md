@@ -4,7 +4,7 @@
 
 [All items](Items) · [Crafting guide](Crafting-Recipes) · [Home](Home)
 
-[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing)
+[How to obtain](#how-to-obtain) · [Crafting and processing](#crafting-and-processing) · [Uses](#used-to-make)
 
 <a href="Item-alternator" title="Alternator"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/141.png?v=e6258c5fe783" width="96" height="96" alt="Alternator"></a>
 
@@ -71,3 +71,11 @@ This is the electrical generator in a boiler setup. It supplies **800 W** only w
 | <a href="Item-copper-wire" title="Copper Wire"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/122.png?v=6a48c78a0b0a" width="32" height="32" alt="Copper Wire"></a> [Copper Wire](Item-copper-wire) | 8 |
 | <a href="Item-cog" title="Iron Cog"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/125.png?v=d83224a7a04d" width="32" height="32" alt="Iron Cog"></a> [Iron Cog](Item-cog) | 2 |
 | <a href="Item-machine-casing" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> [Machine Casing](Item-machine-casing) | 1 |
+
+## Used to make
+
+Follow a result to see its complete ingredients and recipe.
+
+| Result | Station | Recipe |
+|---|---|---|
+| <a href="Item-wind-turbine#recipe-1" title="Wind Turbine"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/179.png?v=9360765f00ec" width="32" height="32" alt="Wind Turbine"></a> ×1 [Wind Turbine](Item-wind-turbine) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-wind-turbine#recipe-1) |

@@ -44,3 +44,5 @@
 - [Item-pipe routing](Item-pipe-routing) — editable receiver priorities, compatible destinations and round-robin overflow.
 
 - [Weather](Weather) — clear skies, rain, storms, shelter and saved weather.
+
+- [Renewable power](Renewable-power) — solar panels, wind turbines and parallel battery charging.

@@ -75,3 +75,5 @@ Drain finite lava deposits with a [Ranged Liquid Pump](Ranged-Liquid-Pump), craf
 - [Item-pipe routing](Item-pipe-routing) — editable receiver priorities, compatible destinations and round-robin overflow.
 
 - [Weather](Weather) — clear skies, rain, storms, shelter and saved weather.
+
+[Renewable power](Renewable-power): craft solar panels and wind turbines, connect machines and share surplus between batteries.
