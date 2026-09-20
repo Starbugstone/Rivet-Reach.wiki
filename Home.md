@@ -80,3 +80,5 @@ Drain finite lava deposits with a [Ranged Liquid Pump](Ranged-Liquid-Pump), craf
 - [Weather](Weather) — clear skies, rain, storms, shelter and saved weather.
 
 [Renewable power](Renewable-power): craft solar panels and wind turbines, connect machines and share surplus between batteries.
+
+- [Factory stress-test gallery](Release-review-gallery) — actual factory, storm and farm captures from the pre-0.1.0 review.
