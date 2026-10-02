@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Items](Items)
 - [Crafting recipes](Crafting-Recipes)
+- [Workshop components](Workshop-components) — craft Cogs, Plates, Rivets and your first machine parts.
 - [Tools and durability](Tools-and-durability) — faster tiers, remaining uses and worn-tool storage.
 - [Pipes and wrench](Pipes)
 - [Wrench recipe](Item-wrench)

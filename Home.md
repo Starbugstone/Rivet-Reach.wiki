@@ -7,6 +7,7 @@ Start here:
 - [Machine interfaces](Machine-interfaces) — identify the machine you opened and find its controls.
 - [Items](Items) — browse icons, item uses and individual recipes.
 - [Crafting recipes](Crafting-Recipes) — complete reference for crafting and processing recipes.
+- [Workshop components](Workshop-components) — craft Cogs, Plates, Rivets and your first machine parts.
 - [Tools and durability](Tools-and-durability) — faster tiers, remaining uses and worn-tool storage.
 - [Pipes and wrench](Pipes) — all-face connections, blue input/red output arrows and hands-on setup.
 - [Build a multiblock tank](Tanks) — exact shopping list, each layer, outward-facing controls, filling and repairs.

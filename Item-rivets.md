@@ -8,7 +8,7 @@
 
 <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="96" height="96" alt="Rivets"></a>
 
-Small iron fasteners used in industrial and multiblock assemblies.
+Small iron fasteners used in industrial and multiblock assemblies. One Iron Plate makes four Rivets at the Machinist’s Bench. See [Workshop components](Workshop-components).
 
 ## At a glance
 
@@ -30,7 +30,7 @@ Make this item using the crafting or processing recipes below.
 
 <table>
 <tr>
-<td align="center" width="72" height="64"><a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="48" height="48" alt="Iron ingot"></a> ×1</td>
+<td align="center" width="72" height="64"><a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="48" height="48" alt="Iron Plate"></a> ×1</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
 <td align="center" width="72" height="64">&nbsp;</td>
@@ -55,11 +55,11 @@ Make this item using the crafting or processing recipes below.
 </tr>
 </table>
 
-**Output:** <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="56" height="56" alt="Rivets"><br>Rivets</a> ×8
+**Output:** <a href="Item-rivets" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="56" height="56" alt="Rivets"><br>Rivets</a> ×4
 
 | Ingredient | Total per operation |
 |---|---:|
-| <a href="Item-iron-ingot" title="Iron ingot"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/28.png?v=8f9fc145fd35" width="32" height="32" alt="Iron ingot"></a> [Iron ingot](Item-iron-ingot) | 1 |
+| <a href="Item-iron-plate" title="Iron Plate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/124.png?v=0d7eb306ec52" width="32" height="32" alt="Iron Plate"></a> [Iron Plate](Item-iron-plate) | 1 |
 
 ## Used to make
 

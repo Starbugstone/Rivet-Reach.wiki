@@ -67,6 +67,7 @@ Follow a result to see its complete ingredients and recipe.
 
 | Result | Station | Recipe |
 |---|---|---|
+| <a href="Item-rivets#recipe-1" title="Rivets"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/126.png?v=c8edacadebab" width="32" height="32" alt="Rivets"></a> ×4 [Rivets](Item-rivets) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-rivets#recipe-1) |
 | <a href="Item-machine-casing#recipe-1" title="Machine Casing"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/127.png?v=4762af1e540c" width="32" height="32" alt="Machine Casing"></a> ×1 [Machine Casing](Item-machine-casing) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-machine-casing#recipe-1) |
 | <a href="Item-signal-relay#recipe-1" title="Signal Relay"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/133.png?v=d388ecb74238" width="32" height="32" alt="Signal Relay"></a> ×1 [Signal Relay](Item-signal-relay) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-signal-relay#recipe-1) |
 | <a href="Item-workshop-hatch#recipe-1" title="Workshop Hatch"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/137.png?v=d8211994a61b" width="32" height="32" alt="Workshop Hatch"></a> ×1 [Workshop Hatch](Item-workshop-hatch) | [Machinist's Bench](Item-machinist-bench) | [View recipe](Item-workshop-hatch#recipe-1) |
