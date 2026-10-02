@@ -59,4 +59,5 @@ Follow a result to see its complete ingredients and recipe.
 | Result | Station | Recipe |
 |---|---|---|
 | <a href="Item-button#recipe-1" title="Button"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/135.png?v=fffb9203d4af" width="32" height="32" alt="Button"></a> ×1 [Button](Item-button) | [Workbench](Item-workbench) | [View recipe](Item-button#recipe-1) |
+| <a href="Item-stone-slab#recipe-1" title="Stone Slab"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/85.png?v=929b997146fd" width="32" height="32" alt="Stone Slab"></a> ×6 [Stone Slab](Item-stone-slab) | [Workbench](Item-workbench) | [View recipe](Item-stone-slab#recipe-1) |
 | <a href="Item-sand#recipe-1" title="Sand"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/90.png?v=a3e536020cf0" width="32" height="32" alt="Sand"></a> ×1 [Sand](Item-sand) | [Crusher](Item-crusher) | [View recipe](Item-sand#recipe-1) |

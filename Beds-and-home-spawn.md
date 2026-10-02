@@ -43,3 +43,5 @@ Sleep advances the sky and calendar and checks [weather](Weather) again. You may
 Screenshots: September 19, 2026, from the bed development player; the night/morning pair was refreshed in the Weather player for the sleep weather recheck. The review platform demonstrates crafting, placement, setting home, sleep and respawn.
 
 [All items](Items) · [Farming and cooking](Farming-and-cooking) · [Home](Home)
+
+Your bound bed also supplies the HUD Home direction and distance. See [Exploration and navigation](Exploration-and-navigation).

@@ -4,7 +4,7 @@
 
 Start with the [visual item index](Items), then click an item to see its purpose, how to obtain it, every recipe that makes it, and what uses it. Every item icon links to its own page.
 
-This reference covers **112 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
+This reference covers **114 grid recipes, 11 furnace recipes, 11 electric furnace recipes, 5 crusher recipes, 22 cooker recipes and 19 compost conversions** in the current playable alpha. The recipe grids and icons come from the same catalog and artwork used by the inventory browser.
 
 ## First crafting steps
 
@@ -126,6 +126,8 @@ Choose a result below to open its item page at the exact recipe.
 | <a href="Item-fishing-rod#recipe-1" title="Fishing Rod"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/244.png?v=4cb15346e41b" width="32" height="32" alt="Fishing Rod"></a> ×1 [Fishing Rod](Item-fishing-rod) | [Workbench](Item-workbench) | [View recipe](Item-fishing-rod#recipe-1) |
 | <a href="Item-bed#recipe-1" title="Bed"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/254.png?v=b02a26e5fdad" width="32" height="32" alt="Bed"></a> ×1 [Bed](Item-bed) | [Workbench](Item-workbench) | [View recipe](Item-bed#recipe-1) |
 | <a href="Item-bulk-crate#recipe-1" title="Bulk Crate"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/176.png?v=58b3ccfd5c8a" width="32" height="32" alt="Bulk Crate"></a> ×1 [Bulk Crate](Item-bulk-crate) | [Workbench](Item-workbench) | [View recipe](Item-bulk-crate#recipe-1) |
+| <a href="Item-wooden-slab#recipe-1" title="Wooden Slab"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/82.png?v=0ea881f67ace" width="32" height="32" alt="Wooden Slab"></a> ×6 [Wooden Slab](Item-wooden-slab) | [Workbench](Item-workbench) | [View recipe](Item-wooden-slab#recipe-1) |
+| <a href="Item-stone-slab#recipe-1" title="Stone Slab"><img src="https://raw.githubusercontent.com/wiki/Starbugstone/Rivet-Reach/icons/85.png?v=929b997146fd" width="32" height="32" alt="Stone Slab"></a> ×6 [Stone Slab](Item-stone-slab) | [Workbench](Item-workbench) | [View recipe](Item-stone-slab#recipe-1) |
 
 ## Machinist’s Bench — 4×4
 
