@@ -1,6 +1,7 @@
 **Rivet Reach field guide**
 
 - [Home](Home)
+- [Download 0.1.0 Alpha](Alpha-0.1.0.md)
 - [Items](Items)
 - [Crafting recipes](Crafting-Recipes)
 - [Workshop components](Workshop-components) — craft Cogs, Plates, Rivets and your first machine parts.
